@@ -1,0 +1,42 @@
+{
+  "category": "notícia",
+  "author": "Bruno Vazquez",
+  "date": "28 nov 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-11-28T15:53:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "team-ninja-nioh-usa-ia-testes-qa-kohei-shibata-jogo-feito-por-humanos",
+  "title": "Team Ninja, de Nioh, admite usar IA em testes, mas avisa: \"Decidir o que torna o jogo divertido cabe aos humanos\"",
+  "excerpt": "O produtor Kohei Shibata contou que o estúdio usa inteligência artificial no controle de qualidade e em tarefas de verificação. \"Usar IA nunca deve se tornar o objetivo\", afirmou.",
+  "image": "/img/nioh-3-arte-oficial-team-ninja-ia.jpg",
+  "imageAlt": "Arte oficial de Nioh 3: um samurai de costas, espada na mão, diante de um castelo envolto em névoa vermelha",
+  "imageCredit": "Nioh 3. Divulgação/Koei Tecmo/Team Ninja",
+  "fonte": "Inven Global (entrevista com Kohei Shibata)",
+  "fonteUrl": "https://www.invenglobal.com/articles/28848/team-ninja-a-difficult-game-and-an-unfair-game-are-different",
+  "imageOrigem": "Capa e corpo: arte e capturas oficiais da página de Nioh 3 na Steam, inéditas no acervo.",
+  "observacao": "Entrevista coletiva de Kohei Shibata e Masakazu Hirayama à imprensa coreana na G-STAR/GCON 2026, publicada pela Inven Global (19/11) e repercutida pelo PC Gamer (28/11).",
+  "body": [
+    "A Team Ninja, estúdio de Nioh e Wo Long, já usa inteligência artificial no desenvolvimento dos seus jogos. Mas faz questão de dizer até onde ela vai. Segundo o produtor Kohei Shibata, a tecnologia serve para agilizar tarefas repetitivas, e não para decidir como o jogo deve ser.",
+    "A declaração foi dada numa entrevista coletiva à imprensa coreana durante a G-STAR, em novembro, publicada pelo site Inven Global. Shibata, produtor de Nioh, estava ao lado de Masakazu Hirayama, produtor de Wo Long.",
+    "## Onde entra a IA",
+    "\"Atualmente, usamos IA no controle de qualidade e em várias tarefas de verificação, para agilizar certos fluxos de trabalho\", contou Shibata. \"Se conseguimos encurtar o tempo das tarefas com IA, podemos dedicar esse tempo a elevar a qualidade geral do jogo.\"",
+    "O produtor tratou o assunto com cautela. \"Como ainda é uma tecnologia nova, estamos avaliando continuamente as formas mais adequadas de usá-la. Imagino que outras empresas de games enfrentem as mesmas questões\", disse.",
+    "img: /img/nioh-3-mundo-aberto-vista-oficial.jpg | Nioh 3 trocou as fases lineares por áreas abertas. Divulgação/Koei Tecmo/Team Ninja",
+    "## \"Um jogo fica divertido feito por mãos humanas\"",
+    "O ponto central da fala veio em seguida. \"O que importa, fundamentalmente, é que um jogo fica divertido quando é feito por mãos humanas. Tarefas repetitivas e simples, que alguém precisa fazer, podem ser agilizadas com tecnologia\", explicou.",
+    "\"Mas, no fim, decidir como construir o jogo e o que o torna divertido precisa ser feito por humanos. Usar IA nunca deve se tornar o objetivo. Acredito que o princípio de que os humanos precisam pensar por si mesmos e finalizar o jogo vai continuar o mesmo no futuro\", completou.",
+    "Os produtores também contaram como acompanham a reação dos jogadores. Segundo Hirayama, a equipe monitora redes sociais quase todos os dias, como o X no Japão e o Reddit no Ocidente. As demos lançadas antes de cada jogo viraram peça central desse processo, porque mostram onde os jogadores travam antes do lançamento.",
+    "## Difícil, mas não injusto",
+    "Na mesma conversa, os produtores explicaram como separam um jogo difícil de um jogo injusto, tema central da série. Para Shibata, a regra é a justiça entre inimigo e jogador. Se um inimigo usa um ataque devastador, o jogador precisa ter como reagir.",
+    "\"O que importa é se o jogador consegue aprender e entender o ataque do inimigo e decidir como reagir\", disse. \"Se você sabe que um ataque vem, mas é atingido sem ter tempo nem de apertar um botão, essa é uma situação injusta.\"",
+    "img: /img/nioh-3-combate-yokai-flores-oficial.jpg | Nioh segue apostando em chefes duros, mas que podem ser aprendidos. Divulgação/Koei Tecmo/Team Ninja",
+    "## Um debate que divide a indústria",
+    "Para a Team Ninja, esse equilíbrio depende de gente testando, errando e ajustando cada chefe.",
+    "A fala chega num momento em que o uso de IA virou tema sensível entre desenvolvedores e jogadores. A Capcom, por exemplo, já anunciou planos de usar IA na RE Engine para automatizar parte da programação e a caça a bugs. O discurso da Team Ninja segue linha parecida: IA nos bastidores e decisões criativas nas mãos da equipe.",
+    "link: Capcom prepara RE Engine para trabalhar com IA e quer automatizar programação e caça a bugs | https://acertogames.com.br/noticia/capcom-re-engine-rex-ia-programacao-testes-bugs"
+  ],
+  "imageFilename": "nioh-3-arte-oficial-team-ninja-ia.jpg"
+}
