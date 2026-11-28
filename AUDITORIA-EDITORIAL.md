@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1312
-- Forte: 1298
+- Total analisado: 1313
+- Forte: 1299
 - Revisar: 12
 - Prioridade: 2
 
@@ -1123,6 +1123,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2860 | 11 | 100 | A uma semana de GTA VI, Take-Two já fala do próximo GTA e promete outro ritmo na próxima década | — |
 | FORTE | notícia | 2737 | 13 | 100 | Chefe da Take-Two elogia Zelda: "A Nintendo deve ficar muito orgulhosa", e diz que GTA VI é uma barganha a US$ 80 | — |
 | FORTE | notícia | 3544 | 7 | 100 | Tales of Eternia Remastered revela lista enorme de mudanças — e tem coisa boa demais aí dentro | — |
+| FORTE | notícia | 2815 | 12 | 100 | Team Cherry, de Hollow Knight, vira distribuidora e apresenta três indies australianos | — |
 | FORTE | notícia | 2982 | 5 | 100 | Menos de 10 pessoas sabiam: a Nintendo guardou o anúncio de Tears of the Kingdom com sigilo de operação militar | — |
 | FORTE | notícia | 2307 | 10 | 100 | The Blood of Dawnwalker recebe a atualização 1.1, com poção para refazer habilidades e novo modo de dificuldade | — |
 | FORTE | notícia | 2723 | 10 | 100 | The Blood of Dawnwalker recebe New Game+ na atualização 1.2, com nível máximo 100 | — |
