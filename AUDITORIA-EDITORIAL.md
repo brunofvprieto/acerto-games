@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1309
-- Forte: 1295
+- Total analisado: 1310
+- Forte: 1296
 - Revisar: 12
 - Prioridade: 2
 
@@ -1009,6 +1009,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3088 | 12 | 100 | Rumor: expansão de Resident Evil Requiem teria Jill Valentine como protagonista | — |
 | FORTE | notícia | 2849 | 12 | 100 | Rumor: platina de GTA VI deve levar cerca de 200 horas, e a história principal, 50 | — |
 | FORTE | notícia | 2796 | 12 | 100 | Rumor: Rockstar já teria equipe trabalhando em GTA VI para Switch 2, mas sem pressa para anunciar | — |
+| FORTE | notícia | 2797 | 12 | 100 | Rumor: Marvel's Iron Man, da EA Motive, pode reaparecer no The Game Awards depois de quatro anos de silêncio | — |
 | FORTE | noticia | 1898 | 6 | 100 | Rumor aponta NieR: Automata, NieR Replicant e novo jogo para Nintendo Switch 2 | — |
 | FORTE | notícia | 2819 | 11 | 100 | Rumor: Persona 6 pode aparecer no The Game Awards, indica atualização no site da Atlus | — |
 | FORTE | rumor | 2527 | 11 | 100 | Rumor aponta Pokémon Ruby e Sapphire no Switch já em 8 de outubro | — |
