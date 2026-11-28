@@ -1124,7 +1124,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2737 | 13 | 100 | Chefe da Take-Two elogia Zelda: "A Nintendo deve ficar muito orgulhosa", e diz que GTA VI é uma barganha a US$ 80 | — |
 | FORTE | notícia | 3544 | 7 | 100 | Tales of Eternia Remastered revela lista enorme de mudanças — e tem coisa boa demais aí dentro | — |
 | FORTE | notícia | 2815 | 12 | 100 | Team Cherry, de Hollow Knight, vira distribuidora e apresenta três indies australianos | — |
-| FORTE | notícia | 2708 | 11 | 100 | Team Ninja, de Nioh, admite usar IA em testes, mas avisa: "Decidir o que torna o jogo divertido cabe aos humanos" | — |
+| FORTE | notícia | 2750 | 11 | 100 | Team Ninja, de Nioh, admite usar IA em testes, mas avisa: "Decidir o que torna o jogo divertido cabe aos humanos" | — |
 | FORTE | notícia | 2982 | 5 | 100 | Menos de 10 pessoas sabiam: a Nintendo guardou o anúncio de Tears of the Kingdom com sigilo de operação militar | — |
 | FORTE | notícia | 2307 | 10 | 100 | The Blood of Dawnwalker recebe a atualização 1.1, com poção para refazer habilidades e novo modo de dificuldade | — |
 | FORTE | notícia | 2723 | 10 | 100 | The Blood of Dawnwalker recebe New Game+ na atualização 1.2, com nível máximo 100 | — |
