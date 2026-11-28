@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1308
-- Forte: 1294
+- Total analisado: 1309
+- Forte: 1295
 - Revisar: 12
 - Prioridade: 2
 
@@ -1267,6 +1267,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3530 | 10 | 100 | Game-Key Card veio para ficar no Switch 2, diz presidente da XSEED: "a pressão pela opção mais barata cresce" | — |
 | FORTE | notícia | 2918 | 12 | 100 | Compositor de Chrono Trigger diz que talvez seja hora de encerrar Dragon Quest, depois de polêmica com o traço de Toriyama | — |
 | FORTE | notícia | 2737 | 10 | 100 | Criador de NieR compra o remake de Ocarina of Time: "Fiz NieR sob grande influência dele" | — |
+| FORTE | notícia | 2778 | 12 | 100 | Yooka-Laylee and the Impossible Lair: Definitive Edition não sai no Xbox, e a Playtonic explica: "Não é viável" | — |
 | FORTE | notícia | 2735 | 11 | 100 | Yooka-Laylee and the Impossible Lair ganha Definitive Edition no Switch 2 em 15 de dezembro, com 120 fps e upgrade grátis | — |
 | FORTE | notícia | 3164 | 15 | 100 | YouTube fará live de 24 horas no lançamento de GTA VI, e Skorpion, Samira Close e GamerCosta representam o Brasil | — |
 | FORTE | notícia | 2725 | 12 | 100 | Yu-Gi-Oh! TAG FORCE GX ganha trailer de jogabilidade e mostra a vida na Academia de Duelos | — |
