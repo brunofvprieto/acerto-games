@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1311
-- Forte: 1297
+- Total analisado: 1312
+- Forte: 1298
 - Revisar: 12
 - Prioridade: 2
 
@@ -1202,6 +1202,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1931 | 5 | 100 | Virtual Boy ganha dois jogos inéditos no NSO, incluindo um F-Zero que nunca saiu | — |
 | FORTE | noticia | 2309 | 9 | 100 | WARDOGS supera 1 milhão de cópias no primeiro dia e estreia gigante no Steam | — |
 | FORTE | notícia | 3880 | 13 | 100 | WARDOGS chega à Temporada 3 em 12 de novembro com mapa urbano, 185 mil contas banidas e progressão mais lenta | — |
+| FORTE | notícia | 2716 | 11 | 100 | Warframe: Tau chega em 9 de dezembro de graça e leva o jogo a um novo sistema solar: "Seria um Warframe 2" | — |
 | FORTE | notícia | 2772 | 13 | 100 | Warhammer 40,000: Dark Heresy, dos criadores de Rogue Trader, sai em 28 de janeiro de 2027 | — |
 | FORTE | notícia | 2899 | 12 | 100 | Warhorse, de Kingdom Come: Deliverance 2, sofre ataque hacker e fala em incidente sério | — |
 | FORTE | notícia | 2811 | 13 | 100 | Warren Spector critica o bilhão de dólares de GTA VI: "Espero que seja o último do tipo" | — |
