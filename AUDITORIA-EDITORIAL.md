@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1315
-- Forte: 1301
+- Total analisado: 1318
+- Forte: 1304
 - Revisar: 12
 - Prioridade: 2
 
@@ -192,6 +192,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2788 | 11 | 100 | AION 2 passa de 12 mil anos de jogo acumulados, mas a conta inclui o acesso antecipado | — |
 | FORTE | notícia | 2857 | 13 | 100 | AION 2 ganha os prêmios de Excelência e de Jogo Popular no Korea Game Awards 2026 | — |
 | FORTE | notícia | 3087 | 13 | 100 | Alien: Isolation 2 terá edição física, modo foto e um Xenomorfo que caça usando o mau tempo | — |
+| FORTE | notícia | 2753 | 10 | 100 | Alien: Isolation 2 mantém o Xenomorfo imortal: "Não há escapatória, você não pode matá-lo" | — |
 | FORTE | notícia | 2859 | 10 | 100 | Prime libera sete jogos de PC em novembro, com Jurassic World Evolution 2 e Squirrel with a Gun | — |
 | FORTE | notícia | 2738 | 13 | 100 | Adolescente desaparecida há mais de 500 dias é resgatada nos EUA após pedir ajuda a jogador de Among Us | — |
 | FORTE | review | 14796 | 39 | 100 | Análise: Death Stranding 2 é uma obra-prima exuberante — Kojima entrega um dos grandes jogos da geração | — |
@@ -409,6 +410,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2789 | 13 | 100 | Japão: Ocarina of Time vende mais 86 mil e passa de 620 mil, enquanto Pikmin 4 estreia com 2.854 cópias no Switch 2 | — |
 | FORTE | notícia | 2544 | 10 | 100 | Fatal Fury: City of the Wolves ganha comercial live-action no Switch 2 com Justin Wong, Tokido e a VTuber La+ Darknesss | — |
 | FORTE | notícia | 2742 | 12 | 100 | Fatal Fury: City of the Wolves recebe Laocorn, vilão do filme de 1994, em 19 de novembro; jogo está com 75% de desconto | — |
+| FORTE | notícia | 2762 | 10 | 100 | Reina, de Tekken 8, chega a Fatal Fury: City of the Wolves em 17 de dezembro; temporada 4 começa em janeiro | — |
 | FORTE | notícia | 2290 | 9 | 100 | Fatal Fury: City of the Wolves chega ao Switch 2 e recebe Mikey e Draken, de Tokyo Revengers | — |
 | FORTE | notícia | 2755 | 10 | 100 | Fatekeeper passa de 500 mil cópias vendidas ainda em acesso antecipado | — |
 | FORTE | notícia | 1999 | 5 | 100 | Final Fantasy XIV revela arte oficial do Kefka Imaginário, o chefe final da nova fase Extrema | — |
@@ -982,6 +984,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3331 | 11 | 100 | Rainbow Six Siege divide o ranqueado em Solo/Duo e Flex na Operation Vital Signal, que chega em 1º de dezembro com o novo Doc | — |
 | FORTE | notícia | 1784 | 5 | 100 | Ratchet & Clank está de volta — mas dessa vez no seu celular, com Ranger Rumble | texto curto |
 | FORTE | notícia | 2990 | 13 | 100 | Ratchet & Clank: Ranger Rumble é cancelado antes do lançamento mundial, e servidores fecham em maio de 2027 | — |
+| FORTE | notícia | 2860 | 11 | 100 | Red Dead Redemption 2 bate recorde de jogadores na Steam enquanto GTA VI segue fora do PC | — |
 | FORTE | notícia | 3006 | 15 | 100 | Direitos de filme e série de Red Dead Redemption podem custar US$ 100 milhões; Rockstar não quer filme de GTA | — |
 | FORTE | notícia | 2767 | 11 | 100 | Rematch troca o nível de jogador por contratos na Temporada 6 e promete Netcode 2.0 contra os rollbacks | — |
 | FORTE | notícia | 2721 | 16 | 100 | Chefe da Remedy elogia a Rockstar no remake de Max Payne 1 e 2: "Parceira incrível, e não é papo furado" | — |
