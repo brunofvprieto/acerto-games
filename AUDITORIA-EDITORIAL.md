@@ -636,7 +636,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2727 | 12 | 100 | Terceiro clipe de GTA VI leva o comboio da Rockstar para uma ponte de Vice City, agora com escolta da polícia | — |
 | FORTE | notícia | 2932 | 13 | 100 | Álbum de GTA VI ganha edição deluxe surpresa com 23 faixas novas, e Anitta está entre elas | — |
 | FORTE | notícia | 3539 | 12 | 100 | Lista completa do álbum de GTA VI vaza a quatro dias do lançamento, com Dua Lipa, Lana Del Rey e Playboi Carti | — |
-| FORTE | notícia | 2742 | 14 | 100 | Trilha de GTA VI faz história e é a primeira de videogame a chegar ao 1º lugar da Billboard 200 | — |
+| FORTE | notícia | 2699 | 14 | 100 | Trilha de GTA VI faz história e é a primeira de videogame a chegar ao 1º lugar da Billboard 200 | — |
 | FORTE | notícia | 2833 | 9 | 100 | Álbum de GTA VI leva o Justice ao primeiro lugar do Spotify; recorde de 29,85 milhões ainda não tem confirmação | — |
 | FORTE | notícia | 2840 | 13 | 100 | GTA VI toma conta da tela inicial do PS5 e traz cinco fundos de tela de Jason e Lucia | — |
 | FORTE | notícia | 2739 | 12 | 100 | Trailer "Pré-carregue agora" de GTA VI esconde 30 segundos de cenas inéditas: boate, Dre'Quan, iate e equipe tática | — |
