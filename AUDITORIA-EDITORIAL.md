@@ -497,7 +497,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | guia | 2878 | 16 | 100 | GTA 6: como abrir a sala secreta da cabana Evergreen e pegar a faca Tallaloko | — |
 | FORTE | notícia | 3448 | 10 | 100 | Caixas de GTA 6 chegam ao varejo e a embalagem pede 230 GB, acima dos 212 GB anunciados pela Rockstar | — |
 | FORTE | notícia | 1914 | 6 | 100 | GTA 6: código da mídia física no PS5 vai ter trava de região — e o Xbox saiu por cima | — |
-| FORTE | guia | 3500 | 17 | 100 | GTA 6: os comandos escondidos que o jogo não ensina, do motor ligado ao dedo do meio | — |
+| FORTE | guia | 3448 | 17 | 100 | GTA 6: os comandos escondidos que o jogo não ensina, do motor ligado ao dedo do meio | — |
 | FORTE | guia | 2857 | 14 | 100 | GTA 6: onde encontrar o carro do Brian, de Velozes e Furiosos, e levar de graça | — |
 | FORTE | guia | 3740 | 18 | 100 | GTA 6: como encontrar o Pé-Grande e completar a caçada ao Mister Mangrove | — |
 | FORTE | guia | 2807 | 13 | 100 | GTA 6: o truque do guincho com C4 para roubar caixas eletrônicos em segundos | — |
