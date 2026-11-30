@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1335
-- Forte: 1321
+- Total analisado: 1336
+- Forte: 1322
 - Revisar: 12
 - Prioridade: 2
 
@@ -946,6 +946,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2779 | 8 | 100 | Pokémon faz contagem regressiva misteriosa que termina em 30 de novembro, às 11h de Brasília | — |
 | FORTE | noticia | 2031 | 7 | 100 | Pokémon FireRed e LeafGreen recebem suporte ao Pokémon HOME e permitem resgatar Celebi | — |
 | FORTE | notícia | 3082 | 12 | 100 | Pokémon GO terá encontro da Área Selvagem Global no Ibirapuera, com Dialga e Palkia Dinamax no jogo | — |
+| FORTE | notícia | 2690 | 13 | 100 | Pokémon GO leva a festa dos 10 anos para a CCXP26, com exposição, desafios e máquina de garra | — |
 | FORTE | notícia | 2814 | 10 | 100 | Pokémon GO terá espaço próprio e transmissão em português no LAIC 2027, em São Paulo, de 20 a 22 de novembro | — |
 | FORTE | notícia | 2169 | 7 | 100 | Pokémon GO transforma lojas LEGO em PokéParadas — e tem Pikachu especial na jogada | — |
 | FORTE | notícia | 2841 | 12 | 100 | Pokémon terá loja permanente em Londres até 2029, a primeira fora da Ásia | — |
