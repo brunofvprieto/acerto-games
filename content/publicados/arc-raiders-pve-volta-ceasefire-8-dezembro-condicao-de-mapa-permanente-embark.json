@@ -1,0 +1,41 @@
+{
+  "category": "notícia",
+  "author": "Bruno Vazquez",
+  "date": "30 nov 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-11-30T18:14:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "arc-raiders-pve-volta-ceasefire-8-dezembro-condicao-de-mapa-permanente-embark",
+  "title": "Arc Raiders traz o PvE de volta em 8 de dezembro, agora de forma permanente, com a condição de mapa Ceasefire",
+  "excerpt": "Depois de um teste em que 86% dos jogadores pediram para o modo ficar, a Embark cria uma versão mais calma do jogo, sempre disponível em pelo menos um mapa.",
+  "image": "/img/arc-raiders-capa-oficial-embark.jpg",
+  "imageAlt": "Arte de capa de Arc Raiders com três raiders armados diante de um sol em tons de laranja e roxo",
+  "imageCredit": "Arc Raiders. Divulgação/Embark Studios",
+  "fonte": "Embark Studios",
+  "fonteUrl": "https://arcraiders.com/",
+  "imageOrigem": "Capa e corpo: arte de capa e capturas oficiais de Arc Raiders na Steam, inéditas no acervo.",
+  "observacao": "Anúncio e post do blog da Embark (30/11) via Eurogamer, Insider Gaming e PC Gamer. Detalhes de balanceamento (loot, menos jogadores, antigriefing): Eurogamer e Insider. Pesquisa (86%, quase metade das partidas, cerca de 30% dos fãs de PvP contra): blog da Embark citado pela Eurogamer. Preço: Steam Brasil (30/11).",
+  "body": [
+    "O modo mais pedido de Arc Raiders vai voltar, e desta vez para ficar. A Embark Studios anunciou que o PvE retorna em 8 de dezembro, como uma nova condição de mapa chamada Ceasefire, ou cessar-fogo.",
+    "O estúdio faz questão de explicar que não se trata de um modo separado. A condição vai estar sempre ativa em pelo menos um mapa, num sistema de rodízio. \"Escolha esse mapa para o PvE, ou qualquer outro mapa para o PvPvE clássico\", resume a Embark.",
+    "## O teste que mudou os planos",
+    "A decisão vem depois de um teste de uma semana em outubro, quando o jogo ganhou a opção de jogar sem enfrentar outros jogadores. O resultado chamou atenção: o número de jogadores simultâneos voltou a subir durante o período.",
+    "Segundo a Embark, quase metade de todas as partidas do teste foi jogada em PvE, e 86% de quem respondeu à pesquisa pediu que o modo ficasse. Mas nem todos ficaram convencidos. Cerca de 30% dos jogadores que preferem o PvP disseram ser neutros ou contrários à ideia.",
+    "img: /img/arc-raiders-arc-gigante-carro-captura-oficial.jpg | No Ceasefire, os inimigos controlados pelo jogo ficam mais duros. Divulgação/Embark Studios",
+    "## Como vai funcionar",
+    "O Ceasefire tem regras próprias. Como quase todo mundo conseguia escapar com o saque no teste, a Embark vai reduzir um pouco o valor dos itens. Os drops mais raros dão lugar a mais itens de um nível abaixo.",
+    "Os Arcs, os robôs inimigos, vão ficar mais difíceis de enfrentar. Algumas sessões terão menos jogadores, dependendo do mapa. O estúdio também vai dificultar as maldades entre jogadores, já que, no teste, alguns descobriram jeitos de derrubar os outros de plataformas ou de bloquear a saída.",
+    "Nem tudo fica livre de disputa, porém. Salas trancadas com chave e o saque dos Arcs abatidos continuam sujeitos à concorrência de outros jogadores.",
+    "## O preço do PvE",
+    "A Embark admite que o teste também teve efeitos colaterais. \"Muitos de vocês perceberam que, quando os jogadores mais amigáveis foram para o PvE, as partidas de PvPvE ficaram mais agressivas e as filas ficaram mais longas\", explicou.",
+    "img: /img/arc-raiders-raider-areia-tiroteio-captura-oficial.jpg | O PvPvE clássico continua sendo o foco principal, diz a Embark. Divulgação/Embark Studios",
+    "Por isso, o estúdio quer que o Ceasefire seja uma pausa entre as partidas tradicionais, e não um substituto. \"O PvPvE clássico precisa continuar saudável e segue sendo nosso foco principal\", afirmou. A ideia é oferecer uma forma mais tranquila de terminar uma missão, testar uma arma nova ou apenas aproveitar o mundo.",
+    "Os pedidos dos fãs por chefões, incursões cooperativas e mais história não foram descartados, mas também não estão confirmados. A Embark diz que ainda estuda como seria esse conteúdo sem tirar recursos de melhorias que valem para o jogo todo.",
+    "Arc Raiders foi lançado em outubro de 2025 pela Embark, o mesmo estúdio de The Finals. É um jogo de extração: cada equipe entra no mapa, enfrenta os robôs, junta o que puder e precisa escapar viva. No modo clássico, os outros jogadores também são uma ameaça, e é justamente essa tensão que o Ceasefire tira de cena.",
+    "O jogo está disponível para PC, PS5 e Xbox Series. Na Steam brasileira, custa R$ 84,50."
+  ],
+  "imageFilename": "arc-raiders-capa-oficial-embark.jpg"
+}
