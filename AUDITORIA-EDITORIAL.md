@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1325
-- Forte: 1311
+- Total analisado: 1326
+- Forte: 1312
 - Revisar: 12
 - Prioridade: 2
 
@@ -884,6 +884,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2774 | 13 | 100 | Nuuvem dá GTA VI de presente aos 86 funcionários na véspera do lançamento | — |
 | FORTE | notícia | 2136 | 6 | 100 | Nvidia sobe preços das placas de vídeo de novo — GeForce RTX até 30% mais caras | — |
 | FORTE | notícia | 3069 | 13 | 100 | Nvidia avalia afastar Jensen Huang após segundo caso extraconjugal, e Tim Sweeney sai em defesa do CEO | — |
+| FORTE | notícia | 2780 | 13 | 100 | O Senhor dos Anéis: A Caçada a Gollum mostra Sam Heughan, de Outlander, como um dos últimos homens da Floresta das Trevas | — |
 | FORTE | notícia | 2705 | 11 | 100 | Obscurium, roguelike de cartas com o folclore brasileiro, ganha demo gratuita no Steam | — |
 | FORTE | notícia | 5436 | 28 | 100 | OD - Knock: tudo o que já sabemos do terror de Hideo Kojima, e o novo vídeo no set de captura | — |
 | FORTE | notícia | 2808 | 10 | 100 | OD - Knock ganha novo visual com Sophia Lillis, e a porta vermelha do teaser vira peça da exposição de Kojima | — |
