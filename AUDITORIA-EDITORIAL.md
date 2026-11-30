@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1321
-- Forte: 1307
+- Total analisado: 1322
+- Forte: 1308
 - Revisar: 12
 - Prioridade: 2
 
@@ -523,6 +523,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 3511 | 10 | 100 | GTA 6 ganha novas imagens de Jason e Lucia e Rockstar detalha construção da dupla | — |
 | FORTE | guia | 2712 | 13 | 100 | GTA 6: como encontrar o Lucky Dog, o cachorro de jet ski que resgata você e dá US$ 1.200 | — |
 | FORTE | notícia | 2714 | 13 | 100 | Sem disco na caixa, GTA 6 faz o maior lançamento físico do Reino Unido desde 2019 | — |
+| FORTE | guia | 3676 | 19 | 100 | GTA 6: como achar a missão secreta de Hyde Island, sobreviver ao Caçador e ganhar o rifle Island Poacher | — |
 | FORTE | notícia | 2927 | 13 | 100 | Manni L. Perez, a Lucia de GTA 6, quebra o silêncio: "Dediquei quase uma década" | — |
 | FORTE | noticia | 2506 | 10 | 100 | GTA 6 invade a vida real: Miami Beach aprova campanha de US$ 3 milhões ligada a Vice City | — |
 | FORTE | guia | 3086 | 14 | 100 | GTA 6: como ativar a missão secreta da polícia corrupta de Capri e pegar a espingarda CPD Moreland 850 | — |
