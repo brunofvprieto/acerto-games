@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1329
-- Forte: 1315
+- Total analisado: 1330
+- Forte: 1316
 - Revisar: 12
 - Prioridade: 2
 
@@ -591,6 +591,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2942 | 10 | 100 | Comparativo da Digital Foundry põe o Xbox Series X à frente do PS5 comum em GTA VI; PS5 Pro segue como a melhor versão | — |
 | FORTE | notícia | 2850 | 13 | 100 | Dylan Rourke é o Jason de GTA VI: elenco oficial sai, e os protagonistas falam pela primeira vez | — |
 | FORTE | notícia | 2676 | 13 | 100 | GTA VI esconde provas de que se passa no mesmo universo de Red Dead Redemption | — |
+| FORTE | notícia | 2761 | 11 | 100 | GTA VI vai crescer, e rápido: Rockstar está montada para a "expansão lateral", diz Jason Schreier | — |
 | FORTE | notícia | 3032 | 12 | 100 | GTA VI fatura US$ 3,79 bilhões, cerca de R$ 22,5 bilhões, no primeiro dia e vira o maior lançamento da história do entretenimento | — |
 | FORTE | notícia | 2785 | 14 | 100 | GTA VI já tem um glitch de dinheiro infinito, e muitos jogadores se recusam a usar: "Não esperei 13 anos para isso" | — |
 | FORTE | notícia | 2840 | 13 | 100 | Cuidado com o bônus do GTA+ na pré-venda de GTA VI: a assinatura renova sozinha depois do mês grátis | — |
