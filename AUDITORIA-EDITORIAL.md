@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1322
-- Forte: 1308
+- Total analisado: 1323
+- Forte: 1309
 - Revisar: 12
 - Prioridade: 2
 
@@ -494,6 +494,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | guia | 2706 | 14 | 100 | GTA 6: como entrar na base militar de Mile Zero e roubar o caça P-996 Lazer | — |
 | FORTE | notícia | 3520 | 12 | 100 | GTA 6: Bloomberg revela bastidores de oito anos de desenvolvimento e abre as portas da Rockstar | — |
 | FORTE | notícia | 2962 | 12 | 100 | GTA 6 sai da tela: Burger Shot e Cluckin' Bell abrem de verdade em Miami, e cervejas Pißwasser e Patriot ganham registro nos EUA | — |
+| FORTE | guia | 2878 | 16 | 100 | GTA 6: como abrir a sala secreta da cabana Evergreen e pegar a faca Tallaloko | — |
 | FORTE | notícia | 3448 | 10 | 100 | Caixas de GTA 6 chegam ao varejo e a embalagem pede 230 GB, acima dos 212 GB anunciados pela Rockstar | — |
 | FORTE | notícia | 1914 | 6 | 100 | GTA 6: código da mídia física no PS5 vai ter trava de região — e o Xbox saiu por cima | — |
 | FORTE | guia | 2857 | 14 | 100 | GTA 6: onde encontrar o carro do Brian, de Velozes e Furiosos, e levar de graça | — |
