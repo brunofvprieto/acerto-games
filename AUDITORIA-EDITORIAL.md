@@ -603,7 +603,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2809 | 16 | 100 | Mesmo sem disco na caixa, GTA VI estreia em primeiro nas vendas físicas do Reino Unido | — |
 | FORTE | notícia | 2740 | 13 | 100 | GTA VI terá desenho animado de Macca the Gator na TV do jogo, e o primeiro teaser já saiu | — |
 | FORTE | notícia | 2958 | 15 | 100 | GTA VI é o maior lançamento da história do PlayStation, com mais de 39 milhões de jogadores no PS5 | — |
-| FORTE | notícia | 2739 | 12 | 100 | GTA VI ocupou mais de 40% de todo o tempo de jogo no PS5 e no Xbox na semana de estreia | — |
+| FORTE | notícia | 2734 | 12 | 100 | GTA VI ocupou mais de 40% de todo o tempo de jogo no PS5 e no Xbox na semana de estreia | — |
 | FORTE | notícia | 3444 | 17 | 100 | Mapa completo de GTA VI vaza da caixa de colecionador e mostra Leonida de norte a sul | — |
 | FORTE | notícia | 2930 | 14 | 100 | Mapa oficial de GTA VI já pode ser baixado de graça, com versão para imprimir | — |
 | FORTE | notícia | 2884 | 15 | 100 | Mapa de GTA VI vaza numa vitrine da Selfridges e revela nomes de lugares de Leonida | — |
