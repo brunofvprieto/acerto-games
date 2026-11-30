@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1332
-- Forte: 1318
+- Total analisado: 1333
+- Forte: 1319
 - Revisar: 12
 - Prioridade: 2
 
@@ -1288,6 +1288,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2718 | 14 | 100 | Xenoblade Chronicles 3 recebe atualização 3.0.0 antes da versão de Switch 2, que chega em 3 de dezembro | — |
 | FORTE | notícia | 2875 | 12 | 100 | XL Games, de ArcheAge Chronicles, prepara demissões e admite que pode fechar depois de vendas fracas | — |
 | FORTE | notícia | 3530 | 10 | 100 | Game-Key Card veio para ficar no Switch 2, diz presidente da XSEED: "a pressão pela opção mais barata cresce" | — |
+| FORTE | notícia | 2720 | 11 | 100 | Yager, estúdio de Spec Ops: The Line, entra com pedido de insolvência na Alemanha | — |
 | FORTE | notícia | 2918 | 12 | 100 | Compositor de Chrono Trigger diz que talvez seja hora de encerrar Dragon Quest, depois de polêmica com o traço de Toriyama | — |
 | FORTE | notícia | 2737 | 10 | 100 | Criador de NieR compra o remake de Ocarina of Time: "Fiz NieR sob grande influência dele" | — |
 | FORTE | notícia | 2778 | 12 | 100 | Yooka-Laylee and the Impossible Lair: Definitive Edition não sai no Xbox, e a Playtonic explica: "Não é viável" | — |
