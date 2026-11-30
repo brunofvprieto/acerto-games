@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1331
-- Forte: 1317
+- Total analisado: 1332
+- Forte: 1318
 - Revisar: 12
 - Prioridade: 2
 
@@ -522,6 +522,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3349 | 7 | 100 | O guarda-roupa de Jason Duval pode ser o sinal de que GTA 6 finalmente cresceu | — |
 | FORTE | notícia | 1844 | 6 | 100 | GTA 6: Rockstar lança o Launch Trailer com a sinopse oficial e a estreia de "Flower in a Hurricane", do Justice | — |
 | FORTE | noticia | 1814 | 7 | 100 | GTA 6 transforma Miami em Vice City: letreiro gigante é aceso no Kaseya Center | — |
+| FORTE | guia | 3014 | 16 | 100 | GTA 6: onde encontrar os carros da lista de desejos do Randy, do Infernus ao Banshee | — |
 | FORTE | noticia | 3511 | 10 | 100 | GTA 6 ganha novas imagens de Jason e Lucia e Rockstar detalha construção da dupla | — |
 | FORTE | guia | 2712 | 13 | 100 | GTA 6: como encontrar o Lucky Dog, o cachorro de jet ski que resgata você e dá US$ 1.200 | — |
 | FORTE | notícia | 2714 | 13 | 100 | Sem disco na caixa, GTA 6 faz o maior lançamento físico do Reino Unido desde 2019 | — |
