@@ -1,0 +1,41 @@
+{
+  "slug": "red-dead-redemption-2-recorde-steam-105-mil-jogadores-gta-vi-sem-pc",
+  "category": "notícia",
+  "title": "Red Dead Redemption 2 bate recorde de jogadores na Steam enquanto GTA VI segue fora do PC",
+  "excerpt": "O faroeste da Rockstar chegou a 105.033 jogadores simultâneos no domingo, dez dias depois da estreia de GTA VI nos consoles. No Steam brasileiro, o jogo sai por R$ 74,97 até 7 de dezembro.",
+  "author": "Bruno Vazquez",
+  "date": "30 nov 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-11-30T10:30:00-03:00",
+  "cover": [
+    "#3a1208",
+    "#05070a"
+  ],
+  "image": "/img/red-dead-redemption-2-canoa-lago-noite-oficial-steam.jpg",
+  "imageFilename": "red-dead-redemption-2-canoa-lago-noite-oficial-steam.jpg",
+  "imageAlt": "Arthur Morgan e um companheiro de canoa num lago enevoado à noite em Red Dead Redemption 2, com o acampamento iluminado na margem",
+  "imageCredit": "Red Dead Redemption 2. Divulgação/Rockstar Games",
+  "imageOrigem": "Capa: captura oficial da página de Red Dead Redemption 2 na Steam (1920 x 1080), inédita no acervo. Corpo: arte oficial do jogo na Steam (library_hero, 3840 x 1240), inédita no acervo.",
+  "fonte": "SteamDB e API oficial da Steam",
+  "fonteUrl": "https://steamdb.info/app/1174180/charts/",
+  "observacao": "Recorde de 105.033 em 29/11: SteamDB (pico de todos os tempos) + API oficial da Steam (GetGamesByConcurrentPlayers, peak_in_game 105033) + PC Gamer (29/11, Tyler Colp, arredonda para 105 mil), GeekBlog, Tech4Gamers e GamenGuide (30/11). Hora do pico não divulgada. Recorde anterior de 99.993: KitGuru (4/2/2025) e Insider Gaming citando SteamDB; o mês diverge entre fontes (fim de janeiro ou início de fevereiro de 2025), por isso o texto diz início de 2025. Desconto de 75% também naquele recorde: KitGuru. Faixa de 40 mil a 60 mil desde então: só PC Gamer, ficou fora. Posição 18 e 63.517 jogadores às 9h09 de Brasília de 30/11: API oficial da Steam, consulta própria. Preços BR (R$ 299,90 por R$ 74,97; Ultimate R$ 499,90 por R$ 99,98; oferta até 7/12): API da Steam com cc=br + página da loja. Nome do evento de promoção é incerto (Black Friday da Steam terminou em 30/11, oferta do jogo vai até 7/12), por isso o texto não o nomeia. Zelnick em 9/11: release de resultados da Take-Two na SEC (GTA VI só PS5 e Xbox Series) + falas na teleconferência confirmadas em TweakTown e HappyGamer. Relato da GamesBeat sobre porte para PC no 1º trimestre de 2027: fonte única, fora do texto. Lançamentos de GTA V e RDR2 no PC: datas consolidadas. A confirmar pelo editor: nenhuma declaração da Rockstar sobre PC até a publicação.",
+  "body": [
+    "Red Dead Redemption 2 nunca teve tanta gente jogando ao mesmo tempo na Steam. No domingo (29), o faroeste da Rockstar chegou a 105.033 jogadores simultâneos, segundo o SteamDB. O pico veio dez dias depois da estreia de GTA VI, que saiu em 19 de novembro só para PS5 e Xbox Series.",
+    "A marca anterior, de 99.993 jogadores, era do início de 2025. O jogo levou quase dois anos para passar dela. Na manhã desta segunda (30), ainda havia mais de 60 mil pessoas no jogo, o suficiente para colocá-lo em 18º entre os mais jogados da plataforma.",
+    "O número ganha tamanho quando comparado ao topo da tabela. No mesmo horário desta segunda, Counter-Strike 2, líder absoluto da Steam, tinha cerca de 841 mil jogadores. Para um jogo de 2018, focado na campanha e sem lançamento recente de conteúdo, passar de 100 mil pessoas ao mesmo tempo é marca rara.",
+    "## O desconto ajuda, mas não explica sozinho",
+    "Red Dead Redemption 2 está com 75% de desconto na Steam até 7 de dezembro. No Brasil, a edição padrão cai de R$ 299,90 para R$ 74,97. A Ultimate Edition sai de R$ 499,90 por R$ 99,98.",
+    "Quem ainda não tem o primeiro jogo da série encontra o pacote com Red Dead Redemption e Red Dead Redemption 2 por R$ 175,21, contra R$ 549,40 do preço cheio.",
+    "O preço baixo é parte da história, mas não é novidade para o jogo. O recorde anterior também foi batido numa promoção de 75%. Desta vez, com o mesmo desconto, a procura foi maior. A diferença parece estar no calendário: o maior lançamento do ano saiu da Rockstar, e quem joga no computador ficou de fora.",
+    "img: /img/red-dead-redemption-2-canoa-lago-noite-oficial-steam.jpg | Arthur Morgan num lago à noite. Sete anos depois da versão de PC, Red Dead Redemption 2 vive seu melhor momento na Steam. Divulgação/Rockstar Games",
+    "## GTA VI ainda sem data no computador",
+    "A Rockstar não anunciou versão de GTA VI para PC. No balanço trimestral divulgado em 9 de novembro, a Take-Two listou o jogo apenas para PS5 e Xbox Series. Na teleconferência com investidores do mesmo dia, o CEO Strauss Zelnick evitou qualquer compromisso e disse que \"as experiências no console e no PC tendem a ser praticamente as mesmas\".",
+    "A espera tem precedente na casa. GTA V saiu nos consoles em setembro de 2013 e só chegou ao PC em abril de 2015. O próprio Red Dead Redemption 2 estreou no PS4 e no Xbox One em outubro de 2018 e foi lançado no computador pouco mais de um ano depois, em novembro de 2019.",
+    "Enquanto isso, a Rockstar e a Take-Two seguem agindo contra quem tenta pular a fila. Na semana passada, o Project Leonida, maior projeto não oficial para rodar GTA VI no PC, teve o servidor no Discord derrubado a pedido da Rockstar.",
+    "link: Rockstar derruba o Discord do maior projeto de GTA VI para PC, e criador de 15 anos desiste | https://acertogames.com.br/noticia/rockstar-derruba-discord-project-leonida-porte-gta-vi-pc-criador-15-anos-desiste",
+    "img: /img/red-dead-redemption-2-arthur-morgan-arte-oficial-revolver.jpg | Arte oficial de Red Dead Redemption 2. O mundo aberto anterior da Rockstar virou refúgio de quem espera GTA VI no PC. Divulgação/Rockstar Games",
+    "## Um sinal para a Rockstar",
+    "O recorde funciona como um termômetro da demanda reprimida. Quem tem só o computador não pode visitar Leonida e, ao que tudo indica, decidiu voltar ao Velho Oeste de Arthur Morgan. Pelos números, uma parte desse público nem esperou a Rockstar dizer alguma coisa sobre o PC.",
+    "Para a Take-Two, o dado chega num momento conveniente. GTA VI já é o maior lançamento da história do PlayStation, e o mercado de PC segue esperando a sua vez. Se a Rockstar repetir o roteiro de GTA V e Red Dead Redemption 2, essa versão ainda deve demorar."
+  ]
+}
