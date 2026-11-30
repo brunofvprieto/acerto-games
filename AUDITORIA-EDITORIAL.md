@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1324
-- Forte: 1310
+- Total analisado: 1325
+- Forte: 1311
 - Revisar: 12
 - Prioridade: 2
 
@@ -1151,6 +1151,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2789 | 12 | 100 | The Elder Scrolls VI: Sentinel parece mirar 2029, e Schreier diz que sabe o prazo | — |
 | FORTE | notícia | 2787 | 11 | 100 | Bethesda avisa que The Elder Scrolls VI: Sentinel ainda vai demorar, e repórter fala em mais de dois anos | — |
 | FORTE | notícia | 2966 | 10 | 100 | The Elder Scrolls VI se chama Sentinel, e o teaser aponta para Hammerfell | — |
+| FORTE | notícia | 2818 | 13 | 100 | Todd Howard confirma Hammerfell em The Elder Scrolls VI: Sentinel e diz que o jogo está "onde planejamos" | — |
 | FORTE | notícia | 2740 | 13 | 100 | The Expanse: Osiris Reborn terá legendas e interface em português do Brasil, confirma Owlcat | — |
 | FORTE | noticia | 2818 | 11 | 100 | The First Zombie inverte o apocalipse: você é o primeiro zumbi e precisa transformar Tóquio | — |
 | FORTE | notícia | 2755 | 14 | 100 | The Game Awards 2026 terá transmissão no Disney+, e a Disney promete "grandes anúncios" de jogos | — |
