@@ -1,0 +1,41 @@
+{
+  "category": "notícia",
+  "author": "Bruno Vazquez",
+  "date": "1 dez 2026",
+  "readTime": "4 min",
+  "publicadoEm": "2026-12-01T10:05:00-03:00",
+  "cover": [
+    "#ff3e9a",
+    "#120a24"
+  ],
+  "slug": "gta-vi-atualizacao-1-003-117-correcoes-missoes-travadas-clima-xbox-taxa-de-quadros",
+  "title": "GTA VI recebe a atualização 1.003 com 117 correções, de missões travadas ao clima que não mudava",
+  "excerpt": "A segunda atualização pós-lançamento é a maior até aqui: corrige bloqueios de progresso em todos os capítulos, o GPS, a taxa de quadros do Xbox Series ao retomar o jogo e itens da Ultimate Edition que não apareciam.",
+  "image": "/img/gta-vi-atualizacao-1-003-boobie-ike-celular-jack-of-hearts-oficial.jpg",
+  "imageFilename": "gta-vi-atualizacao-1-003-boobie-ike-celular-jack-of-hearts-oficial.jpg",
+  "imageAlt": "Boobie Ike, de GTA VI, com o celular na mão em frente ao Jack of Hearts, ao lado de Dre'Quan Priest",
+  "imageCredit": "Grand Theft Auto VI. Divulgação/Rockstar Games",
+  "imageOrigem": "Capa e corpo: capturas oficiais da galeria de screenshots de rockstargames.com/VI (Boobie_Ike_02 e DreQuan_Priest_04), inéditas no acervo (conferido por comparação de imagem).",
+  "fonte": "Rockstar Games (Rockstar Support)",
+  "fonteUrl": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+  "observacao": "Notas oficiais 'GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)', Rockstar Support, 30/11 (lidas na íntegra: 117 itens de primeiro nível em 10 seções, 21 em Headline Fixes). Confirmado por GGRecon, GameDaily, Endgame Tools, Playfront e Pasquale Pillitteri. Tamanhos (1,178 GB PS5; 2,34 GB Xbox): GGRecon/Push Square, Playfront, Endgame Tools, Pillitteri; as notas não trazem tamanho. Versão 01.003.000 no PS5: Endgame Tools, GGRecon, Pillitteri. Liberação em ondas no PS5: GGRecon e Endgame Tools concordam nas ondas, divergem nos horários: horários fora. Sem modo gráfico novo: Endgame Tools e Pillitteri. Fora por fonte única: o 'truque' de Quick Resume que destravaria os 30 fps no Xbox (só GTA6.house, site de fã); versão 1.0.3.0 no Xbox (só GGRecon); GTA Online.",
+  "body": [
+    "A Rockstar liberou nesta segunda (30) a atualização 1.003 de GTA VI no PS5 e no Xbox Series X|S. É a segunda desde o lançamento, em 19 de novembro, e a maior até aqui: as notas oficiais listam 117 itens, contra sete da atualização de 23 de novembro.",
+    "O pacote, chamado pela Rockstar de Title Update 930.087.001, tem cerca de 1,2 GB no PS5 e 2,3 GB no Xbox Series. No console da Sony, chegou em ondas, como a anterior.",
+    "## Progresso destravado",
+    "O primeiro item da lista é o que mais importa para quem está no meio da campanha. A Rockstar diz ter corrigido \"um número significativo de problemas em todos os capítulos que bloqueavam o progresso\". Missões opcionais travadas e missões da história que não ficavam disponíveis também entram no pacote.",
+    "Há casos específicos. No Capítulo 3, o jogador não conseguia trocar de personagem depois da missão Missing Tourists. Já a missão Fully Catered podia aparecer duas vezes e impedir a conclusão. Para esse caso, a Rockstar diz apenas que reiniciar o jogo agora resolve o problema.",
+    "No Capítulo 2, a hora do dia podia ficar congelada. E uma seção inteira, com sete itens principais, trata do comportamento dos parceiros que acompanham o jogador nas missões.",
+    "img: /img/gta-vi-atualizacao-1-003-dre-quan-estudio-oficial.jpg | Dre'Quan Priest num estúdio de gravação em Leonida. Divulgação/Rockstar Games",
+    "## O clima, de novo",
+    "Um velho conhecido volta às notas. A atualização de 23 de novembro já tinha corrigido o clima que ficava parado por longos períodos. A 1.003 trata de \"vários problemas\" que deixavam a progressão do clima travada ou mudando muito rápido, sinal de que a primeira correção não resolveu tudo.",
+    "link: Rockstar divulga as notas da primeira atualização de GTA VI: veja tudo o que foi corrigido | https://acertogames.com.br/noticia/gta-vi-notas-atualizacao-23-novembro-corrige-travamentos-salvamento-automatico-ligacoes-nivel-procurado",
+    "O GPS também foi revisto. A voz anunciava as curvas cedo demais, alguns destinos estavam errados e a linha de rota sumia do minimapa. Entram ainda correções para travamentos, telas pretas, áudio fora de sincronia e o jogador preso em primeira pessoa depois de usar o celular.",
+    "Quem comprou a Ultimate Edition ganha uma correção própria: parte do conteúdo da edição não aparecia nas lojas e negócios do jogo. E a conta BuckMe voltou a render juros, que estavam bloqueados.",
+    "## Taxa de quadros no Xbox",
+    "No Xbox Series X e S, a Rockstar corrigiu a taxa de quadros incorreta depois de retomar o jogo. As notas não trazem nenhum modo gráfico novo. GTA VI segue travado em 30 quadros por segundo em todos os consoles, posição que a Rockstar já tinha explicado antes do lançamento.",
+    "link: GTA VI roda melhor no PS5 Pro e sofre no Xbox Series S; Rockstar explica por que não há modo 60 FPS | https://acertogames.com.br/noticia/gta-vi-desempenho-ps5-pro-series-s-30-fps-quedas-rockstar-explica-sem-modo-60-fps",
+    "A lista oficial se divide em dez seções. As maiores são as correções principais e as de comportamento do jogador, com 21 itens cada, seguidas pelas de pedestres e NPCs, com 19, e pelas de gráficos, com 17. Física de veículos, parceiros, lojas e roupas, polícia e interface completam o pacote.",
+    "É o tipo de faxina que se espera de um mundo aberto do tamanho de Leonida nas primeiras semanas. Em duas atualizações, a Rockstar mudou de ritmo: da lista curta de 23 de novembro para uma limpeza ampla, com o foco no que impedia o jogador de terminar a história. O que fica de fora, por enquanto, é qualquer novidade de conteúdo."
+  ]
+}
