@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1340
-- Forte: 1326
+- Total analisado: 1341
+- Forte: 1327
 - Revisar: 12
 - Prioridade: 2
 
@@ -966,6 +966,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2797 | 9 | 100 | Fã oferece mais de 5 milhões de euros para a Ubisoft retomar o remake de Prince of Persia: As Areias do Tempo | — |
 | FORTE | notícia | 2444 | 5 | 100 | Pro Jank Footy tem data confirmada: o caos inspirado em NBA Jam chega em agosto | — |
 | FORTE | noticia | 1812 | 9 | 100 | Professor Layton and the New World of Steam finalmente ganha data de lançamento | — |
+| FORTE | notícia | 2885 | 12 | 100 | Novo Professor Layton vai levar a série ao Japão pela primeira vez, inspirado na lenda da Princesa Kaguya | — |
 | FORTE | notícia | 2803 | 12 | 100 | GTA no Brasil? Esqueça por enquanto: "Não tivemos muitas conversas sobre outro lugar", diz chefe da Rockstar | — |
 | FORTE | notícia | 2717 | 10 | 100 | PS Plus de dezembro já está liberado com Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker | — |
 | FORTE | notícia | 2799 | 9 | 100 | Death Stranding 2 chega ao PS Plus Extra em novembro, com Pirate Yakuza, Atomfall e Dragon Quest III | — |
