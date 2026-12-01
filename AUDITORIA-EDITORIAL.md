@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1339
-- Forte: 1325
+- Total analisado: 1340
+- Forte: 1326
 - Revisar: 12
 - Prioridade: 2
 
@@ -721,6 +721,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2818 | 10 | 100 | Kingdom Hearts celebra 25 anos com trailer especial e prepara nova coletânea para esta semana | — |
 | FORTE | notícia | 3547 | 14 | 100 | Kingdom Hearts 4 abre o mundo de Coco, confirma Switch 2 e finalmente marca data: fim de 2027 | — |
 | FORTE | notícia | 2786 | 11 | 100 | Nintendo cancela o Halloween de Kirby Air Riders depois de tela congelar no meio das corridas | — |
+| FORTE | notícia | 2731 | 12 | 100 | Kirby and the World Beyond sai em 4 de março de 2027, e a versão física vem mesmo em Game-Key Card | — |
 | FORTE | notícia | 3023 | 13 | 100 | Kirby and the World Beyond: Kirby vira carro, bola e flutua de guarda-chuva, revela Nintendo Dream | — |
 | FORTE | noticia | 2031 | 10 | 100 | Kirby and the World Beyond leva a série a um gigantesco mundo 3D no Switch 2 | — |
 | FORTE | notícia | 2884 | 12 | 100 | Kojima acredita que jogos em mídia física podem desaparecer em até três anos | — |
