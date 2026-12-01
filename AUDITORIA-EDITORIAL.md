@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1343
-- Forte: 1329
+- Total analisado: 1344
+- Forte: 1330
 - Revisar: 12
 - Prioridade: 2
 
@@ -726,6 +726,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3023 | 13 | 100 | Kirby and the World Beyond: Kirby vira carro, bola e flutua de guarda-chuva, revela Nintendo Dream | — |
 | FORTE | noticia | 2031 | 10 | 100 | Kirby and the World Beyond leva a série a um gigantesco mundo 3D no Switch 2 | — |
 | FORTE | notícia | 2884 | 12 | 100 | Kojima acredita que jogos em mídia física podem desaparecer em até três anos | — |
+| FORTE | notícia | 2837 | 13 | 100 | Kojima diz que pensou em vender OD - Knock com fraldas: "Não é só o número um, o número dois também vai sair" | — |
 | FORTE | notícia | 2917 | 11 | 100 | Kojima quer que PHYSINT remeta a Metal Gear, mas promete uma experiência de espionagem diferente | — |
 | FORTE | notícia | 3487 | 10 | 100 | Kojima retorna ao KOJI10 e mostra elenco inédito de PHYSINT aos apresentadores | — |
 | FORTE | notícia | 2694 | 10 | 100 | Lucro da Konami com games sobe 75% no semestre, puxado por Metal Gear, Silent Hill e eFootball | — |
