@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1341
-- Forte: 1327
+- Total analisado: 1342
+- Forte: 1328
 - Revisar: 12
 - Prioridade: 2
 
@@ -788,6 +788,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3637 | 13 | 100 | Dezoito anos depois: veja como MGS4 evoluiu do PS3 para o PS5 e o Switch 2 a três dias do lançamento | — |
 | FORTE | notícia | 2929 | 13 | 100 | Jogadores do Miami Heat ganham PS5 Pro exclusivo de GTA VI numa mala de luxo, e fãs reclamam | — |
 | FORTE | notícia | 2846 | 10 | 100 | Miami Heat mostra o uniforme Vice City de GTA 6, feito com a Cactus Jack de Travis Scott e a Nike | — |
+| FORTE | notícia | 2764 | 11 | 100 | Michael Caine, o Alfred da trilogia Batman de Christopher Nolan, morre aos 93 anos | — |
 | FORTE | notícia | 1789 | 6 | 100 | Demanda por memória para IA aumenta pressão sobre cadeia que também abastece hardware gamer | texto curto |
 | FORTE | notícia | 2950 | 12 | 100 | Microsoft oferece saída voluntária a 60 mil funcionários, e o Xbox está na lista | — |
 | FORTE | notícia | 2725 | 11 | 100 | MIMESIS faz um ano com atualização de paranoia, mapa novo e 60% de desconto | — |
