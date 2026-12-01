@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1336
-- Forte: 1322
+- Total analisado: 1340
+- Forte: 1326
 - Revisar: 12
 - Prioridade: 2
 
@@ -458,6 +458,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 6244 | 23 | 100 | Equipe de Gears of War: E-Day teme demissões após lançamento e possível perda de bônus | — |
 | FORTE | noticia | 2056 | 9 | 100 | Gears of War: E-Day está pronto: jogo entra em fase gold e ganha data de pré-instalação | — |
 | FORTE | noticia | 2910 | 9 | 100 | Gears of War: E-Day dobra recorde de Gears 5 no Steam antes do lançamento geral | — |
+| FORTE | notícia | 2713 | 10 | 100 | Gears of War: E-Day abre a Temporada 2: Legacy com Myrrah, Wingman permanente e mapas clássicos refeitos em Kalona | — |
 | FORTE | notícia | 2719 | 10 | 100 | Gears of War: E-Day teria vendido pouco mais de 400 mil cópias, com a maior parte do público no Game Pass | — |
 | FORTE | notícia | 3143 | 9 | 100 | GeForce NOW libera os controles do DLSS 4.5 e recebe Enshrouded 1.0 e Boltgun 2 | — |
 | FORTE | notícia | 2753 | 13 | 100 | World of Warcraft: Forever chega ao GeForce NOW com recompensa grátis e addons do CurseForge; serviço terá 24 jogos em novembro | — |
@@ -576,6 +577,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2792 | 12 | 100 | Brasileiro batzera bate o recorde mundial de speedrun de GTA San Andreas com 2h50min30s | — |
 | FORTE | notícia | 4493 | 26 | 100 | De 1997 a GTA 6: reveja os trailers oficiais de todos os GTAs antes do lançamento | — |
 | FORTE | notícia | 2741 | 13 | 100 | GTA VI já vendeu quase 45 milhões de cópias, estima consultoria; 61% dos donos de PS5 nos EUA jogaram no lançamento | — |
+| FORTE | notícia | 2827 | 11 | 100 | GTA VI recebe a atualização 1.003 com 117 correções, de missões travadas ao clima que não mudava | — |
 | FORTE | notícia | 2814 | 10 | 100 | GTA VI precisa faturar US$ 1,9 bilhão em três dias para agradar investidores, diz Bank of America | — |
 | FORTE | notícia | 2993 | 13 | 100 | Caixa brasileira de GTA VI aparece na Kabum e confirma: legendas em português, sem dublagem e sem disco | — |
 | FORTE | notícia | 3080 | 12 | 100 | Leitor mostra o que vem na caixa de GTA VI: pôster dupla face, código do jogo e nenhum disco | — |
@@ -965,6 +967,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2444 | 5 | 100 | Pro Jank Footy tem data confirmada: o caos inspirado em NBA Jam chega em agosto | — |
 | FORTE | noticia | 1812 | 9 | 100 | Professor Layton and the New World of Steam finalmente ganha data de lançamento | — |
 | FORTE | notícia | 2803 | 12 | 100 | GTA no Brasil? Esqueça por enquanto: "Não tivemos muitas conversas sobre outro lugar", diz chefe da Rockstar | — |
+| FORTE | notícia | 2717 | 10 | 100 | PS Plus de dezembro já está liberado com Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker | — |
 | FORTE | notícia | 2799 | 9 | 100 | Death Stranding 2 chega ao PS Plus Extra em novembro, com Pirate Yakuza, Atomfall e Dragon Quest III | — |
 | FORTE | notícia | 2760 | 10 | 100 | Sony antecipa Dragon Quest III HD-2D Remake e Dynasty Warriors: Origins no PS Plus Extra | — |
 | FORTE | notícia | 2536 | 9 | 100 | Red Dead Redemption 2 também sai do PS Plus Extra em 17 de novembro, junto com GTA V e mais nove jogos | — |
@@ -1216,6 +1219,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | review | 4535 | 23 | 100 | Valor Mortis leva o parkour de Ghostrunner a uma Europa napoleônica em ruínas | — |
 | FORTE | notícia | 2768 | 12 | 100 | Valor Mortis se paga em sete dias, mesmo lançado no Game Pass | — |
 | FORTE | notícia | 4076 | 15 | 100 | Valve admite que Next Fest expôs jogos de IA de baixa qualidade, mas diz que não vai barrar a ferramenta | — |
+| FORTE | notícia | 2898 | 10 | 100 | Valve cancela o Steam Next Fest de fevereiro de 2027 e admite que a fila de revisão saiu do controle | — |
 | FORTE | notícia | 3507 | 6 | 100 | Vídeo vazado do cancelado Kingdom Hearts: Missing-Link mostra astronautas empunhando Keyblade — e os fãs enlouqueceram | — |
 | FORTE | noticia | 3860 | 14 | 100 | Suposto vazamento da EB Games revela novo Mario Sluggers, Metroid: Ravenous e datas para jogos da Nintendo | — |
 | FORTE | noticia | 3642 | 10 | 100 | Vendas de consoles nos EUA têm pior agosto desde 2013; Xbox cai 31% e Switch 2 lidera | — |
