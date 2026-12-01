@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1342
-- Forte: 1328
+- Total analisado: 1343
+- Forte: 1329
 - Revisar: 12
 - Prioridade: 2
 
@@ -210,6 +210,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2094 | 5 | 100 | O cara que vazou GTA 6 saiu do hospital e vai encarar um novo julgamento | — |
 | FORTE | notícia | 2751 | 11 | 100 | Arkane Lyon tem até 13 de novembro para encontrar comprador, e Marvel's Blade estaria na reta final | — |
 | FORTE | notícia | 2944 | 14 | 100 | Sindicato acusa Microsoft de sabotar Marvel's Blade para justificar o fechamento da Arkane Lyon | — |
+| FORTE | notícia | 2798 | 12 | 100 | Xbox está perto de vender a Arkane Lyon, e Marvel's Blade pode sair em 2028 no Game Pass, com Deadpool e Doutor Estranho | — |
 | FORTE | notícia | 2801 | 14 | 100 | Arknights: Endfield, indicado ao The Game Awards, leva os jogadores ao Mundo dos Cogumelos em 25 de novembro, com Mimino de graça | — |
 | FORTE | notícia | 3842 | 13 | 100 | Arknights: Endfield chega ao Steam com Santuário de Tinta, Si e Argent Flow | — |
 | FORTE | noticia | 5042 | 17 | 100 | Armed Fantasia tem desenvolvimento descontinuado pela Digital Bros após anos de produção | — |
