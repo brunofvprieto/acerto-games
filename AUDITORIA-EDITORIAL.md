@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1340
-- Forte: 1326
+- Total analisado: 1339
+- Forte: 1325
 - Revisar: 12
 - Prioridade: 2
 
@@ -577,7 +577,6 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2792 | 12 | 100 | Brasileiro batzera bate o recorde mundial de speedrun de GTA San Andreas com 2h50min30s | — |
 | FORTE | notícia | 4493 | 26 | 100 | De 1997 a GTA 6: reveja os trailers oficiais de todos os GTAs antes do lançamento | — |
 | FORTE | notícia | 2741 | 13 | 100 | GTA VI já vendeu quase 45 milhões de cópias, estima consultoria; 61% dos donos de PS5 nos EUA jogaram no lançamento | — |
-| FORTE | notícia | 2827 | 11 | 100 | GTA VI recebe a atualização 1.003 com 117 correções, de missões travadas ao clima que não mudava | — |
 | FORTE | notícia | 2814 | 10 | 100 | GTA VI precisa faturar US$ 1,9 bilhão em três dias para agradar investidores, diz Bank of America | — |
 | FORTE | notícia | 2993 | 13 | 100 | Caixa brasileira de GTA VI aparece na Kabum e confirma: legendas em português, sem dublagem e sem disco | — |
 | FORTE | notícia | 3080 | 12 | 100 | Leitor mostra o que vem na caixa de GTA VI: pôster dupla face, código do jogo e nenhum disco | — |
