@@ -525,7 +525,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2786 | 10 | 100 | Grotti Cheetah de GTA VI vira carro de verdade e está à venda por 1 milhão de libras em Londres | — |
 | FORTE | artigo | 4394 | 18 | 100 | Guia de GTA 6: como começar bem, com as armas grátis do início, o caminho do dinheiro e o que não perder nas Keys | — |
 | FORTE | notícia | 3349 | 7 | 100 | O guarda-roupa de Jason Duval pode ser o sinal de que GTA 6 finalmente cresceu | — |
-| FORTE | guia | 2797 | 14 | 100 | GTA 6: como achar as quatro vítimas e desmascarar Karen, a segunda serial killer de Leonida | — |
+| FORTE | guia | 2784 | 14 | 100 | GTA 6: como achar as quatro vítimas e desmascarar Karen, a segunda serial killer de Leonida | — |
 | FORTE | notícia | 1844 | 6 | 100 | GTA 6: Rockstar lança o Launch Trailer com a sinopse oficial e a estreia de "Flower in a Hurricane", do Justice | — |
 | FORTE | noticia | 1814 | 7 | 100 | GTA 6 transforma Miami em Vice City: letreiro gigante é aceso no Kaseya Center | — |
 | FORTE | guia | 3086 | 16 | 100 | GTA 6: onde encontrar os carros da lista de desejos do Randy, do Infernus ao Banshee | — |
