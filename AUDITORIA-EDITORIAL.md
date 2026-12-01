@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1346
-- Forte: 1332
+- Total analisado: 1347
+- Forte: 1333
 - Revisar: 12
 - Prioridade: 2
 
@@ -445,6 +445,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2868 | 15 | 100 | Game Pass confirma Nubby's Number Factory e Mr. Magpie's Harmless Card Game no início de 2027 | — |
 | FORTE | notícia | 2472 | 5 | 100 | Esse cara tá criando cartuchos físicos pra jogos de Steam — e o resultado é surpreendentemente incrível | — |
 | FORTE | notícia | 3720 | 5 | 100 | Saiu do cinema ainda vibrando com The Odyssey? A Polygon listou 10 jogos pra manter o clima | — |
+| FORTE | notícia | 3611 | 17 | 100 | GF1 Neptune roda jogos de 32X em público pela primeira vez, e GamesCare mostra flashcart de Neo Geo e rede online para consoles antigos | — |
 | FORTE | artigo | 4052 | 17 | 100 | Gamescom começa amanhã: o que esperar, o que provavelmente não vai aparecer e por que vale ficar acordado até meia-noite | — |
 | FORTE | especial | 5467 | 17 | 100 | Gamescom 2026: o que esperar da maior feira de games do mundo | — |
 | FORTE | notícia | 2848 | 12 | 100 | gamescom asia 2026 bate recorde internacional, com 219 mil visitantes de 113 países | — |
