@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1347
-- Forte: 1333
+- Total analisado: 1348
+- Forte: 1334
 - Revisar: 12
 - Prioridade: 2
 
@@ -767,6 +767,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1784 | 5 | 100 | Marvel Rivals na 9ª temporada e a galera já tá de saco cheio do caos visual | texto curto |
 | FORTE | notícia | 4906 | 14 | 100 | Marvel na San Diego Comic-Con 2026: o resumo de tudo que a Casa das Ideias anunciou | — |
 | FORTE | noticia | 3277 | 12 | 100 | Marvel's Wolverine chega hoje ao PS5 e Insomniac explica como transformou Logan em algo muito diferente de Spider-Man | — |
+| FORTE | notícia | 2730 | 12 | 100 | Marvel's Iron Man é confirmado para PS5, Xbox Series e PC, e o primeiro trailer chega nesta quinta | — |
 | FORTE | notícia | 2712 | 13 | 100 | Marvel's Wolverine despenca nas vendas de outubro nos EUA: do 1º para o 14º lugar | — |
 | FORTE | notícia | 2276 | 5 | 100 | Marvel's Wolverine terá cenas com Logan sem roupa, revela classificação da ESRB | — |
 | FORTE | notícia | 1928 | 5 | 100 | Marvel's Wolverine solta trailer brutal, revela Lady Letal e crava lançamento pra setembro | — |
