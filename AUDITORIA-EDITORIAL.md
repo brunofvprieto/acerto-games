@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1348
-- Forte: 1334
+- Total analisado: 1351
+- Forte: 1337
 - Revisar: 12
 - Prioridade: 2
 
@@ -327,7 +327,9 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 2581 | 13 | 100 | Cyberpunk 2077 chega à Battle.net e parceria entre CD Projekt Red e Blizzard ganha novos crossovers | — |
 | FORTE | notícia | 2777 | 13 | 100 | Cyberpunk 2077 tem maior pico na Steam desde 2023 e lidera vendas no Brasil | — |
 | FORTE | notícia | 2186 | 10 | 100 | Hideo Kojima volta a Night City como Hideyoshi Oshima em Cyberpunk: Edgerunners 2 | — |
+| FORTE | notícia | 2748 | 10 | 100 | Dan Clancy deixa o comando da Twitch depois de quase quatro anos como CEO | — |
 | FORTE | notícia | 2968 | 11 | 100 | Criador de Forza Motorsport, Dan Greenawalt deixa a Microsoft após 27 anos | — |
+| FORTE | notícia | 2731 | 9 | 100 | Dan Houser, ex-Rockstar, confirma jogo de mundo aberto de comédia e promete revelação em 2027: "Está ficando muito divertido" | — |
 | FORTE | notícia | 1878 | 6 | 100 | Dan Houser revela primeiros detalhes dos jogos da Absurd Ventures após deixar a Rockstar | — |
 | FORTE | notícia | 2797 | 10 | 100 | FromSoftware desliga servidores de Dark Souls 2 e Dark Souls 3 em todas as plataformas, sem previsão de volta | — |
 | FORTE | notícia | 2775 | 11 | 100 | Dark Souls 2 e 3 voltam a ter modo online depois de quase duas semanas, e FromSoftware não explica o que houve | — |
@@ -767,7 +769,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1784 | 5 | 100 | Marvel Rivals na 9ª temporada e a galera já tá de saco cheio do caos visual | texto curto |
 | FORTE | notícia | 4906 | 14 | 100 | Marvel na San Diego Comic-Con 2026: o resumo de tudo que a Casa das Ideias anunciou | — |
 | FORTE | noticia | 3277 | 12 | 100 | Marvel's Wolverine chega hoje ao PS5 e Insomniac explica como transformou Logan em algo muito diferente de Spider-Man | — |
-| FORTE | notícia | 2730 | 12 | 100 | Marvel's Iron Man é confirmado para PS5, Xbox Series e PC, e o primeiro trailer chega nesta quinta | — |
+| FORTE | notícia | 2744 | 12 | 100 | Marvel's Iron Man é confirmado para PS5, Xbox Series e PC, e o primeiro trailer chega nesta quinta | — |
 | FORTE | notícia | 2712 | 13 | 100 | Marvel's Wolverine despenca nas vendas de outubro nos EUA: do 1º para o 14º lugar | — |
 | FORTE | notícia | 2276 | 5 | 100 | Marvel's Wolverine terá cenas com Logan sem roupa, revela classificação da ESRB | — |
 | FORTE | notícia | 1928 | 5 | 100 | Marvel's Wolverine solta trailer brutal, revela Lady Letal e crava lançamento pra setembro | — |
@@ -1113,6 +1115,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2407 | 5 | 100 | StarCraft na BlizzCon: a Blizzard está nos dando pistas de um novo jogo ou a gente tá vendo coisa? | — |
 | FORTE | noticia | 5961 | 23 | 100 | StarCraft está de volta: novo jogo chega em 2030 e primeiro trailer marca uma nova era para a franquia | — |
 | FORTE | notícia | 2328 | 5 | 100 | Stardew Valley quase não existiu: o PC de Eric Barone morreu e ele não tinha backup nenhum | — |
+| FORTE | notícia | 2779 | 12 | 100 | State of Decay 3 ganha nova publicadora e chega em acesso antecipado no PC em 2 de março; PS5 e Xbox ficam para depois | — |
 | FORTE | notícia | 6101 | 26 | 100 | State of Decay 3 abre caminho para o beta — e seu maior desafio não é fazer um mapa quatro vezes maior | — |
 | FORTE | notícia | 1861 | 8 | 100 | PlayStation anuncia State of Play duplo para 3 de setembro — e Final Fantasy VII Revelation fecha o evento | — |
 | FORTE | Notícias | 5475 | 29 | 100 | State of Play de setembro de 2026: veja todos os anúncios e trailers | — |
