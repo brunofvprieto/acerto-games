@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1363
-- Forte: 1349
+- Total analisado: 1364
+- Forte: 1350
 - Revisar: 12
 - Prioridade: 2
 
@@ -193,6 +193,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2857 | 13 | 100 | AION 2 ganha os prêmios de Excelência e de Jogo Popular no Korea Game Awards 2026 | — |
 | FORTE | notícia | 3087 | 13 | 100 | Alien: Isolation 2 terá edição física, modo foto e um Xenomorfo que caça usando o mau tempo | — |
 | FORTE | notícia | 2753 | 10 | 100 | Alien: Isolation 2 mantém o Xenomorfo imortal: "Não há escapatória, você não pode matá-lo" | — |
+| FORTE | notícia | 3228 | 14 | 100 | Prime libera seis jogos de PC em dezembro, com Warhammer 40,000: Space Marine e Bloodshed já disponíveis | — |
 | FORTE | notícia | 2859 | 10 | 100 | Prime libera sete jogos de PC em novembro, com Jurassic World Evolution 2 e Squirrel with a Gun | — |
 | FORTE | notícia | 2738 | 13 | 100 | Adolescente desaparecida há mais de 500 dias é resgatada nos EUA após pedir ajuda a jogador de Among Us | — |
 | FORTE | review | 14796 | 39 | 100 | Análise: Death Stranding 2 é uma obra-prima exuberante — Kojima entrega um dos grandes jogos da geração | — |
