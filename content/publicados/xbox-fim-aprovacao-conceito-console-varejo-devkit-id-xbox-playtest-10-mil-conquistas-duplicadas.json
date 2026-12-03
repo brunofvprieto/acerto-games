@@ -1,0 +1,39 @@
+{
+  "category": "notícia",
+  "author": "Bruno Vazquez",
+  "date": "3 dez 2026",
+  "readTime": "4 min",
+  "publicadoEm": "2026-12-03T10:00:00-03:00",
+  "cover": [
+    "#0e3b12",
+    "#030803"
+  ],
+  "slug": "xbox-fim-aprovacao-conceito-console-varejo-devkit-id-xbox-playtest-10-mil-conquistas-duplicadas",
+  "title": "Xbox acaba com a aprovação de conceito e deixa estúdios usarem console comprado em loja como devkit",
+  "excerpt": "A Microsoft cortou a etapa que avaliava a ideia do jogo antes do desenvolvimento, liberou o Xbox de varejo como kit de desenvolvimento para o ID@Xbox e anunciou o fim das conquistas duplicadas entre console e PC.",
+  "image": "/img/xbox-cli-desenvolvedores-terminal-xbox-wire-oficial.jpg",
+  "imageAlt": "Tela de terminal da nova Xbox CLI, com o logotipo do Xbox desenhado em caracteres verdes sobre fundo preto",
+  "imageCredit": "Divulgação/Xbox",
+  "imageFilename": "xbox-cli-desenvolvedores-terminal-xbox-wire-oficial.jpg",
+  "imageOrigem": "Capa: imagem oficial do post do Xbox Wire de 2/12/2026 (og:image, 2560 x 1440), inédita no acervo.",
+  "fonte": "Xbox Wire",
+  "fonteUrl": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+  "observacao": "Post 'Making It Easier to Build and Ship Games on XBOX', Xbox Wire, 2/12/2026, assinado por Scott Van Vliet, CTO do Xbox (o metadado da página traz Mike Nelson, editor do Xbox Wire; a assinatura visível é de Van Vliet). Fim da aprovação de conceito e 'até 14 dias úteis', console de varejo como devkit para membros do ID@Xbox a partir de 2/12, Playtest com até 10 mil jogadores sem certificação, códigos de review de uso único a partir de 4/12, FSR 4.1.2 e 4.1.2 Lite, PlayFab Foundation Mode sem custo, Xbox CLI em prévia pública no GitHub e fim das conquistas duplicadas: Xbox Wire, Noisy Pixel (2/12) e WindowsForum (2/12). O post não traz data de entrada em vigor da regra de conquistas, nem texto da política; nada disso entra. Detalhes que só o WindowsForum traz (seção 10.1 da política, versão 7.20, regras de plataforma do Playtest, NDA da documentação do devkit) ficaram de fora. Compilador xdxc.exe (4 a 5 vezes mais rápido, até 16% de ganho em execução) e PC Remote Tools: Xbox Wire e Noisy Pixel. Matéria anterior do site sobre FSR 4.1 (21/10) usada como contexto.",
+  "body": [
+    "A Microsoft mexeu no caminho que um jogo percorre até chegar ao Xbox. Em post publicado nesta quarta, 2, no Xbox Wire, o diretor de tecnologia do Xbox, Scott Van Vliet, anunciou o fim da aprovação de conceito, a etapa em que a empresa avaliava a ideia de um jogo antes do envio. No mesmo pacote, estúdios do programa ID@Xbox passam a poder usar um console comprado em loja como kit de desenvolvimento.",
+    "Segundo a empresa, o corte da aprovação de conceito \"economiza até 14 dias úteis de revisão adicional\" e encurta os formulários de envio. As checagens de identidade, jurídicas, de segurança e a certificação do lançamento continuam. O que sai é a etapa em que o estúdio precisava convencer a plataforma de que o projeto merecia existir antes de mostrar o jogo.",
+    "## O console da loja vira devkit",
+    "A mudança mais concreta para estúdios pequenos é o hardware. Até aqui, desenvolver para Xbox passava por pedir kits de desenvolvimento dedicados. Agora, membros do ID@Xbox podem ativar um Xbox de varejo como devkit, sem solicitar equipamento específico antes. A liberação vale desde esta quarta, segundo o post.",
+    "Para quem desenvolve fora dos grandes polos, é a barreira de entrada que mais pesa. Um estúdio independente brasileiro, que importa equipamento com câmbio e impostos, deixa de depender de um kit especial para começar a testar o jogo no console. Basta o mesmo Xbox Series que está na casa de qualquer jogador.",
+    "## Testes com 10 mil jogadores",
+    "O Playtest, ferramenta de testes fechados da plataforma, também cresce. Os estúdios podem distribuir builds privadas para até 10 mil jogadores no PC e nos consoles Xbox, sem passar pela certificação e sem montar uma página completa na loja. A partir desta sexta, 4, chegam os códigos de review de uso único: o jornalista ou criador de conteúdo resgata o código, instala a build e joga.",
+    "O pacote técnico inclui o FSR 4.1.2 e a versão Lite do upscaling da AMD, agora disponíveis no Xbox, e o PlayFab Foundation Mode liberado para todos os jogos da plataforma. O modo dá acesso sem custo extra a serviços como matchmaking, rede para grupos, progressão e economia de jogo, para jogadores de qualquer plataforma.",
+    "link: FSR 4.1 chega ao Xbox Series X|S, e o Project Helix vai usar o FSR Diamond | https://acertogames.com.br/noticia/fsr-4-1-xbox-series-x-s-project-helix-fsr-diamond",
+    "A Microsoft também lançou a Xbox CLI, ferramenta de linha de comando em prévia pública no GitHub. Ela transforma tarefas do Partner Center, como configurar o jogo, as sandboxes e as contas de teste, em rotinas que podem ser automatizadas, inclusive por agentes de inteligência artificial. No GDK, o compilador experimental xdxc.exe promete compilar shaders de quatro a cinco vezes mais rápido.",
+    "## Fim das conquistas duplicadas",
+    "Para o jogador, a novidade mais visível está no fim do post. A Microsoft vai atualizar as políticas de loja, conquistas e Gamerscore, começando pelo fim das conquistas duplicadas para a mesma experiência em plataformas diferentes. Na prática, é o fim dos jogos que saem em versões separadas para console e PC, cada uma com sua lista, e permitem somar o mesmo Gamerscore duas vezes.",
+    "O post não informa quando a regra passa a valer, nem se atinge jogos que já estão na loja. Sem esse detalhe, a medida por enquanto vale como sinal de direção.",
+    "## Uma plataforma mais aberta",
+    "O conjunto conversa com o momento do Xbox. A marca leva seus jogos para PlayStation e Switch 2, trata o PC como parte da mesma plataforma e prepara o Project Helix como uma família de dispositivos. Num cenário em que os exclusivos ficaram para trás, a disputa passa a ser por catálogo, e catálogo depende de estúdio disposto a lançar no console. Tirar a aprovação de conceito e o devkit do caminho é a forma mais direta de reduzir o custo de dizer sim."
+  ]
+}
