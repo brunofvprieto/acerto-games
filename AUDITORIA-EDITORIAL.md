@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1351
-- Forte: 1337
+- Total analisado: 1356
+- Forte: 1342
 - Revisar: 12
 - Prioridade: 2
 
@@ -380,6 +380,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2290 | 7 | 100 | Dragon Ball: Sparking! Zero mostra DLC "Super Limit-Breaking NEO" e update grátis com 33 lutadores novos | — |
 | FORTE | notícia | 2781 | 11 | 100 | Dragon Ball Xenoverse 2 faz 10 anos com o Festival Final dos Universos, que dá itens para Xenoverse 3 | — |
 | FORTE | noticia | 1909 | 8 | 100 | Dragon Quest supera 100 milhões de unidades vendidas no ano de seu 40º aniversário | — |
+| FORTE | notícia | 2779 | 10 | 100 | Dragon Quest Monsters: The Withered World chega hoje com Bianca e Nera, de Dragon Quest V, e mais de 500 monstros | — |
 | FORTE | noticia | 3693 | 16 | 100 | Dragon's Dogma 2: Dark Arisen ganha trailer principal com Norgan, novos monstros e desafios | — |
 | FORTE | notícia | 3600 | 11 | 100 | EA relança 25 clássicos do PC, de Wing Commander a Road Rash, e GOG leva o Galaxy ao Linux no primeiro showcase | — |
 | FORTE | notícia | 3596 | 14 | 100 | "A moral está péssima": funcionários da EA relatam pressão por IA e demissões em segredo | — |
@@ -611,6 +612,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2766 | 14 | 100 | GTA VI pode bater recorde de download, e operadoras britânicas já se preparam para a estreia | — |
 | FORTE | notícia | 2786 | 13 | 100 | GTA VI deve sair com cortes no Japão: classificação não cita sexo nem drogas, e versão é 1,2 GB menor | — |
 | FORTE | notícia | 2821 | 12 | 100 | Jason de GTA VI foi inspirado em Steve McQueen e em veteranos do Exército, explica Rockstar | — |
+| FORTE | notícia | 2930 | 10 | 100 | Sem disco na caixa, GTA VI tira de Ocarina of Time o posto de jogo físico mais vendido de 2026 nos EUA | — |
 | FORTE | notícia | 2718 | 14 | 100 | Dublador de Gojo em inglês gravou para GTA VI sem saber que era o jogo: "Imagina o meu susto" | — |
 | FORTE | notícia | 2809 | 16 | 100 | Mesmo sem disco na caixa, GTA VI estreia em primeiro nas vendas físicas do Reino Unido | — |
 | FORTE | notícia | 2740 | 13 | 100 | GTA VI terá desenho animado de Macca the Gator na TV do jogo, e o primeiro teaser já saiu | — |
@@ -833,6 +835,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 1828 | 6 | 100 | Modern Warfare 4 terá downloads separados no PS5; veja quanto espaço cada modo ocupa | — |
 | FORTE | notícia | 2823 | 12 | 100 | Modern Warfare 4: Temporada 1 chega na madrugada de 6 de novembro com Shoot House, nova área no DMZ e duas armas | — |
 | FORTE | notícia | 3141 | 15 | 100 | Modern Warfare 4: Temporada 1 já está no ar, e o Passe de Batalha leva quem chega tarde direto ao nível 50 | — |
+| FORTE | notícia | 3487 | 10 | 100 | Modern Warfare 4: Temporada 1 Recarregada leva modo sem PvP à DMZ e abre teste grátis de 18 a 21 de dezembro | — |
 | FORTE | notícia | 2488 | 11 | 100 | Modern Warfare 4 mostra o multijogador: 12 mapas novos, Ground War e um mapa que se remonta a cada rodada | — |
 | FORTE | notícia | 2710 | 8 | 100 | Trilha de Modern Warfare 4 sai com 35 faixas, gayageum coreano e a volta de Stephen Barton à série | — |
 | FORTE | notícia | 2745 | 13 | 100 | Monster Hunter Outlanders recebe Freya e Stylia, e Nergigante chega em 4 de dezembro | — |
@@ -1277,9 +1280,11 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3038 | 10 | 100 | Xbox admite que avaliar jogos no console tem "passos demais" depois que Modern Warfare 4 ficou sem nota no Metacritic | — |
 | FORTE | notícia | 3153 | 11 | 100 | Xbox prepara mais três rodadas de demissões, e estudo interno avaliou venda ou spinoff, diz Fortune | — |
 | FORTE | notícia | 3226 | 10 | 100 | Xbox libera Disc-to-Digital para todos e transforma discos físicos em licenças digitais | — |
+| FORTE | notícia | 3478 | 10 | 100 | Xbox acaba com a aprovação de conceito e deixa estúdios usarem console comprado em loja como devkit | — |
 | FORTE | notícia | 2065 | 5 | 100 | Usuário recuperou as fotos do filho bebê após suspensão no Xbox — mas só porque o caso viralizou | — |
 | FORTE | notícia | 2819 | 12 | 100 | Xbox coloca fundo de tela de GTA VI automaticamente nos consoles e lança fundo dinâmico de Halo | — |
 | FORTE | notícia | 2775 | 12 | 100 | Game Pass recebe The Outlast Trials, Hela e Arkheron até 1º de dezembro; veja os nove jogos | — |
+| FORTE | notícia | 3060 | 10 | 100 | Game Pass fecha 2026 com Schedule I, The Precinct e The Outer Worlds 2 no Premium; DLCs da Bethesda chegam em 17 de dezembro | — |
 | FORTE | noticia | 1859 | 10 | 100 | Xbox Game Pass anuncia Gears of War: E-Day, Minecraft Dungeons II, Dune: Awakening e mais jogos | — |
 | FORTE | notícia | 2495 | 5 | 100 | Halo: Campaign Evolved lidera a segunda leva do Game Pass em julho — e tem mais coisa boa vindo | — |
 | FORTE | notícia | 2820 | 10 | 100 | Game Pass de novembro começa com Gravhounds e reúne sete jogos confirmados, nenhum para Xbox One | — |
