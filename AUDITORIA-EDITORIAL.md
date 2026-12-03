@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1359
-- Forte: 1345
+- Total analisado: 1360
+- Forte: 1346
 - Revisar: 12
 - Prioridade: 2
 
@@ -203,6 +203,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2034 | 5 | 100 | GTA 6 deveria custar US$ 200? Analista acha que a Rockstar tá vendendo barato | — |
 | FORTE | notícia | 3132 | 6 | 100 | Analista avisa: o fim dos jogos físicos no PS5 pode fechar as lojas de games de vez | — |
 | FORTE | Artigos | 5915 | 15 | 100 | Antes de Phantom Blade Zero: conheça os jogos que deram origem ao universo da S-GAME | — |
+| FORTE | notícia | 2730 | 11 | 100 | Arc Raiders chega de surpresa ao Xbox Game Pass, cinco dias antes da volta do PvE | — |
 | FORTE | notícia | 2782 | 12 | 100 | Arc Raiders traz o PvE de volta em 8 de dezembro, agora de forma permanente, com a condição de mapa Ceasefire | — |
 | FORTE | notícia | 3576 | 11 | 100 | ARC Raiders e The Finals terão adaptações para cinema e TV com a Chernin | — |
 | FORTE | notícia | 2861 | 11 | 100 | ArcheAge Chronicles entra em acesso antecipado na terça (3) com servidor no Brasil, mas sem português | — |
