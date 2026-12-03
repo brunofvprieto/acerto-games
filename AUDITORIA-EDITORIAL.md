@@ -1284,7 +1284,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3038 | 10 | 100 | Xbox admite que avaliar jogos no console tem "passos demais" depois que Modern Warfare 4 ficou sem nota no Metacritic | — |
 | FORTE | notícia | 3153 | 11 | 100 | Xbox prepara mais três rodadas de demissões, e estudo interno avaliou venda ou spinoff, diz Fortune | — |
 | FORTE | notícia | 3226 | 10 | 100 | Xbox libera Disc-to-Digital para todos e transforma discos físicos em licenças digitais | — |
-| FORTE | notícia | 3478 | 10 | 100 | Xbox acaba com a aprovação de conceito e deixa estúdios usarem console comprado em loja como devkit | — |
+| FORTE | notícia | 4664 | 14 | 100 | Xbox acaba com a aprovação de conceito e deixa estúdios usarem console comprado em loja como devkit | — |
 | FORTE | notícia | 2065 | 5 | 100 | Usuário recuperou as fotos do filho bebê após suspensão no Xbox — mas só porque o caso viralizou | — |
 | FORTE | notícia | 2819 | 12 | 100 | Xbox coloca fundo de tela de GTA VI automaticamente nos consoles e lança fundo dinâmico de Halo | — |
 | FORTE | notícia | 2775 | 12 | 100 | Game Pass recebe The Outlast Trials, Hela e Arkheron até 1º de dezembro; veja os nove jogos | — |
