@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1365
-- Forte: 1351
+- Total analisado: 1366
+- Forte: 1352
 - Revisar: 12
 - Prioridade: 2
 
@@ -1253,6 +1253,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3880 | 13 | 100 | WARDOGS chega à Temporada 3 em 12 de novembro com mapa urbano, 185 mil contas banidas e progressão mais lenta | — |
 | FORTE | notícia | 2716 | 11 | 100 | Warframe: Tau chega em 9 de dezembro de graça e leva o jogo a um novo sistema solar: "Seria um Warframe 2" | — |
 | FORTE | notícia | 2772 | 13 | 100 | Warhammer 40,000: Dark Heresy, dos criadores de Rogue Trader, sai em 28 de janeiro de 2027 | — |
+| FORTE | notícia | 2841 | 14 | 100 | Warhammer Age of Sigmar: Deathmaster mostra o assassino Skaven matando no escuro e à vista de todos | — |
 | FORTE | notícia | 2899 | 12 | 100 | Warhorse, de Kingdom Come: Deliverance 2, sofre ataque hacker e fala em incidente sério | — |
 | FORTE | notícia | 2811 | 13 | 100 | Warren Spector critica o bilhão de dólares de GTA VI: "Espero que seja o último do tipo" | — |
 | FORTE | notícia | 2844 | 11 | 100 | Warzone ganha clima dinâmico e dois mapas na Temporada 1, Conflito de Hajin, que sai às 2h de 6 de novembro | — |
