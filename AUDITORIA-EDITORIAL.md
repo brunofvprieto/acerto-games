@@ -774,7 +774,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 4906 | 14 | 100 | Marvel na San Diego Comic-Con 2026: o resumo de tudo que a Casa das Ideias anunciou | — |
 | FORTE | noticia | 3277 | 12 | 100 | Marvel's Wolverine chega hoje ao PS5 e Insomniac explica como transformou Logan em algo muito diferente de Spider-Man | — |
 | FORTE | notícia | 2744 | 12 | 100 | Marvel's Iron Man é confirmado para PS5, Xbox Series e PC, e o primeiro trailer chega nesta quinta | — |
-| FORTE | notícia | 2770 | 11 | 100 | Marvel's Iron Man mostra Tony Stark voando sobre Chicago no primeiro trailer e sai em 2027; Direct em 20 de janeiro | — |
+| FORTE | notícia | 2774 | 11 | 100 | Marvel's Iron Man mostra Tony Stark voando sobre Chicago no primeiro trailer e sai em 2027; Direct em 20 de janeiro | — |
 | FORTE | notícia | 2712 | 13 | 100 | Marvel's Wolverine despenca nas vendas de outubro nos EUA: do 1º para o 14º lugar | — |
 | FORTE | notícia | 2276 | 5 | 100 | Marvel's Wolverine terá cenas com Logan sem roupa, revela classificação da ESRB | — |
 | FORTE | notícia | 1928 | 5 | 100 | Marvel's Wolverine solta trailer brutal, revela Lady Letal e crava lançamento pra setembro | — |
