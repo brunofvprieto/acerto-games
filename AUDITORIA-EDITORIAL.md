@@ -1196,7 +1196,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3432 | 7 | 100 | The Witcher 3: Songs of the Past tem data de revelação confirmada — e vem na Gamescom | — |
 | FORTE | noticia | 3132 | 10 | 100 | The Witcher 3 Remastered já está disponível e transforma o clássico com upgrade gratuito | — |
 | FORTE | notícia | 2829 | 13 | 100 | The Witcher 4 fecha acordo com a Sony, mas CD Projekt garante: "Ninguém fica para trás" | — |
-| FORTE | notícia | 2806 | 13 | 100 | The Witcher 4 vai aparecer no The Game Awards: Geoff Keighley e CD Projekt confirmam novidade para 10 de dezembro | — |
+| FORTE | notícia | 2809 | 13 | 100 | The Witcher 4 vai aparecer no The Game Awards: Geoff Keighley e CD Projekt confirmam novidade para 10 de dezembro | — |
 | FORTE | notícia | 2867 | 12 | 100 | The Wolf Among Us Remastered aparece na eShop para 29 de novembro no Switch, ainda sem anúncio da Telltale | — |
 | FORTE | notícia | 2895 | 10 | 100 | Thief: The Dark Project Remastered sai em 3 de dezembro com campanha nova feita pela equipe de The Black Parade | — |
 | FORTE | notícia | 2747 | 9 | 100 | NC assume Throne and Liberty no lugar da Amazon e dá a todos os jogadores um ticket que leva o personagem direto ao equipamento de nível 75 | — |
