@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1378
-- Forte: 1364
+- Total analisado: 1379
+- Forte: 1365
 - Revisar: 12
 - Prioridade: 2
 
@@ -374,6 +374,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2623 | 9 | 100 | Directive 8020 ganha o multiplayer online prometido, cinco meses depois do lançamento | — |
 | FORTE | notícia | 2712 | 12 | 100 | Diretor de Cyberpunk 2 chama GTA VI de "maior conquista artística da história" e brinca: "Cyberpunk 2 está cancelado" | — |
 | FORTE | notícia | 2792 | 6 | 100 | Diretor de Marathon deixa a Bungie quatro meses após o lançamento do jogo | — |
+| FORTE | notícia | 2780 | 13 | 100 | Justiça libera lives no Discord para maiores de 18 anos no Brasil, com multa de até R$ 10 milhões | — |
 | FORTE | notícia | 2784 | 11 | 100 | Discord ganha tema de Vice City para a estreia de GTA VI, grátis e sem precisar de Nitro | — |
 | FORTE | notícia | 2808 | 15 | 100 | Dispatch terá 2ª temporada, e as escolhas da primeira vão continuar valendo | — |
 | FORTE | notícia | 3108 | 15 | 100 | Divinity faz Baldur's Gate 3 "parecer linear", diz chefe da Larian em documentário | — |
