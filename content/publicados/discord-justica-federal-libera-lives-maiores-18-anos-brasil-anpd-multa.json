@@ -1,0 +1,40 @@
+{
+  "category": "notícia",
+  "author": "Redação Acerto Games",
+  "date": "4 dez 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-12-04T20:07:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "discord-justica-federal-libera-lives-maiores-18-anos-brasil-anpd-multa",
+  "title": "Justiça libera lives no Discord para maiores de 18 anos no Brasil, com multa de até R$ 10 milhões",
+  "excerpt": "A Justiça Federal do Distrito Federal suspendeu em parte o bloqueio imposto pela ANPD em agosto. As transmissões voltam só para contas com idade confirmada, e a plataforma será monitorada por seis meses.",
+  "image": "/img/discord-arte-oficial-plataforma-computador-celular.jpg",
+  "imageAlt": "Arte oficial do Discord com o logotipo da plataforma, um computador e um celular com conversas e chamadas abertas",
+  "imageCredit": "Discord. Divulgação/Discord",
+  "fonte": "Justiça Federal do Distrito Federal",
+  "fonteUrl": "https://www.cnnbrasil.com.br/politica/justica-libera-lives-no-discord-para-maiores-de-18-anos/",
+  "imageOrigem": "Capa: arte oficial de compartilhamento do site do Discord, inédita no acervo.",
+  "observacao": "Decisão de 3/12, Justiça Federal do DF, audiência de conciliação com ANPD, União e MPF: CNN Brasil, Mobile Time e Juristas. Juiz Waldemar Cláudio de Carvalho: CNN Brasil e Juristas. 14ª Vara Federal Cível: Mobile Time. Restrição a maiores de 18 com idade verificada: CNN, Mobile Time e Juristas. Bloqueio \"excessivo\" para adultos: CNN Brasil (citação da decisão). Multas de R$ 1 milhão e R$ 10 milhões: CNN Brasil e Diário do Centro do Mundo. Monitoramento de seis meses por Ciberlab e Noad com relatórios mensais: CNN Brasil e Mobile Time. Preocupação da ANPD e verificação adotada em setembro: nota da ANPD via CNN Brasil e Mobile Time. Suspensão desde agosto pela ANPD: CNN, Mobile Time e Juristas. Recurso negado por unanimidade em 19/11: Mobile Time e Juristas. Caso da adolescente de 13 anos: Juristas e Correio do Estado. Mecanismos adicionais caso a verificação falhe: CNN, Mobile Time e Juristas. Registros técnicos: Juristas e Diário do Centro do Mundo.",
+  "body": [
+    "O Discord pode voltar a ter transmissões ao vivo no Brasil, mas só para adultos. A Justiça Federal do Distrito Federal autorizou na quinta-feira, 3, a retomada das lives para usuários maiores de 18 anos com idade verificada.",
+    "A decisão suspende em parte o bloqueio imposto pela Autoridade Nacional de Proteção de Dados, a ANPD, em agosto. Desde então, o recurso estava desligado para todos os usuários no país.",
+    "## Bloqueio total era \"excessivo\"",
+    "A decisão saiu de uma audiência de conciliação na 14ª Vara Federal Cível do Distrito Federal. Participaram representantes do Discord, da ANPD, da União e do Ministério Público Federal.",
+    "Para o juiz federal Waldemar Cláudio de Carvalho, manter o bloqueio para todos, inclusive para adultos, era \"excessivo\". O magistrado levou em conta a afirmação do Discord de que atualizou a verificação de idade e tem condições técnicas de separar o público.",
+    "As transmissões continuam proibidas para menores de 18 anos e para contas sem idade confirmada. O Discord também terá de manter sistemas contra fraudes na verificação e adotar proteções extras para quando ela falhar.",
+    "## Multas milionárias",
+    "A liberação vem com punições pesadas. O juiz fixou multa de R$ 1 milhão para cada crime cometido por ou contra menor de idade que seja transmitido ou compartilhado ao vivo na plataforma.",
+    "Se o caso envolver a morte de um menor, o valor sobe para R$ 10 milhões. A decisão ainda obriga o Discord a interromper imediatamente transmissões com automutilação, suicídio ou violência extrema.",
+    "O Laboratório de Operações Cibernéticas do Ministério da Justiça e o Núcleo de Observação e Análise Digital da Polícia Civil de São Paulo vão monitorar a plataforma por seis meses. Os relatórios serão mensais, e a liberação pode ser revogada se forem encontradas falhas.",
+    "## A ANPD segue desconfiada",
+    "A agência reconheceu que o juiz aceitou seu argumento sobre os riscos das transmissões para crianças e adolescentes. Ainda assim, manteve as críticas ao sistema de verificação do Discord.",
+    "\"As medidas de aferição de idade que o Discord diz funcionar foram adotadas em setembro, depois da medida preventiva imposta pela ANPD\", afirmou a ANPD em nota. Segundo a agência, os riscos de falha não foram resolvidos ao longo do processo.",
+    "O bloqueio começou em agosto, depois de um caso envolvendo a morte de uma adolescente de 13 anos que teve repercussão nacional. Em 19 de novembro, o Conselho Diretor da ANPD negou por unanimidade o recurso do Discord para liberar as lives.",
+    "A empresa também terá de guardar registros técnicos que comprovem o cumprimento de cada exigência. É com eles que a Justiça vai conferir, nos próximos meses, se a separação entre adultos e menores funciona na prática.",
+    "Com a decisão, a volta das transmissões depende agora de o Discord cumprir as condições fixadas na audiência. Por enquanto, a liberação vale só para o público adulto."
+  ],
+  "imageFilename": "discord-arte-oficial-plataforma-computador-celular.jpg"
+}
