@@ -1,0 +1,42 @@
+{
+  "category": "notícia",
+  "author": "Bruno Vazquez",
+  "date": "4 dez 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-12-04T09:13:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "gta-vi-pc-take-two-confirma-lancamento-comercial-notificacao-github-ports-nao-oficiais",
+  "title": "Take-Two deixa escapar que GTA VI vai sair no PC ao derrubar milhares de ports não oficiais",
+  "excerpt": "As notificações enviadas ao GitHub contra projetos que tentam rodar a versão vazada de Xbox no computador citam o \"lançamento comercial\" do jogo no PC. Rockstar e Take-Two ainda não anunciaram essa versão.",
+  "image": "/img/gta-vi-poster-oficial-arte-capa-rockstar-quadrado.jpg",
+  "imageAlt": "Pôster oficial de Grand Theft Auto VI com Lucia, Jason e outros personagens de Leonida em quadros coloridos",
+  "imageCredit": "Grand Theft Auto VI. Divulgação/Rockstar Games",
+  "fonte": "Take-Two Interactive",
+  "fonteUrl": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+  "imageOrigem": "Capa: pôster oficial do site da Rockstar, variante ainda não usada no acervo.",
+  "observacao": "Texto das notificações DMCA (builds vazadas a partir de 20/11, lançamento comercial): PC Gamer e Dexerto. Trecho sobre \"traga seus próprios arquivos\": PC Gamer. Ação contra mais de 7 mil repositórios: PC Gamer (mais de 7 mil) e IGN Brasil (7.900). Build de Xbox vazada pelo Cyberleek e corrida dos ports com IA: PC Gamer e IGN Brasil. Projeto de Street Trash 3: PC Gamer e GamesRadar (via PC Gamer). Rockstar sem anúncio de PC: Dexerto e PC Gamer. Histórico de GTA V e RDR2 no PC: conhecimento público da série.",
+  "body": [
+    "A Take-Two passou a semana derrubando projetos que tentam fazer GTA VI rodar no PC a partir das versões de console que vazaram. No meio do texto jurídico, a dona da Rockstar acabou confirmando o que todo mundo esperava: o jogo vai ter um lançamento comercial para computador.",
+    "As notificações de direitos autorais enviadas ao GitHub repetem o mesmo trecho. Segundo o documento, terceiros \"obtiveram ilegalmente e distribuíram online\" versões de Xbox e PS5 do jogo. Isso teria começado por volta de 20 de novembro, um dia depois do lançamento nos consoles.",
+    "O texto continua acusando os projetos de recompilar esse material numa versão funcional para PC \"antes do lançamento comercial da Take-Two\". É nessa expressão final que está a novidade.",
+    "## A primeira confirmação, sem querer",
+    "Até agora, nem a Rockstar nem a Take-Two tinham confirmado oficialmente que GTA VI sairia no PC. A expectativa sempre existiu, porque GTA V e Red Dead Redemption 2 chegaram ao computador anos depois dos consoles.",
+    "O histórico da Rockstar dá uma ideia do intervalo. GTA V saiu no PS3 e no Xbox 360 em 2013 e só chegou ao PC em abril de 2015. Red Dead Redemption 2 levou pouco mais de um ano, de outubro de 2018 a novembro de 2019.",
+    "A notificação não traz data nem qualquer pista de quando isso vai acontecer. Ainda assim, é a primeira vez que a empresa trata a versão de PC como algo certo, e ainda por escrito.",
+    "## Milhares de projetos fora do ar",
+    "A ofensiva começou depois que o grupo Cyberleek publicou na internet um executável da versão de Xbox do jogo. A partir daí, programadores correram para converter o código e fazer o jogo rodar no computador, muitos com ajuda de inteligência artificial. Em poucos dias já circulavam vídeos do jogo rodando no PC com taxa de quadros maior que a dos consoles.",
+    "A Take-Two mirou 11 repositórios principais no GitHub. Como cada um tinha cópias derivadas, os chamados forks, a ação acabou derrubando mais de 7 mil projetos de uma vez.",
+    "Até uma recriação de Street Trash 3: Dezombifier, o jogo que Jason pode jogar no console JoySystem dentro de GTA VI, entrou na lista.",
+    "## \"Traga seus próprios arquivos\" não colou",
+    "Muitos desses projetos tentavam se proteger exigindo que o jogador fornecesse os arquivos de uma cópia comprada do jogo. A Take-Two rejeitou o argumento nas notificações.",
+    "\"A instrução de 'trazer seus próprios arquivos' tenta transferir ao usuário a responsabilidade de fornecer os arquivos\", diz o texto. Para a empresa, o momento do projeto e o foco em GTA deixam claro que os arquivos em questão são os da versão vazada.",
+    "Não é a primeira reação da Rockstar contra os ports. No fim de novembro, o Discord do maior projeto do tipo foi derrubado, e o criador, de 15 anos, desistiu.",
+    "link: Rockstar derruba o Discord do maior projeto de GTA VI para PC, e criador de 15 anos desiste | https://acertogames.com.br/noticia/rockstar-derruba-discord-project-leonida-porte-gta-vi-pc-criador-15-anos-desiste",
+    "Um ex-diretor técnico da Rockstar já tinha dito que a pressão desses ports feitos com IA poderia antecipar a versão oficial para PC.",
+    "link: GTA 6 pode chegar ao PC mais cedo por medo de versões feitas com IA, diz ex-diretor técnico da Rockstar | https://acertogames.com.br/noticia/gta-6-pc-mais-cedo-obbe-vermeij-ex-rockstar-ports-ia"
+  ],
+  "imageFilename": "gta-vi-poster-oficial-arte-capa-rockstar-quadrado.jpg"
+}
