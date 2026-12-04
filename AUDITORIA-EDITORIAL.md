@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1377
-- Forte: 1363
+- Total analisado: 1378
+- Forte: 1364
 - Revisar: 12
 - Prioridade: 2
 
@@ -855,6 +855,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 2024 | 7 | 100 | Nintendo anuncia Switch 2 com Monster Hunter Wilds para dezembro; pacote inclui jogo digital e bônus | — |
 | FORTE | notícia | 3515 | 12 | 100 | Monster Hunter Wilds fica R$ 110 mais barato e ganha demo grátis que salva seu progresso | — |
 | FORTE | noticia | 1836 | 7 | 100 | Monster Hunter Wilds no Switch 2 começou a ser desenvolvido em junho de 2025 | — |
+| FORTE | notícia | 2693 | 13 | 100 | Monster Hunter Wilds chega ao Switch 2 por R$ 199, com todas as atualizações e jogo cruzado | — |
 | FORTE | noticia | 1974 | 9 | 100 | Monster Hunter Wilds no Switch 2: Capcom revela resolução, 30 FPS e modos gráficos | — |
 | FORTE | notícia | 2794 | 12 | 100 | Morre Akira Kurabayashi, diretor da Arika que ajudou a criar Street Fighter EX e Tetris 99 | — |
 | FORTE | notícia | 2566 | 10 | 100 | Mortal Shell II ganha Rotten Autumn, atualização gratuita com 15 masmorras, modo foto e trilha alternativa | — |
