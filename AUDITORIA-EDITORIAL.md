@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1367
-- Forte: 1353
+- Total analisado: 1368
+- Forte: 1354
 - Revisar: 12
 - Prioridade: 2
 
@@ -375,6 +375,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2792 | 6 | 100 | Diretor de Marathon deixa a Bungie quatro meses após o lançamento do jogo | — |
 | FORTE | notícia | 2784 | 11 | 100 | Discord ganha tema de Vice City para a estreia de GTA VI, grátis e sem precisar de Nitro | — |
 | FORTE | notícia | 2808 | 15 | 100 | Dispatch terá 2ª temporada, e as escolhas da primeira vão continuar valendo | — |
+| FORTE | notícia | 3108 | 15 | 100 | Divinity faz Baldur's Gate 3 "parecer linear", diz chefe da Larian em documentário | — |
 | FORTE | notícia | 1907 | 6 | 100 | DLC de Resident Evil Requiem só deve chegar no fim de 2027, mas tem um motivo pra sorrir | — |
 | FORTE | notícia | 2347 | 12 | 100 | DLSS 4.5 chega a Modern Warfare 4 e Cyberpunk 2077, e novo driver acaba com a espera de shaders no CoD | — |
 | FORTE | notícia | 2804 | 13 | 100 | Doja Cat reclama de ficar fora da trilha de GTA VI: "Vocês partiram meu coração". Anitta, por outro lado, ganhou programa no jogo | — |
