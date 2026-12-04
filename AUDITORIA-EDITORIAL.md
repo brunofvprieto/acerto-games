@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1381
-- Forte: 1367
+- Total analisado: 1382
+- Forte: 1368
 - Revisar: 12
 - Prioridade: 2
 
@@ -324,6 +324,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | artigo | 4142 | 15 | 100 | GTA 6 e o Cyberleek: o crime que virou entretenimento e o problema que ninguém está discutindo | — |
 | FORTE | notícia | 3058 | 14 | 100 | Cronos: Lazarus, DLC de Cronos: The New Dawn, chega em 3 de dezembro e conta a origem do Guardião | — |
 | FORTE | notícia | 2744 | 12 | 100 | Cronos: The New Dawn ganha modo foto em atualização grátis e fica 50% mais barato | — |
+| FORTE | notícia | 2740 | 12 | 100 | Diretor de Crusader Kings 3 admite que usou IA em eventos da expansão Silk & Silver, e textos serão reescritos | — |
 | FORTE | notícia | 2805 | 11 | 100 | Cult of the Lamb chega ao Switch 2 em 22 de outubro, com upgrade grátis para quem tem no Switch | — |
 | FORTE | artigo | 6609 | 26 | 100 | O manifesto do Cyberleek tem uma moeda própria e uma enquete paga. Isso responde tudo | — |
 | FORTE | notícia | 2605 | 9 | 100 | Cyberpunk 2077 recebe atualização 2.5 de Edgerunners 2 na quinta, com duas armas e implantes personalizáveis | — |
