@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1382
-- Forte: 1368
+- Total analisado: 1383
+- Forte: 1369
 - Revisar: 12
 - Prioridade: 2
 
@@ -993,6 +993,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2832 | 13 | 100 | Prêmio eSports Brasil faz 10 anos na gamescom latam 2027, com tapete vermelho aberto ao público | — |
 | FORTE | notícia | 2963 | 14 | 100 | Prime Gaming solta nove jogos de graça em agosto — e cinco já estão liberados pra resgatar agora | — |
 | FORTE | notícia | 2797 | 9 | 100 | Fã oferece mais de 5 milhões de euros para a Ubisoft retomar o remake de Prince of Persia: As Areias do Tempo | — |
+| FORTE | notícia | 2725 | 13 | 100 | Prison Architect 2 reaparece depois de dois anos adiado e ganha previsão para o primeiro semestre de 2027 | — |
 | FORTE | notícia | 2444 | 5 | 100 | Pro Jank Footy tem data confirmada: o caos inspirado em NBA Jam chega em agosto | — |
 | FORTE | noticia | 1812 | 9 | 100 | Professor Layton and the New World of Steam finalmente ganha data de lançamento | — |
 | FORTE | notícia | 2885 | 12 | 100 | Novo Professor Layton vai levar a série ao Japão pela primeira vez, inspirado na lenda da Princesa Kaguya | — |
