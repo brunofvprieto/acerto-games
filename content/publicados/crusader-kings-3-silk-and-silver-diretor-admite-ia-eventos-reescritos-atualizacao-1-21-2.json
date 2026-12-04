@@ -1,0 +1,41 @@
+{
+  "category": "notícia",
+  "author": "Redação Acerto Games",
+  "date": "4 dez 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-12-04T20:16:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "crusader-kings-3-silk-and-silver-diretor-admite-ia-eventos-reescritos-atualizacao-1-21-2",
+  "title": "Diretor de Crusader Kings 3 admite que usou IA em eventos da expansão Silk & Silver, e textos serão reescritos",
+  "excerpt": "Alexander Oltner assumiu a culpa pelos eventos que fogem do padrão de qualidade da Paradox. Eles serão refeitos por outros designers na atualização 1.21.2, prevista para antes do Natal.",
+  "image": "/img/crusader-kings-3-silk-and-silver-mercadores-arte-oficial.jpg",
+  "imageAlt": "Arte oficial de Crusader Kings III: Silk & Silver com seis mercadores e nobres medievais lado a lado num palácio",
+  "imageCredit": "Crusader Kings III: Silk & Silver. Divulgação/Paradox Interactive",
+  "fonte": "Paradox Interactive",
+  "fonteUrl": "https://forum.paradoxplaza.com/forum/threads/regarding-events-in-silk-silver.1953146/",
+  "imageOrigem": "Capa e corpo: imagens oficiais da página da expansão no Steam, inéditas no acervo.",
+  "observacao": "Post de Alexander Oltner no fórum oficial da Paradox, citado por Eurogamer e Destructoid (via Yahoo). Falas sobre escrever os eventos, aprovação final, gosto pessoal e culpa: Eurogamer e Destructoid. Reescrita por outros designers e revisão por várias pessoas: Eurogamer, Destructoid e VGTimes. Atualização 1.21.2 antes do Natal: Destructoid, VGTimes e Eurogamer. Uso de IA em código, bugs e tarefas de organização: Eurogamer, Destructoid e VGTimes. Regra de que um humano responde por cada conteúdo: Eurogamer e Destructoid. Reação dos jogadores ao texto: Eurogamer e VGTimes. Foco na função dos eventos: Eurogamer. Frase sobre eventos fracos revisados: post oficial citado pelo VGTimes. Computador não pode ser responsabilizado: Eurogamer e Destructoid. Lançamento em 17/11, preço R$ 115,99 e idiomas sem português (expansão e jogo base): páginas do Steam.",
+  "body": [
+    "O diretor de Crusader Kings 3 admitiu que usou inteligência artificial para escrever eventos da expansão Silk & Silver. Alexander Oltner publicou uma nota no fórum oficial da Paradox nesta sexta-feira, 4, assumiu a culpa e anunciou que os textos serão refeitos.",
+    "Os eventos geraram reação dos jogadores logo depois do lançamento, por causa de um texto com cara de máquina. Segundo Oltner, esse trecho do conteúdo \"não atende aos nossos padrões de qualidade\", com ou sem IA.",
+    "## O diretor escreveu, e ninguém revisou",
+    "O detalhe curioso é que os eventos não vieram da equipe de roteiro. \"Como diretor do jogo, não escrevo a maior parte dos eventos das expansões. Esse é o trabalho da equipe de design\", explicou. \"Neste punhado de eventos, porém, o texto foi meu, e usei IA para ter ideias e sugerir frases.\"",
+    "O problema estava no processo. A aprovação de Oltner é a palavra final, e por isso o que ele mesmo escreveu passou sem a segunda leitura que todo o resto recebe.",
+    "img: /img/crusader-kings-3-silk-and-silver-evento-captura-oficial.jpg | Os eventos são as cenas em texto que aparecem durante a partida, como esta da expansão. Divulgação/Paradox Interactive",
+    "Ele foi além e fez uma autocrítica rara. \"Meu gosto pessoal na escrita é muito parecido com o jeito que muito texto de IA soa: ágil, 'espirituoso', com pouca ambientação e seguindo uma fórmula previsível\", escreveu. Por isso, admitiu, deixou passar mais trechos sugeridos pela IA do que deveria.",
+    "\"A culpa é minha. Ninguém mais na equipe carrega esse peso\", completou o diretor. Ele também disse que se concentrou demais na função dos eventos na partida e deu pouca atenção ao texto em si.",
+    "\"Já lançamos eventos fracos antes e os revisamos ou removemos quando não atenderam aos nossos padrões de qualidade. Estes eventos não serão exceção\", escreveu.",
+    "## O conserto vem antes do Natal",
+    "Todos os eventos escritos por Oltner serão refeitos por outros designers e substituídos na atualização 1.21.2, prevista para antes do Natal. A partir de agora, tudo o que entrar no jogo vai passar pela revisão de várias pessoas da equipe, incluindo o que o diretor escrever.",
+    "A Paradox não abandona a IA por completo. Segundo Oltner, a equipe usa a tecnologia no código do motor, para corrigir bugs e para cortar tempo em tarefas básicas de organização.",
+    "A regra, diz ele, é que um humano responda por cada conteúdo do jogo, porque um computador não pode ser responsabilizado e não entende por que as pessoas jogam. \"Nossos jogadores são as pessoas para quem fazemos jogos, e eles merecem conteúdo vindo de quem se importa com isso.\"",
+    "img: /img/crusader-kings-3-silk-and-silver-inicio-mercadores-captura-oficial.jpg | A tela de início da expansão, com famílias de mercadores do Mediterrâneo. Divulgação/Paradox Interactive",
+    "## A expansão dos mercadores",
+    "Silk & Silver saiu em 17 de novembro e é uma das grandes expansões de Crusader Kings 3. Ela permite jogar como uma família de mercadores sem terras ou disputar o comando de uma república, com conspirações, subornos e apoio popular.",
+    "No Brasil, a expansão custa R$ 115,99 no Steam. Nem a expansão nem o jogo base têm português entre os idiomas, o que significa que os eventos novos, reescritos ou não, chegam aqui em inglês ou espanhol."
+  ],
+  "imageFilename": "crusader-kings-3-silk-and-silver-mercadores-arte-oficial.jpg"
+}
