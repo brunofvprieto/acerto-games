@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1368
-- Forte: 1354
+- Total analisado: 1369
+- Forte: 1355
 - Revisar: 12
 - Prioridade: 2
 
@@ -635,6 +635,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3240 | 15 | 100 | Rockstar divulga as notas da primeira atualização de GTA VI: veja tudo o que foi corrigido | — |
 | FORTE | notícia | 2840 | 13 | 100 | Novo clipe de GTA VI recria quadro a quadro um vídeo viral de Miami, com os carros da campanha da Rockstar | — |
 | FORTE | notícia | 3232 | 11 | 100 | GTA VI e Ocarina of Time viram alvo de guerra de notas zero no Metacritic | — |
+| FORTE | notícia | 2724 | 13 | 100 | Take-Two deixa escapar que GTA VI vai sair no PC ao derrubar milhares de ports não oficiais | — |
 | FORTE | notícia | 2890 | 12 | 100 | Perfil criminal de GTA VI divide jogadores: sistema pune até legítima defesa, e o nível "Irredimível" é para sempre | — |
 | FORTE | notícia | 2819 | 13 | 100 | GTA VI já passou de US$ 1 bilhão em pré-vendas, estima Sensor Tower, e 75% das cópias são do PS5 | — |
 | FORTE | notícia | 2861 | 14 | 100 | GTA VI recebe a primeira atualização, mas a Rockstar ainda não diz o que mudou | — |
