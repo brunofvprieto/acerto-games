@@ -29,6 +29,11 @@ function youTubeId(texto) {
   return m ? m[1] : null;
 }
 
+// Matérias assinadas pela redação (campo "author" começando com "Redação") não levam ao perfil do editor.
+function ehRedacao(post) {
+  return typeof post.author === "string" && post.author.startsWith("Redação");
+}
+
 export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
 }
@@ -41,7 +46,7 @@ export function generateMetadata({ params }) {
   return {
     title: `${post.title} — Acerto Games`,
     description: post.excerpt,
-    authors: [{ name: post.author, url: "https://acertogames.com.br/autor/bruno-vazquez" }],
+    authors: [ehRedacao(post) ? { name: post.author, url: "https://acertogames.com.br" } : { name: post.author, url: "https://acertogames.com.br/autor/bruno-vazquez" }],
     alternates: { canonical: url },
     openGraph: {
       title: post.title,
@@ -97,12 +102,14 @@ export default function Noticia({ params }) {
     "@type": tipoSchema,
     headline: post.title,
     description: post.excerpt,
-    author: {
-      "@type": "Person",
-      name: post.author,
-      url: "https://acertogames.com.br/autor/bruno-vazquez",
-      jobTitle: "Fundador e editor-chefe do Acerto Games",
-    },
+    author: ehRedacao(post)
+      ? { "@type": "Organization", name: "Acerto Games", url: "https://acertogames.com.br" }
+      : {
+          "@type": "Person",
+          name: post.author,
+          url: "https://acertogames.com.br/autor/bruno-vazquez",
+          jobTitle: "Fundador e editor-chefe do Acerto Games",
+        },
     publisher: {
       "@type": "Organization",
       name: "Acerto Games",
@@ -234,7 +241,9 @@ export default function Noticia({ params }) {
               />
             )}
             <p className="font-mono text-xs uppercase tracking-widest text-dim">
-              Por {post.authorImage ? (
+              Por {ehRedacao(post) ? (
+                <span className="text-paper">{post.author}</span>
+              ) : post.authorImage ? (
                 <span className="font-semibold text-paper">{post.author}</span>
               ) : (
                 <Link href="/autor/bruno-vazquez" rel="author" className="text-paper hover:text-arcade">{post.author}</Link>
