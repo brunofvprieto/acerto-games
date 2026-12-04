@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1379
-- Forte: 1365
+- Total analisado: 1380
+- Forte: 1366
 - Revisar: 12
 - Prioridade: 2
 
@@ -964,6 +964,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 6593 | 22 | 100 | Drama absoluto: PlayStation abandona PHYSINT, Kojima salva o projeto com Xbox — e a indústria muda de eixo | — |
 | FORTE | notícia | 7915 | 32 | 100 | Sony tentou matar PHYSINT e Xbox salvou Kojima: a indústria reage a uma das decisões mais simbólicas da geração | — |
 | FORTE | notícia | 3010 | 11 | 100 | Pikmin 4 no Switch 2 leva nota 1,8 dos jogadores no Metacritic, e Academia Dandori é o alvo das críticas | — |
+| FORTE | notícia | 2802 | 14 | 100 | Estúdio do criador de PUBG pediu falência em agosto, com o projeto Artemis só 30% pronto | — |
 | FORTE | notícia | 2864 | 9 | 100 | PlayStation cancela Fairgame$ após playtest e transforma a Haven em estúdio de apoio | — |
 | FORTE | notícia | 2780 | 13 | 100 | PlayStation vai levar jogos do Hero Project, da Índia e do Oriente Médio, para a gamescom latam 2027 | — |
 | FORTE | notícia | 2277 | 6 | 100 | PS Plus de agosto: Dying Light 2, Big Walk e Signalis liberados pros assinantes | — |
