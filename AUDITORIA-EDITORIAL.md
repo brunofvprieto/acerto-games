@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1375
-- Forte: 1361
+- Total analisado: 1376
+- Forte: 1362
 - Revisar: 12
 - Prioridade: 2
 
@@ -631,6 +631,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2691 | 10 | 100 | Metacritic abre bolão para a nota de GTA VI, e prazo fecha na manhã em que as análises devem sair | — |
 | FORTE | notícia | 2803 | 13 | 100 | Mod menu de GTA VI no PS5 coloca jogadores no controle de Sam Houser, o chefão da Rockstar | — |
 | FORTE | notícia | 2958 | 13 | 100 | GTA VI tem um "modo fácil" escondido nas opções de acessibilidade, e não desativa troféus | — |
+| FORTE | notícia | 2758 | 14 | 100 | A música de GTA VI vai subir ao palco do The Game Awards, e a rádio CircoLoco vira álbum em março | — |
 | FORTE | notícia | 2830 | 12 | 100 | GTA VI não deixa repetir missões da história, e a saída é usar os 15 saves manuais | — |
 | FORTE | notícia | 3006 | 13 | 100 | GTA VI estreia com nota 99 no Metacritic e empata com Ocarina of Time como o jogo mais bem avaliado da história | — |
 | FORTE | notícia | 3240 | 15 | 100 | Rockstar divulga as notas da primeira atualização de GTA VI: veja tudo o que foi corrigido | — |
