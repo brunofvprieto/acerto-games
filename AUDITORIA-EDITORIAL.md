@@ -1002,7 +1002,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2751 | 12 | 100 | PS5 passa de 100 milhões de unidades e vira o quarto PlayStation a chegar à marca | — |
 | FORTE | notícia | 2793 | 9 | 100 | PS5 recebe a segunda atualização de segurança em 12 dias, e GTA 6 deve exigir a nova versão | — |
 | FORTE | notícia | 2724 | 9 | 100 | PS5 recebe a terceira atualização do sistema em um mês, e a versão 14.23 é obrigatória para jogar GTA VI | — |
-| FORTE | notícia | 2743 | 13 | 100 | PS5 some das lojas nos EUA, e Sony passa a vender até console recondicionado em pré-venda | — |
+| FORTE | notícia | 2746 | 13 | 100 | PS5 some das lojas nos EUA, e Sony passa a vender até console recondicionado em pré-venda | — |
 | FORTE | noticia | 2362 | 10 | 100 | PS5 ganha edição limitada de Marvel’s Wolverine com DualSense especial | — |
 | FORTE | notícia | 2723 | 11 | 100 | Sony traz de volta os controles transparentes com a Prism Collection para PS5; pré-venda começa em 10 de novembro | — |
 | FORTE | noticia | 5124 | 16 | 100 | Sony leva upscaling por IA ao PS5 comum com QSSR; Wolverine e Ghost of Yōtei estreiam tecnologia | — |
