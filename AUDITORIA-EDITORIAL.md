@@ -447,7 +447,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2787 | 11 | 100 | FSR 4.1 chega ao Xbox Series X|S, e o Project Helix vai usar o FSR Diamond | — |
 | FORTE | notícia | 2021 | 9 | 100 | Nintendo Classics recebe Avenging Spirit, Mole Mania e Revenge of the 'Gator no Game Boy em 27 de outubro | — |
 | FORTE | noticia | 2578 | 12 | 100 | Game Freak anuncia Ame no Chi Hare Onna, novo jogo que transforma a previsão do tempo em mecânica | — |
-| FORTE | notícia | 2694 | 11 | 100 | Cartucho de 64 GB custa até US$ 20 por jogo, e Game-Key Card cobra taxa extra: as contas por trás da mídia física do Switch 2 | — |
+| FORTE | notícia | 3232 | 13 | 100 | Cartucho de 64 GB custa até US$ 20 por jogo, e Game-Key Card cobra taxa extra: as contas por trás da mídia física do Switch 2 | — |
 | FORTE | notícia | 2252 | 6 | 100 | War for Westeros escorrega no gelo e vai para 2027 | — |
 | FORTE | notícia | 2197 | 13 | 100 | Game Pass recebe Final Fantasy VII Remake, Plants vs. Zombies: Replanted e Mouthwashing até 3 de novembro | — |
 | FORTE | notícia | 3188 | 6 | 100 | Game Pass foi boa ideia, mas não funcionou: diretor de Forza Horizon 5 desabafa sobre o colapso do Xbox | — |
