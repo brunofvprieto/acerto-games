@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1373
-- Forte: 1359
+- Total analisado: 1374
+- Forte: 1360
 - Revisar: 12
 - Prioridade: 2
 
@@ -1067,6 +1067,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2868 | 9 | 100 | Jogadores de RuneScape jogam no poço 1,56 bilhão de itens de microtransação e encerram a era do Treasure Hunter | — |
 | FORTE | notícia | 2761 | 10 | 100 | Sam Houser quebra o silêncio no lançamento de GTA VI e fala em "muitos anos" de experiências pela frente | — |
 | FORTE | notícia | 3795 | 7 | 100 | Funcionários dizem que o lançamento de Ascended Heroes no Sam's Club foi um desastre — e as histórias são de dar raiva | — |
+| FORTE | notícia | 2784 | 14 | 100 | Sanitarium Enhanced chega em 15 de dezembro, e o terror de 1998 estreia nos consoles | — |
 | FORTE | notícia | 3391 | 11 | 100 | Saros recebe a Zenith, com New Game+, Maratona de Supremos e opção de desacelerar o jogo | — |
 | FORTE | notícia | 2131 | 6 | 100 | Iwata sabia: demissões dão resultado rápido, mas destroem o que a Nintendo tem de melhor | — |
 | FORTE | notícia | 3825 | 6 | 100 | Saudade bate pesado: por que o mundo dos games precisa ressuscitar os relançamentos de budget | — |
