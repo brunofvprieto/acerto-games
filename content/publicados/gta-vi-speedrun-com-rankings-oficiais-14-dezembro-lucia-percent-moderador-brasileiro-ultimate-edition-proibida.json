@@ -1,0 +1,40 @@
+{
+  "slug": "gta-vi-speedrun-com-rankings-oficiais-14-dezembro-lucia-percent-moderador-brasileiro-ultimate-edition-proibida",
+  "category": "notícia",
+  "author": "Bruno Vazquez",
+  "date": "5 dez 2026",
+  "readTime": "4 min",
+  "publicadoEm": "2026-12-05T09:00:00-03:00",
+  "cover": [
+    "#2a0f2e",
+    "#06070d"
+  ],
+  "title": "GTA VI ganha ranking oficial de speedrun em 14 de dezembro, com Lucia% e proibição de itens da Ultimate Edition",
+  "excerpt": "O speedrun.com encerra o embargo de GTA VI no dia 14, às 12h de Brasília. O anúncio é de um moderador brasileiro e estreia Any%, capítulos e Lucia%, sem bônus pagos e sem consoles desbloqueados.",
+  "image": "/img/gta-vi-speedrun-lucia-carro-noite-vice-city-oficial.jpg",
+  "imageFilename": "gta-vi-speedrun-lucia-carro-noite-vice-city-oficial.jpg",
+  "imageAlt": "Lucia ao volante de um carro à noite numa rua iluminada de Vice City em GTA VI",
+  "imageCredit": "Grand Theft Auto VI. Divulgação/Rockstar Games",
+  "fonte": "speedrun.com (anúncio da moderação de GTA VI)",
+  "fonteUrl": "https://www.speedrun.com/gtavi",
+  "imageOrigem": "Capa: imagem oficial do site rockstargames.com/VI, inédita no acervo.",
+  "body": [
+    "O speedrun.com abre os rankings oficiais de GTA VI na segunda-feira, 14 de dezembro, às 12h de Brasília. Até lá, o jogo segue sob embargo na plataforma e o placar continua sem nenhum tempo validado.",
+    "O anúncio foi publicado na página do jogo em 30 de novembro e é assinado por GordoLeal, brasileiro e um dos três supermoderadores da página, ao lado do inglês EBen e do polonês UnNameD. Segundo ele, a data dá tempo para a comunidade terminar a pesquisa de rotas. \"No momento, a comunidade mal está pesquisando o capítulo 2\", escreveu.",
+    "O texto avisa que o prazo ainda pode mudar. Se aparecer um glitch grande, a moderação vai estender o embargo para decidir como lidar com ele.",
+    "## Any%, capítulos e Lucia%",
+    "A Any% estreia em duas versões. Numa, o jogador não pode usar o pulo de checkpoint, a opção que o jogo oferece depois de três falhas seguidas numa missão. Na outra, o recurso está liberado. Por enquanto vale chegar a qualquer um dos finais. Uma regra que force um final específico, como a usada em GTA V, só deve vir quando o jogo estiver mais explorado.",
+    "A segunda categoria divide a campanha em capítulos. O Capítulo 1 vai do primeiro quadro depois do carregamento de um novo jogo até a primeira cutscene após a sequência da ambulância. O Capítulo 2 ainda está em discussão: a proposta é partir de um save feito no instante em que o jogador assume Lucia e parar o relógio quando a câmera corta para a cutscene na chegada ao apartamento de Boobie. Os capítulos 3, 4 e 5 ficam fora da estreia, porque a moderação ainda não decidiu como tratar os saves e a cronometragem.",
+    "A terceira categoria nasceu da própria comunidade. A Lucia% entra como categoria secundária e vai do início do jogo até a tela branca do flashback de Jason na prisão. Segundo o anúncio, desde os primeiros dias havia interesse em algo parecido com o Trevor% de GTA V, e a cronometragem segue o que a comunidade decidiu.",
+    "A escolha diz muito sobre a abertura de GTA VI. A categoria cobre o trecho inicial da campanha com Jason, que termina no flashback na prisão, e é esse recorte de menos de uma hora que os corredores transformaram na primeira pista do jogo. Segundo levantamento da IGN, o melhor tempo não oficial da Lucia% está em 49min27s, do corredor EZScape. Nada disso conta até o embargo cair.",
+    "## Ultimate Edition e GTA+ fora das corridas",
+    "A regra mais dura trata do que o jogador comprou. Itens da Ultimate Edition, da assinatura GTA+ e dos bônus de pré-venda estão proibidos nas corridas. O anúncio cita a moto que esses pacotes colocam na garagem de Jason e trata o uso desse tipo de vantagem como pagar para ganhar tempo. \"Não queremos pedir que todo mundo pague a mais pelo jogo só para poder fazer speedrun\", escreveu o moderador.",
+    "Na prática, a proibição muda pouco agora, já que as rotas dos dois primeiros capítulos não usam bônus pagos. Ela serve para fixar a edição padrão como referência antes que alguém descubra um atalho que só quem pagou mais pode usar.",
+    "## Só console oficial, sem desbloqueio",
+    "Só plataformas oficiais entram no ranking: PS5, PS5 Pro, Xbox Series X e Xbox Series S. O site já separou os resultados por plataforma para receber a versão de PC quando ela existir, e a moderação pede que ninguém envie corridas de ports não oficiais. Também ficam fora jogos modificados e consoles desbloqueados, porque o efeito dessas alterações no jogo não pode ser medido com segurança.",
+    "A restrição chega num momento em que o desbloqueio do PS5 virou assunto em torno de GTA VI. A Sony lançou uma sequência de atualizações de segurança do console desde novembro, e menus de modificação já apareceram rodando no jogo.",
+    "A última decisão foi deixada para os corredores. Como enviar tempos antes do fim do embargo pode soar injusto, a moderação abriu uma votação no Discord da comunidade sobre o que fazer com as corridas feitas antes de 14 de dezembro.",
+    "O conjunto de regras mostra uma moderação que prefere esperar a correr atrás de recorde. A abertura dos rankings acontece quando GTA VI está perto de completar um mês nas lojas, e as categorias saem enxutas para crescer conforme a comunidade avança pelos capítulos que ainda não têm rota definida."
+  ],
+  "observacao": "Fonte primária: anúncio 'The end of embargo' na página de GTA VI no speedrun.com (speedrun.com/gtavi), publicado em 30/11/2026 17:59 UTC por GordoLeal, conferido via API pública do site em 5/12 (GetNewsList e api/v1). Categorias Any%, Chapters e Lucia% (misc), plataformas PS5, PS5 Pro, Series X e Series S, moderadores EBen (Inglaterra), GordoLeal (Brasil) e UnNameD (Polônia) e zero corridas registradas: API v1/v2 do speedrun.com. Data e horário (14/12, 15h UTC = 12h de Brasília) confirmados também por IGN (4/12, via reproduções), VI Creator Lab, Joking Joystick, BozokMedia e 3DMGame. Tempo de 49min27s de EZScape na Lucia%: levantamento da IGN, reproduzido por VI Creator Lab, Joking Joystick e BozokMedia; a página da IGN não abriu aqui (bloqueada), por isso o tempo vai creditado à IGN. Fiquei sem usar Irredeemable 3min15s e US$ 1 milhão 3min14s, que não são categorias do site. ATENÇÃO EDITOR: a data de 14/12 está na página do speedrun.com desde 30/11; a repercussão na imprensa veio em 4/12 (IGN). Contexto de firmware e mod menu: matérias do site ps5-atualizacao-14-22..., ps5-atualizacao-14-23... e gta-vi-mod-menu-ps5... Firmware 14.40 (3/12) não foi publicado pelo site. Capa: imagem oficial do site rockstargames.com/VI (pôster de vídeo de Lucia, 3840x2160 reduzida a 1920x1080), inédita no acervo conforme comparação com public/img."
+}
