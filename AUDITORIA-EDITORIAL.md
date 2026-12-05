@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1383
-- Forte: 1369
+- Total analisado: 1384
+- Forte: 1370
 - Revisar: 12
 - Prioridade: 2
 
@@ -662,6 +662,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2875 | 11 | 100 | Rockstar explica por que GTA VI não tem parque como a Disney, nem dardos, nem sites: "Não temos tempo ilimitado" | — |
 | FORTE | notícia | 2747 | 11 | 100 | GTA VI tira a prostituição e os encontros casuais da série para focar no romance de Jason e Lucia | — |
 | FORTE | notícia | 2882 | 10 | 100 | GTA VI chega perto de 15 milhões de cópias em pré-venda e US$ 1,45 bilhão, estima Sensor Tower | — |
+| FORTE | notícia | 4025 | 13 | 100 | GTA VI ganha ranking oficial de speedrun em 14 de dezembro, com Lucia% e proibição de itens da Ultimate Edition | — |
 | FORTE | notícia | 2810 | 16 | 100 | GTA VI agora pode ser jogado por streaming no PS Plus Premium, no PS5 e no PS Portal | — |
 | FORTE | notícia | 2727 | 12 | 100 | Terceiro clipe de GTA VI leva o comboio da Rockstar para uma ponte de Vice City, agora com escolta da polícia | — |
 | FORTE | notícia | 2932 | 13 | 100 | Álbum de GTA VI ganha edição deluxe surpresa com 23 faixas novas, e Anitta está entre elas | — |
