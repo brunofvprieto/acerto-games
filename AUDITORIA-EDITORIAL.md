@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1384
-- Forte: 1370
+- Total analisado: 1385
+- Forte: 1371
 - Revisar: 12
 - Prioridade: 2
 
@@ -928,6 +928,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 7492 | 23 | 100 | Onimusha está de volta — e a Capcom parece ter entendido o peso de ressuscitar uma série após 20 anos | — |
 | FORTE | opinião | 9042 | 29 | 100 | Quando uma atualização gratuita vira respeito: The Witcher 3 e Crimson Desert lembram à indústria como tratar quem já pagou | — |
 | FORTE | opinião | 6668 | 36 | 100 | GTA 6 aprendeu com Red Dead Redemption 2 a lição que realmente importa | — |
+| FORTE | opinião | 2929 | 13 | 100 | GTA VI não se joga correndo: Jason e Lucia só parecem rasos para quem passou por eles a 200 por hora | — |
 | FORTE | opinião | 6745 | 23 | 100 | A mídia física não está morrendo do jeito que a gente imagina, e o Switch 2 explica por quê | — |
 | FORTE | Opinião | 5655 | 15 | 100 | Outubro chegou: Phantom Blade Zero é o jogo mais aguardado do mês no Acerto Games | — |
 | FORTE | notícia | 2416 | 5 | 100 | Stadium, o modo que quis reinventar o Overwatch, vai murchar: sem novos heróis nem mapas | — |
