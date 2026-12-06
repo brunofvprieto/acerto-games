@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1385
-- Forte: 1371
+- Total analisado: 1386
+- Forte: 1372
 - Revisar: 12
 - Prioridade: 2
 
@@ -441,6 +441,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2314 | 10 | 100 | Black Clover chega ao Fortnite com Asta, Noelle e Yuno em novo pacote | — |
 | FORTE | notícia | 2874 | 12 | 100 | Luffy, Zoro e Ace chegam ao Fortnite neste domingo com poderes de One Piece; veja quem está no passe | — |
 | FORTE | notícia | 3458 | 6 | 100 | Fortnite fez uma collab com filme de terror sobre abuso sexual — e o resultado foi constrangedor | — |
+| FORTE | notícia | 2774 | 13 | 100 | Fortnite bate recorde com 19 milhões no show de Drake e abre a era Infinite, em que quem vence invade a próxima partida | — |
 | FORTE | notícia | 2161 | 9 | 100 | One Piece chega ao Fortnite em Treasure Hunters, e o primeiro a aparecer é o Going Merry | — |
 | FORTE | notícia | 2733 | 11 | 100 | Fortnite Override: o passe de batalha traz Sonic e Tetris, e a temporada inteira virou um museu dos videogames | — |
 | FORTE | noticia | 5545 | 20 | 100 | Fortnite: Pesadelos 2026 reúne FNAF, Freddy Krueger, Hollow Knight e uma avalanche de crossovers | — |
