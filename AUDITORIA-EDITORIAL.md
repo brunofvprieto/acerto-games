@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1392
-- Forte: 1378
+- Total analisado: 1393
+- Forte: 1379
 - Revisar: 12
 - Prioridade: 2
 
@@ -246,6 +246,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 4071 | 14 | 100 | Battlefield 6 leva Top Gun pro Pacífico em 18 de agosto: jatos de dois lugares, Ilha Wake de volta e uma batalha de porta-aviões 32 contra 32 | — |
 | FORTE | review | 7335 | 37 | 100 | BeamNG.drive no PS5 cobra paciência | — |
 | FORTE | notícia | 2868 | 10 | 100 | Rumor: novo jogo da Bend Studio, de Days Gone, é cooperativo e sai em 2027 | — |
+| FORTE | notícia | 2714 | 13 | 100 | Fã com câncer joga The Elder Scrolls VI antes de todo mundo, a convite da Bethesda | — |
 | FORTE | notícia | 2929 | 12 | 100 | "Ninguém é forçado a fazer o que não quer", diz presidente da Bethesda depois de demissões e de Avowed 2 ir para a gaveta | — |
 | FORTE | notícia | 2063 | 8 | 100 | Beyond the Dark: Nightwatch chega ao Switch 2 com campeonato que premia a melhor dupla com viagem à Escócia | — |
 | FORTE | notícia | 2727 | 13 | 100 | Binding of Isaac usa música feita com IA em modo inspirado em GTA VI, leva bombardeio de críticas e recua | — |
