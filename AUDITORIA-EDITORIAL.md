@@ -394,7 +394,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3596 | 14 | 100 | "A moral está péssima": funcionários da EA relatam pressão por IA e demissões em segredo | — |
 | FORTE | notícia | 2479 | 6 | 100 | Venda da EA por US$ 55 bilhões será concluída na próxima semana — a maior da história dos games | — |
 | FORTE | notícia | 2759 | 12 | 100 | eBay vai tirar do ar o leilão de US$ 100 milhões do acervo da Game Informer, e a GameStop reage | — |
-| FORTE | notícia | 2711 | 12 | 100 | Ed Boon garante que o próximo Mortal Kombat não será outro reboot, e MK1 chega a 9,5 milhões de cópias | — |
+| FORTE | notícia | 2715 | 12 | 100 | Ed Boon garante que o próximo Mortal Kombat não será outro reboot, e MK1 chega a 9,5 milhões de cópias | — |
 | FORTE | notícia | 5801 | 21 | 100 | Elden Ring no Switch 2: primeiro hands-on diz que a sensação é a mesma do PS5 — e entrega o detalhe que muda a decisão de compra | — |
 | FORTE | notícia | 2807 | 11 | 100 | The Elder Scrolls VI deve se chamar Sentinel e ter nome revelado em novembro, diz reportagem | — |
 | FORTE | notícia | 2444 | 5 | 100 | As demissões da Xbox já estão batendo no Elder Scrolls Online — e a loja do jogo foi a primeira a sentir | — |
