@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1388
-- Forte: 1374
+- Total analisado: 1389
+- Forte: 1375
 - Revisar: 12
 - Prioridade: 2
 
@@ -447,6 +447,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 5545 | 20 | 100 | Fortnite: Pesadelos 2026 reúne FNAF, Freddy Krueger, Hollow Knight e uma avalanche de crossovers | — |
 | FORTE | noticia | 2293 | 10 | 100 | Sora chega a Fortnite nesta semana e crossover de Kingdom Hearts terá Riku, Kairi e Roxas | — |
 | FORTE | noticia | 2760 | 7 | 100 | Forza Horizon 6 chega ao PS5 em janeiro de 2027 com 60 FPS, cross-save e primeira expansão | — |
+| FORTE | notícia | 2763 | 12 | 100 | Anime de Free Fire terá estreia gratuita no mundo todo em abril, depois de exibir o primeiro episódio na CCXP | — |
 | FORTE | notícia | 2942 | 12 | 100 | Anime de Free Fire, Daybreak terá estreia mundial na CCXP26, com painel e show de Alok | — |
 | FORTE | notícia | 2787 | 11 | 100 | FSR 4.1 chega ao Xbox Series X|S, e o Project Helix vai usar o FSR Diamond | — |
 | FORTE | notícia | 2021 | 9 | 100 | Nintendo Classics recebe Avenging Spirit, Mole Mania e Revenge of the 'Gator no Game Boy em 27 de outubro | — |
