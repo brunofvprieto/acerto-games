@@ -500,7 +500,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | artigo | 8247 | 28 | 100 | Gráficos ou IA? A indústria vem escolhendo errado — e Rockstar, Nintendo e Kojima já provaram isso | — |
 | FORTE | notícia | 2704 | 10 | 100 | Grammy 2027: Ghost of Yōtei, Wolverine e 007 First Light disputam o prêmio de melhor trilha de videogame | — |
 | FORTE | notícia | 2416 | 10 | 100 | Gran Turismo 7 ganhou nova atualização e a mudança mais importante não é nos carros novos | — |
-| FORTE | notícia | 2704 | 12 | 100 | Gran Turismo 7 ganha modo Família e a volta de Autumn Ring na atualização gratuita de 10 de dezembro | — |
+| FORTE | notícia | 2713 | 12 | 100 | Gran Turismo 7 ganha modo Família e a volta de Autumn Ring na atualização gratuita de 10 de dezembro | — |
 | FORTE | notícia | 2635 | 6 | 100 | Gran Turismo 7 recebe a atualização Spec IV com seis carros e o circuito Sportsland Sugo | — |
 | FORTE | notícia | 3563 | 14 | 100 | GTA 6 roda a 30 FPS nos consoles durante o desenvolvimento — e Rockstar ainda não confirma modo 60 FPS | — |
 | FORTE | guia | 3736 | 20 | 100 | GTA 6: como ser abduzido, resolver o sonho alienígena e resgatar o ET do laboratório secreto | — |
