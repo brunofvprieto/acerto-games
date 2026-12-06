@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1387
-- Forte: 1373
+- Total analisado: 1388
+- Forte: 1374
 - Revisar: 12
 - Prioridade: 2
 
@@ -633,6 +633,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2884 | 15 | 100 | Mapa de GTA VI vaza numa vitrine da Selfridges e revela nomes de lugares de Leonida | — |
 | FORTE | notícia | 2739 | 11 | 100 | Desenvolvedores de GTA VI homenageiam familiares que morreram num memorial dentro do jogo | — |
 | FORTE | notícia | 2691 | 10 | 100 | Metacritic abre bolão para a nota de GTA VI, e prazo fecha na manhã em que as análises devem sair | — |
+| FORTE | notícia | 2585 | 11 | 100 | Missões sem tiro foram as mais difíceis de fazer em GTA VI, e o ator de Brian gravou 15 mil falas extras | — |
 | FORTE | notícia | 2803 | 13 | 100 | Mod menu de GTA VI no PS5 coloca jogadores no controle de Sam Houser, o chefão da Rockstar | — |
 | FORTE | notícia | 2958 | 13 | 100 | GTA VI tem um "modo fácil" escondido nas opções de acessibilidade, e não desativa troféus | — |
 | FORTE | notícia | 2758 | 14 | 100 | A música de GTA VI vai subir ao palco do The Game Awards, e a rádio CircoLoco vira álbum em março | — |
