@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1403
-- Forte: 1389
+- Total analisado: 1404
+- Forte: 1390
 - Revisar: 12
 - Prioridade: 2
 
@@ -1278,6 +1278,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2768 | 12 | 100 | Valor Mortis se paga em sete dias, mesmo lançado no Game Pass | — |
 | FORTE | notícia | 4076 | 15 | 100 | Valve admite que Next Fest expôs jogos de IA de baixa qualidade, mas diz que não vai barrar a ferramenta | — |
 | FORTE | notícia | 2898 | 10 | 100 | Valve cancela o Steam Next Fest de fevereiro de 2027 e admite que a fila de revisão saiu do controle | — |
+| FORTE | notícia | 2843 | 14 | 100 | Valve desliga a busca de parceiros do cooperativo de Portal 2 em atualização de segurança | — |
 | FORTE | notícia | 3507 | 6 | 100 | Vídeo vazado do cancelado Kingdom Hearts: Missing-Link mostra astronautas empunhando Keyblade — e os fãs enlouqueceram | — |
 | FORTE | noticia | 3860 | 14 | 100 | Suposto vazamento da EB Games revela novo Mario Sluggers, Metroid: Ravenous e datas para jogos da Nintendo | — |
 | FORTE | noticia | 3642 | 10 | 100 | Vendas de consoles nos EUA têm pior agosto desde 2013; Xbox cai 31% e Switch 2 lidera | — |
