@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1401
-- Forte: 1387
+- Total analisado: 1402
+- Forte: 1388
 - Revisar: 12
 - Prioridade: 2
 
@@ -1239,6 +1239,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2895 | 10 | 100 | Thief: The Dark Project Remastered sai em 3 de dezembro com campanha nova feita pela equipe de The Black Parade | — |
 | FORTE | notícia | 2747 | 9 | 100 | NC assume Throne and Liberty no lugar da Amazon e dá a todos os jogadores um ticket que leva o personagem direto ao equipamento de nível 75 | — |
 | FORTE | notícia | 2293 | 10 | 100 | Tides of Annihilation vai ter português do Brasil no lançamento, confirma o estúdio | — |
+| FORTE | notícia | 2758 | 14 | 100 | "A Epic está all in em IA": Tim Sweeney responde às acusações de arte feita por IA em Fortnite Infinite | — |
 | FORTE | notícia | 2889 | 10 | 100 | Titan Quest II abre pré-venda no PS5 e no Xbox; versão 1.0 sai em 19 de janeiro e custa R$ 338,95 no console da Microsoft | — |
 | FORTE | notícia | 2777 | 10 | 100 | Toada Brava, RPG brasileiro desenhado à mão, chega a 75% da meta no Kickstarter e tem até quinta para fechar a conta | — |
 | FORTE | notícia | 4712 | 21 | 100 | Tokyo Game Show 2026 entra na reta final: 30 anos, cinco dias e gigantes da indústria se movimentam | — |
