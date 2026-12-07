@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1398
-- Forte: 1384
+- Total analisado: 1399
+- Forte: 1385
 - Revisar: 12
 - Prioridade: 2
 
@@ -1067,6 +1067,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2719 | 12 | 100 | Rockstar é acusada de copiar desenho de artista furry na submetralhadora personalizada de GTA VI | — |
 | FORTE | notícia | 3295 | 6 | 100 | Depois do Hot Coffee, a Rockstar passou a apagar tudo que corta de um jogo — e faz isso até hoje | — |
 | FORTE | notícia | 2761 | 14 | 100 | Rockstar derruba o Discord do maior projeto de GTA VI para PC, e criador de 15 anos desiste | — |
+| FORTE | notícia | 2796 | 14 | 100 | Rockstar entrega à Biblioteca Nacional da França os arquivos de criação de GTA VI, com esboços e versões nunca mostrados | — |
 | FORTE | notícia | 3613 | 12 | 100 | Depois de GTA 6, Rockstar quer acelerar o desenvolvimento de seus próximos jogos | — |
 | FORTE | notícia | 5240 | 20 | 100 | Rockstar quebra o silêncio sobre os vazamentos de GTA 6 — mas a frase mais importante é que o jogo está ‘quase pronto’ | — |
 | FORTE | notícia | 2755 | 11 | 100 | Medo de perder o bônus de GTA VI pesou contra o sindicato na Rockstar, diz reportagem | — |
