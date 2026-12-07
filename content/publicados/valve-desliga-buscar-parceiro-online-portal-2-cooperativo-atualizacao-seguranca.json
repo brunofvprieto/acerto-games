@@ -1,0 +1,43 @@
+{
+  "category": "notícia",
+  "author": "Redação Acerto Games",
+  "date": "7 dez 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-12-07T15:09:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "valve-desliga-buscar-parceiro-online-portal-2-cooperativo-atualizacao-seguranca",
+  "title": "Valve desliga a busca de parceiros do cooperativo de Portal 2 em atualização de segurança",
+  "excerpt": "O recurso que juntava desconhecidos na campanha a dois foi desativado sem explicação além de \"correções de segurança\". Jogadores suspeitam de uma falha grave no motor Source.",
+  "image": "/img/portal-2-glados-camara-tomada-pela-vegetacao-oficial.jpg",
+  "imageAlt": "GLaDOS pendurada no teto de uma câmara de testes de Portal 2 tomada pela vegetação",
+  "imageCredit": "Portal 2. Divulgação/Valve",
+  "fonte": "Valve",
+  "fonteUrl": "https://steamcommunity.com/games/portal2/announcements/detail/692027738464192438",
+  "imageOrigem": "Capa e corpo: imagens oficiais da página de Portal 2 no Steam, inéditas no acervo. Post do LambdaGeneration no X, incorporado.",
+  "observacao": "Atualização de Portal 2 publicada pela Valve em 6/12 às 22h52 do Pacífico (3h52 de 7/12 em Brasília), com \"correções de segurança e melhorias\" e \"Find a Partner Online\" desativado: anúncio oficial no Steam, Kotaku e post do LambdaGeneration no X. Valve sem explicar o motivo: Kotaku e anúncio no Steam (só as duas linhas). Suspeita de execução remota de código em jogos Source, com alertas no subreddit e Discord de Portal: Kotaku, DualShockers e TLDR Daily News (títulos). Outros jogos citados nos alertas (TF2, Left 4 Dead 1 e 2, CS:GO) sem a mesma mudança: Kotaku. Portal 2 lançado em abril de 2011: Steam e Wikipedia. Preço de R$ 33,99 e legendas em português do Brasil (sem dublagem): API do Steam em 7/12. Atlas e P-Body na campanha cooperativa: conhecimento público e Wikipedia. Relatório no GitHub da Valve em 6/12 sobre o codec CELT (leitura fora dos limites, só crash sozinho, RCE se combinado) e alcance disputado: PC Games Hardware e Beebom. Código-fonte de Portal 2 e Left 4 Dead 2 circulando, sem ligação confirmada: PC Games Hardware e Beebom. CS2 no Source 2 fora da lista: Beebom e conhecimento público. Fora do texto: dúvida sobre o modo solo (Kotaku diz que não está confirmado) e frase de usuário do Bluesky.",
+  "body": [
+    "Quinze anos depois do lançamento, Portal 2 perdeu uma das portas de entrada do seu modo cooperativo. A Valve publicou uma atualização do jogo que desativa a função \"Encontrar um parceiro online\", usada para juntar dois desconhecidos na campanha a dois.",
+    "A mudança saiu na madrugada desta segunda-feira, 7, no horário de Brasília. As notas oficiais no Steam têm só duas linhas: \"correções de segurança e melhorias\" e a desativação da busca de parceiros.",
+    "tweet: https://x.com/LambdaGen/status/2129931003997086022",
+    "A Valve não explicou o que motivou a mudança nem disse se a função vai voltar.",
+    "## A campanha que pede dois jogadores",
+    "O cooperativo de Portal 2 tem campanha própria, com os robôs Atlas e P-Body resolvendo câmaras de teste que só funcionam com quatro portais ao mesmo tempo.",
+    "img: /img/portal-2-portais-azul-laranja-cubo-camara-teste-oficial.jpg | Câmara de teste de Portal 2 com os portais azul e laranja ligados por uma ponte de luz. Divulgação/Valve",
+    "Sem a busca automática, quem não tem um amigo para chamar fica sem companhia. Jogar com amigos da lista do Steam e em tela dividida não fazia parte da mudança anunciada pela Valve.",
+    "A função atendia sobretudo quem chegou ao jogo anos depois do lançamento, sem amigos jogando ao mesmo tempo. No Steam brasileiro, Portal 2 custa R$ 33,99 e tem legendas em português do Brasil.",
+    "## A suspeita de falha no Source",
+    "A palavra \"segurança\" nas notas reforçou o que parte da comunidade já vinha comentando. Nos dias anteriores, alertas em fóruns e servidores de Discord dedicados a Portal falavam de uma falha de execução remota de código em jogos do motor Source.",
+    "Esse tipo de falha permite que alguém rode programas no computador de outro jogador pela conexão do jogo. A Valve não confirmou a existência do problema.",
+    "No sábado, 6, um relatório publicado no repositório oficial da Valve no GitHub descreveu uma falha no CELT, um codec de voz antigo usado por esses jogos. Um servidor malicioso poderia enviar dados inválidos e fazer o jogo ler memória fora dos limites previstos.",
+    "Sozinha, a falha só derrubaria o jogo, segundo o autor do relatório. Combinada com outras brechas, poderia abrir caminho para executar código no computador do jogador.",
+    "O alcance é discutido na própria página do relatório. Parte dos usuários aponta diferenças na forma como cada jogo usa os codecs de voz, o que deixaria alguns títulos de fora.",
+    "Os alertas surgiram nos mesmos dias em que circulou o código-fonte de Portal 2 e de Left 4 Dead 2. Não há nenhuma ligação confirmada entre os dois casos.",
+    "Os alertas citavam outros jogos antigos da Valve feitos no mesmo motor, como Team Fortress 2, os dois Left 4 Dead e Counter-Strike: Global Offensive. O Counter-Strike 2, feito no Source 2, não aparecia na lista. Até a tarde desta segunda, só Portal 2 tinha recebido uma mudança desse tipo.",
+    "Parte dos jogadores reagiu com frustração. A preocupação é que a Valve prefira desligar recursos de jogos antigos a corrigir o código de um título de 2011.",
+    "Por enquanto, a campanha cooperativa segue de pé no jogo. O que deixou de existir é o caminho mais curto até ela, o botão que encontrava um parceiro em qualquer lugar do mundo."
+  ],
+  "imageFilename": "portal-2-glados-camara-tomada-pela-vegetacao-oficial.jpg"
+}
