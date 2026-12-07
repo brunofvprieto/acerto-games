@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1402
-- Forte: 1388
+- Total analisado: 1403
+- Forte: 1389
 - Revisar: 12
 - Prioridade: 2
 
@@ -425,6 +425,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3383 | 6 | 100 | Faker virou policial honorário na Coreia do Sul — e a missão dele é salvar jovens das apostas online | — |
 | FORTE | notícia | 2793 | 6 | 100 | O próximo Fallout que a gente mais quer jogar não é da Bethesda — é um mod de Doom feito por fãs | — |
 | FORTE | notícia | 2789 | 13 | 100 | Japão: Ocarina of Time vende mais 86 mil e passa de 620 mil, enquanto Pikmin 4 estreia com 2.854 cópias no Switch 2 | — |
+| FORTE | notícia | 2777 | 14 | 100 | GTA lidera ranking de comunidades de fãs no Brasil em 2026, e Ordem Paranormal fica à frente de One Piece e Marvel | — |
 | FORTE | notícia | 2544 | 10 | 100 | Fatal Fury: City of the Wolves ganha comercial live-action no Switch 2 com Justin Wong, Tokido e a VTuber La+ Darknesss | — |
 | FORTE | notícia | 2742 | 12 | 100 | Fatal Fury: City of the Wolves recebe Laocorn, vilão do filme de 1994, em 19 de novembro; jogo está com 75% de desconto | — |
 | FORTE | notícia | 2762 | 10 | 100 | Reina, de Tekken 8, chega a Fatal Fury: City of the Wolves em 17 de dezembro; temporada 4 começa em janeiro | — |
