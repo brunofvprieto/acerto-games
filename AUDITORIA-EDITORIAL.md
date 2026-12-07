@@ -425,7 +425,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3383 | 6 | 100 | Faker virou policial honorário na Coreia do Sul — e a missão dele é salvar jovens das apostas online | — |
 | FORTE | notícia | 2793 | 6 | 100 | O próximo Fallout que a gente mais quer jogar não é da Bethesda — é um mod de Doom feito por fãs | — |
 | FORTE | notícia | 2789 | 13 | 100 | Japão: Ocarina of Time vende mais 86 mil e passa de 620 mil, enquanto Pikmin 4 estreia com 2.854 cópias no Switch 2 | — |
-| FORTE | notícia | 2777 | 14 | 100 | GTA lidera ranking de comunidades de fãs no Brasil em 2026, e Ordem Paranormal fica à frente de One Piece e Marvel | — |
+| FORTE | notícia | 2779 | 14 | 100 | GTA lidera ranking de comunidades de fãs no Brasil em 2026, e Ordem Paranormal fica à frente de One Piece e Marvel | — |
 | FORTE | notícia | 2544 | 10 | 100 | Fatal Fury: City of the Wolves ganha comercial live-action no Switch 2 com Justin Wong, Tokido e a VTuber La+ Darknesss | — |
 | FORTE | notícia | 2742 | 12 | 100 | Fatal Fury: City of the Wolves recebe Laocorn, vilão do filme de 1994, em 19 de novembro; jogo está com 75% de desconto | — |
 | FORTE | notícia | 2762 | 10 | 100 | Reina, de Tekken 8, chega a Fatal Fury: City of the Wolves em 17 de dezembro; temporada 4 começa em janeiro | — |
@@ -1278,7 +1278,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2768 | 12 | 100 | Valor Mortis se paga em sete dias, mesmo lançado no Game Pass | — |
 | FORTE | notícia | 4076 | 15 | 100 | Valve admite que Next Fest expôs jogos de IA de baixa qualidade, mas diz que não vai barrar a ferramenta | — |
 | FORTE | notícia | 2898 | 10 | 100 | Valve cancela o Steam Next Fest de fevereiro de 2027 e admite que a fila de revisão saiu do controle | — |
-| FORTE | notícia | 2843 | 14 | 100 | Valve desliga a busca de parceiros do cooperativo de Portal 2 em atualização de segurança | — |
+| FORTE | notícia | 2841 | 14 | 100 | Valve desliga a busca de parceiros do cooperativo de Portal 2 em atualização de segurança | — |
 | FORTE | notícia | 3507 | 6 | 100 | Vídeo vazado do cancelado Kingdom Hearts: Missing-Link mostra astronautas empunhando Keyblade — e os fãs enlouqueceram | — |
 | FORTE | noticia | 3860 | 14 | 100 | Suposto vazamento da EB Games revela novo Mario Sluggers, Metroid: Ravenous e datas para jogos da Nintendo | — |
 | FORTE | noticia | 3642 | 10 | 100 | Vendas de consoles nos EUA têm pior agosto desde 2013; Xbox cai 31% e Switch 2 lidera | — |
