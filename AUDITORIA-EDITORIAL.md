@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1399
-- Forte: 1385
+- Total analisado: 1400
+- Forte: 1386
 - Revisar: 12
 - Prioridade: 2
 
@@ -952,6 +952,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3926 | 11 | 100 | As caçadas de Monster Hunter sobreviveram: Peace Walker mantém a parceria com a Capcom na Master Collection Vol. 2 | — |
 | FORTE | notícia | 2981 | 14 | 100 | Criadora de Crimson Desert vai usar IA em todo o desenvolvimento, e DokeV fica para 2028 | — |
 | FORTE | notícia | 2934 | 10 | 100 | Rumor: vídeo vazado mostra suposto remake de Persona 1 com motor de Persona 3 Reload | — |
+| FORTE | notícia | 3084 | 18 | 100 | Persona faz 30 anos com orquestra no The Game Awards, e Atlus admite avaliar remakes de Persona 1 e 2 | — |
 | FORTE | notícia | 2222 | 8 | 100 | Persona 4 Revival troca todo o elenco em inglês — e Atlus explica por quê | — |
 | FORTE | notícia | 2914 | 13 | 100 | "Persona 6 não é o fim": Atlus promete que o próximo jogo não vai demorar tanto | — |
 | FORTE | notícia | 2713 | 11 | 100 | Phantom Blade Zero passa de 1 milhão de cópias antes de lançar, estima analista; jogo libera hoje às 23h | — |
