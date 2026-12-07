@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1400
-- Forte: 1386
+- Total analisado: 1401
+- Forte: 1387
 - Revisar: 12
 - Prioridade: 2
 
@@ -744,6 +744,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2173 | 5 | 100 | Marathon perde mais um game director: Joe Ziegler deixa a Bungie | — |
 | FORTE | notícia | 3524 | 6 | 100 | Pokémon Pokopia e Tomodachi Life dominam o eShop japonês no primeiro semestre de 2026 | — |
 | FORTE | notícia | 3535 | 13 | 100 | Shooter de John Romero cancelado pelo Xbox ganha nova publicadora e vai beber de Zelda: Breath of the Wild | — |
+| FORTE | notícia | 2766 | 14 | 100 | Kazunori Yamauchi dá nota 85 a Gran Turismo 7 e confirma que o próximo passo da série já está em desenvolvimento | — |
 | FORTE | notícia | 3073 | 11 | 100 | Ken Kutaragi diz entender a revolta com o fim dos discos no PlayStation, mas defende a decisão | — |
 | FORTE | notícia | 2093 | 10 | 100 | Kena: Scars of Kosmora é adiado para 2027 e ganha novos detalhes | — |
 | FORTE | notícia | 2713 | 11 | 100 | Rumor: comercial da PlayStation indica que a Sony comprou a marca Kena, mas a loja ainda credita a Ember Lab | — |
