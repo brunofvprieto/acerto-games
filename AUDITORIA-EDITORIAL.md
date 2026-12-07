@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1394
-- Forte: 1380
+- Total analisado: 1398
+- Forte: 1384
 - Revisar: 12
 - Prioridade: 2
 
@@ -194,6 +194,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2857 | 13 | 100 | AION 2 ganha os prêmios de Excelência e de Jogo Popular no Korea Game Awards 2026 | — |
 | FORTE | notícia | 3087 | 13 | 100 | Alien: Isolation 2 terá edição física, modo foto e um Xenomorfo que caça usando o mau tempo | — |
 | FORTE | notícia | 2753 | 10 | 100 | Alien: Isolation 2 mantém o Xenomorfo imortal: "Não há escapatória, você não pode matá-lo" | — |
+| FORTE | notícia | 3336 | 12 | 100 | Alien Trilogy volta em 2027: Nightdive emenda o remaster do FPS de 1996 logo depois de Thief | — |
 | FORTE | notícia | 3228 | 14 | 100 | Prime libera seis jogos de PC em dezembro, com Warhammer 40,000: Space Marine e Bloodshed já disponíveis | — |
 | FORTE | notícia | 2859 | 10 | 100 | Prime libera sete jogos de PC em novembro, com Jurassic World Evolution 2 e Squirrel with a Gun | — |
 | FORTE | notícia | 2738 | 13 | 100 | Adolescente desaparecida há mais de 500 dias é resgatada nos EUA após pedir ajuda a jogador de Among Us | — |
@@ -732,6 +733,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2893 | 13 | 100 | Intergalactic está nos "últimos estágios de produção" e mistura Jak, Uncharted e The Last of Us, diz Neil Druckmann | — |
 | FORTE | Notícias | 1813 | 7 | 100 | Intergalactic: Naughty Dog encerra filmagens das cinemáticas e avança produção do novo jogo | — |
 | FORTE | notícia | 2841 | 10 | 100 | Prédio da inXile, estúdio do Xbox, é atingido por tiros na Califórnia; suspeito foi preso | — |
+| FORTE | notícia | 2850 | 10 | 100 | Jak and Daxter faz 25 anos e a Naughty Dog leva Sandover para o menu do PS5, com quatro avatares grátis | — |
 | FORTE | notícia | 2854 | 12 | 100 | "Vocês são uns idiotas": Jeff Kaplan conta que foi contra o anúncio de Overwatch 2 e culpa executivos da Blizzard | — |
 | FORTE | notícia | 2728 | 10 | 100 | Jensen Huang avalia voltar ao comando da Nvidia quatro dias após renunciar, e aliados montam "sala de guerra" | — |
 | FORTE | notícia | 2820 | 14 | 100 | Congresso dos EUA endurece com Jensen Huang e ameaça intimar ex-chefe da Nvidia | — |
@@ -941,6 +943,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2416 | 5 | 100 | Stadium, o modo que quis reinventar o Overwatch, vai murchar: sem novos heróis nem mapas | — |
 | FORTE | notícia | 2802 | 14 | 100 | Eve, de Stellar Blade, invade o Overwatch: Viúva-Negra vira a protagonista em colaboração que vai até 17 de novembro | — |
 | FORTE | notícia | 3058 | 10 | 100 | Overwatch recebe Doctrine e transforma Sombra em suporte na Temporada 5 | — |
+| FORTE | notícia | 2977 | 10 | 100 | Palworld 1.1 sai em 15 de dezembro e transforma os chefes das torres em aliados | — |
 | FORTE | notícia | 2115 | 5 | 100 | Palworld 1.0 já vendeu mais de 1,8 milhão de cópias desde o lançamento, aponta analista | — |
 | FORTE | notícia | 2467 | 6 | 100 | Palworld está dominando a Steam de novo — e quase repetiu a marca de 1 milhão de jogadores simultâneos | — |
 | FORTE | notícia | 2762 | 12 | 100 | Panini confirma cards de The Legend of Zelda no Brasil em 2027 | — |
@@ -1257,6 +1260,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2764 | 10 | 100 | Ubisoft reúne The Division, Ghost Recon e Splinter Cell sob a Massive Entertainment | — |
 | FORTE | notícia | 3027 | 12 | 100 | Ubisoft faz oferta pela Arkane Lyon, e futuro de Marvel's Blade se decide até 13 de dezembro | — |
 | FORTE | notícia | 2826 | 12 | 100 | Ubisoft: receita do semestre cai 17%, Black Flag Resynced supera expectativas, e empresa demite mais 166 | — |
+| FORTE | notícia | 5077 | 18 | 100 | UFC 6 abre o ringue do PRIDE na sexta com Wanderlei, Shogun, Minotauro e Anderson, e devolve o tiro de meta ao MMA | — |
 | FORTE | notícia | 2685 | 11 | 100 | Modern Warfare 4 estreia em 1º no Reino Unido, com 78% das cópias físicas vendidas no PS5 | — |
 | FORTE | notícia | 2966 | 11 | 100 | Ex-Naughty Dog diz que Uncharted não precisa de remake: "teria que reescrever a história inteira" | — |
 | FORTE | noticia | 4818 | 12 | 100 | Undead Labs deixa o Xbox, vira estúdio dos funcionários e mantém State of Decay 3 para 2027 | — |
