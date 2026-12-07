@@ -3,7 +3,7 @@
   "author": "Redação Acerto Games",
   "date": "7 dez 2026",
   "readTime": "3 min",
-  "publicadoEm": "2026-12-07T15:09:00-03:00",
+  "publicadoEm": "2026-12-07T15:10:00-03:00",
   "cover": [
     "#1a0a2a",
     "#04060a"
@@ -29,9 +29,9 @@
     "Sem a busca automática, quem não tem um amigo para chamar fica sem companhia. Jogar com amigos da lista do Steam e em tela dividida não fazia parte da mudança anunciada pela Valve.",
     "A função atendia sobretudo quem chegou ao jogo anos depois do lançamento, sem amigos jogando ao mesmo tempo. No Steam brasileiro, Portal 2 custa R$ 33,99 e tem legendas em português do Brasil.",
     "## A suspeita de falha no Source",
-    "A palavra \"segurança\" nas notas reforçou o que parte da comunidade já vinha comentando. Nos dias anteriores, alertas em fóruns e servidores de Discord dedicados a Portal falavam de uma falha de execução remota de código em jogos do motor Source.",
+    "A palavra \"segurança\" nas notas reforçou o que parte da comunidade já vinha comentando. Desde o sábado, 6, alertas em fóruns e servidores de Discord dedicados a Portal falavam de uma falha de execução remota de código em jogos do motor Source.",
     "Esse tipo de falha permite que alguém rode programas no computador de outro jogador pela conexão do jogo. A Valve não confirmou a existência do problema.",
-    "No sábado, 6, um relatório publicado no repositório oficial da Valve no GitHub descreveu uma falha no CELT, um codec de voz antigo usado por esses jogos. Um servidor malicioso poderia enviar dados inválidos e fazer o jogo ler memória fora dos limites previstos.",
+    "No mesmo dia, um relatório publicado no repositório oficial da Valve no GitHub descreveu uma falha no CELT, um codec de voz antigo usado por esses jogos. Um servidor malicioso poderia enviar dados inválidos e fazer o jogo ler memória fora dos limites previstos.",
     "Sozinha, a falha só derrubaria o jogo, segundo o autor do relatório. Combinada com outras brechas, poderia abrir caminho para executar código no computador do jogador.",
     "O alcance é discutido na própria página do relatório. Parte dos usuários aponta diferenças na forma como cada jogo usa os codecs de voz, o que deixaria alguns títulos de fora.",
     "Os alertas surgiram nos mesmos dias em que circulou o código-fonte de Portal 2 e de Left 4 Dead 2. Não há nenhuma ligação confirmada entre os dois casos.",
