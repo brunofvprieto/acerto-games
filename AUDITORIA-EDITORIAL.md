@@ -822,7 +822,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 4794 | 15 | 100 | Metro Redux ganha upgrade gratuito para PS5 e Xbox Series após franquia superar 50 milhões | — |
 | FORTE | notícia | 2751 | 11 | 100 | Metroid Ravenous: Samus ganha traje Metroid e vai devorar inimigos para sobreviver, revela Nintendo Dream | — |
 | FORTE | noticia | 2138 | 9 | 100 | Metroid Ravenous é oficial: Samus abraça seus instintos Metroid em nova aventura 2D no Switch 2 | — |
-| FORTE | notícia | 2705 | 14 | 100 | Vazamento de Metroid Ravenous revela mapa que se monta como quebra-cabeça e luta em 3D contra os Space Ninjas | — |
+| FORTE | notícia | 3731 | 18 | 100 | Vazamento de Metroid Ravenous revela mapa que se monta como quebra-cabeça e luta em 3D contra os Space Ninjas | — |
 | FORTE | notícia | 3637 | 13 | 100 | Dezoito anos depois: veja como MGS4 evoluiu do PS3 para o PS5 e o Switch 2 a três dias do lançamento | — |
 | FORTE | notícia | 2929 | 13 | 100 | Jogadores do Miami Heat ganham PS5 Pro exclusivo de GTA VI numa mala de luxo, e fãs reclamam | — |
 | FORTE | notícia | 2846 | 10 | 100 | Miami Heat mostra o uniforme Vice City de GTA 6, feito com a Cactus Jack de Travis Scott e a Nike | — |
