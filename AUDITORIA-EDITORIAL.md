@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1407
-- Forte: 1393
+- Total analisado: 1408
+- Forte: 1394
 - Revisar: 12
 - Prioridade: 2
 
@@ -419,6 +419,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2898 | 9 | 100 | Exodus refaz o rosto de Jun Aslan depois das críticas, e a versão feminina vem em breve | — |
 | FORTE | notícia | 2909 | 11 | 100 | Exodus mostra a versão feminina de Jun em trailer e revela as vozes das duas versões do protagonista | — |
 | FORTE | notícia | 3149 | 14 | 100 | Fable mostra 18 minutos de gameplay e revela uma Bowerstone onde quase tudo pode fazer parte da sua vida | — |
+| FORTE | notícia | 2746 | 15 | 100 | Fable terá campanha de 15 a 20 horas, a maior da série, e outras 15 a 20 horas de conteúdo extra | — |
 | FORTE | notícia | 3550 | 13 | 100 | Fable mostra o mapa de Bowerstone: três distritos, castelo que dá para reconhecer e bairro do crime | — |
 | FORTE | notícia | 2812 | 14 | 100 | Fable mostra quatro minutos de jogabilidade inédita, com combate e magia numa floresta corrompida | — |
 | FORTE | notícia | 2614 | 10 | 100 | Factorio recebe a última grande atualização, 14 anos depois do início do desenvolvimento | — |
