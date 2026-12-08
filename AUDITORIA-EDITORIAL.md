@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1404
-- Forte: 1390
+- Total analisado: 1406
+- Forte: 1392
 - Revisar: 12
 - Prioridade: 2
 
@@ -672,6 +672,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2882 | 10 | 100 | GTA VI chega perto de 15 milhões de cópias em pré-venda e US$ 1,45 bilhão, estima Sensor Tower | — |
 | FORTE | notícia | 4025 | 13 | 100 | GTA VI ganha ranking oficial de speedrun em 14 de dezembro, com Lucia% e proibição de itens da Ultimate Edition | — |
 | FORTE | notícia | 2810 | 16 | 100 | GTA VI agora pode ser jogado por streaming no PS Plus Premium, no PS5 e no PS Portal | — |
+| FORTE | notícia | 2767 | 15 | 100 | GTA VI recebe a terceira atualização: missões que travavam, salvamento automático e o bug de atravessar paredes | — |
 | FORTE | notícia | 2727 | 12 | 100 | Terceiro clipe de GTA VI leva o comboio da Rockstar para uma ponte de Vice City, agora com escolta da polícia | — |
 | FORTE | notícia | 2932 | 13 | 100 | Álbum de GTA VI ganha edição deluxe surpresa com 23 faixas novas, e Anitta está entre elas | — |
 | FORTE | notícia | 3539 | 12 | 100 | Lista completa do álbum de GTA VI vaza a quatro dias do lançamento, com Dua Lipa, Lana Del Rey e Playboi Carti | — |
@@ -1089,6 +1090,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2746 | 10 | 100 | Rumor: Ubisoft trabalha num novo Rainbow Six Vegas, 18 anos depois de Vegas 2 | — |
 | FORTE | notícia | 2835 | 12 | 100 | Rumor: remake de Silent Hill sairia em 2027 e já tem as primeiras atrizes | — |
 | FORTE | notícia | 2898 | 13 | 100 | Rumor: remake de Star Wars: KOTOR deve reaparecer no The Game Awards | — |
+| FORTE | notícia | 2759 | 13 | 100 | Rumor: SOL-AVES, o motor da Bandai Namco feito para jogos de luta, pode ser a base do próximo Super Smash Bros. | — |
 | FORTE | noticia | 4982 | 16 | 100 | Rumor: Ubisoft teria criado um Zelda com Ganondorf como protagonista, mas Nintendo rejeitou o projeto | — |
 | FORTE | noticia | 2374 | 10 | 100 | RuneScape: Dragonwilds chega hoje à versão 1.0, estreia nos consoles e entra no Game Pass e PS Plus | — |
 | FORTE | notícia | 2868 | 9 | 100 | Jogadores de RuneScape jogam no poço 1,56 bilhão de itens de microtransação e encerram a era do Treasure Hunter | — |
