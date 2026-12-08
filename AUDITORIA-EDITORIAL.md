@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1410
-- Forte: 1396
+- Total analisado: 1411
+- Forte: 1397
 - Revisar: 12
 - Prioridade: 2
 
@@ -668,7 +668,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2719 | 11 | 100 | GTA VI ganha segunda atualização antes da estreia, com 602 MB no PS5 e versão maior no Xbox | — |
 | FORTE | notícia | 3569 | 16 | 100 | GTA VI recebe a maior atualização desde o lançamento: missões travadas, clima e bug do Xbox estão entre as correções | — |
 | FORTE | notícia | 3336 | 14 | 100 | GTA VI: seis imagens inéditas vazam na véspera do lançamento, com academia, assalto e Jason e Lucia de boia no mar | — |
-| FORTE | notícia | 2733 | 14 | 100 | GTA VI agora roda sem console nas TVs da Samsung pelo Xbox Cloud Gaming, e GTA V e Red Dead 2 também chegam à nuvem | — |
+| FORTE | notícia | 2729 | 14 | 100 | GTA VI agora roda sem console nas TVs da Samsung pelo Xbox Cloud Gaming, e GTA V e Red Dead 2 também chegam à nuvem | — |
 | FORTE | notícia | 2875 | 11 | 100 | Rockstar explica por que GTA VI não tem parque como a Disney, nem dardos, nem sites: "Não temos tempo ilimitado" | — |
 | FORTE | notícia | 2747 | 11 | 100 | GTA VI tira a prostituição e os encontros casuais da série para focar no romance de Jason e Lucia | — |
 | FORTE | notícia | 2882 | 10 | 100 | GTA VI chega perto de 15 milhões de cópias em pré-venda e US$ 1,45 bilhão, estima Sensor Tower | — |
@@ -1143,6 +1143,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2905 | 10 | 100 | Sony abre nova fase do China Hero Project com US$ 1 milhão por jogo, na semana do sucesso de Phantom Blade Zero | — |
 | FORTE | notícia | 2734 | 13 | 100 | Sony vai desligar o app do PS Plus para PC em 10 de dezembro: menos de 0,4% dos assinantes usavam | — |
 | FORTE | notícia | 3096 | 11 | 100 | Sem leitor de disco e mais caro, PlayStation ainda é mais barato que PC gamer, diz a Sony | — |
+| FORTE | notícia | 2752 | 13 | 100 | Sony dá prazo final para jogos de PS5 em disco: pedidos só até 1º de dezembro de 2027 | — |
 | FORTE | notícia | 3673 | 10 | 100 | Sony vence no Reino Unido a ação de quase £2 bilhões sobre os preços da PlayStation Store | — |
 | FORTE | notícia | 2984 | 11 | 100 | Soulframe, dos criadores de Warframe, abre alfa gratuito para todos em 6 de novembro | — |
 | FORTE | notícia | 2875 | 9 | 100 | Diretor de South of Midnight diz que não teria financiado o próprio jogo e chama a "torneira de dinheiro" do Xbox de insustentável | — |
