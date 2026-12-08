@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1411
-- Forte: 1397
+- Total analisado: 1413
+- Forte: 1399
 - Revisar: 12
 - Prioridade: 2
 
@@ -484,6 +484,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3143 | 9 | 100 | GeForce NOW libera os controles do DLSS 4.5 e recebe Enshrouded 1.0 e Boltgun 2 | — |
 | FORTE | notícia | 2753 | 13 | 100 | World of Warcraft: Forever chega ao GeForce NOW com recompensa grátis e addons do CurseForge; serviço terá 24 jogos em novembro | — |
 | FORTE | notícia | 2730 | 11 | 100 | Genshin Impact 7.2, Hour of Ruin, chega em 4 de novembro com Mitya, Valeriy e a cidade subterrânea de Novokitezhgrad | — |
+| FORTE | notícia | 2789 | 14 | 100 | Anime de Ghost of Tsushima ganha primeiro trailer e chega à Crunchyroll em 2028 | — |
 | FORTE | noticia | 3437 | 10 | 100 | Jin Sakai está de volta em Ghost of Yōtei e divide espaço com a geração de Atsu | — |
 | FORTE | notícia | 5058 | 15 | 100 | Ghost Recon faz 25 anos, confirma novo jogo — e entrega o presente na mão de um game de 2017 | — |
 | FORTE | artigo | 9123 | 36 | 100 | Glossário do jogador: DLSS, FSR, ray tracing, Nanite e todo o resto do palavrório técnico, explicado | — |
@@ -1147,6 +1148,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3673 | 10 | 100 | Sony vence no Reino Unido a ação de quase £2 bilhões sobre os preços da PlayStation Store | — |
 | FORTE | notícia | 2984 | 11 | 100 | Soulframe, dos criadores de Warframe, abre alfa gratuito para todos em 6 de novembro | — |
 | FORTE | notícia | 2875 | 9 | 100 | Diretor de South of Midnight diz que não teria financiado o próprio jogo e chama a "torneira de dinheiro" do Xbox de insustentável | — |
+| FORTE | notícia | 2902 | 14 | 100 | São Paulo lança a Spcine Gamer, plataforma pública com demos de jogos paulistanos grátis no navegador | — |
 | FORTE | notícia | 2166 | 7 | 100 | Marvel's Spider-Man 2 ganha update grátis com trajes de Brand New Day e Tōkon — e um bug engraçado | — |
 | FORTE | notícia | 2825 | 7 | 100 | O diretor de Spider-Man: Brand New Day usou os jogos da Insomniac como manual de acrobacias | — |
 | FORTE | notícia | 2883 | 6 | 100 | Produtor da Nintendo praticamente confirma que Splatoon 4 está a caminho | — |
