@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1409
-- Forte: 1395
+- Total analisado: 1410
+- Forte: 1396
 - Revisar: 12
 - Prioridade: 2
 
@@ -668,6 +668,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2719 | 11 | 100 | GTA VI ganha segunda atualização antes da estreia, com 602 MB no PS5 e versão maior no Xbox | — |
 | FORTE | notícia | 3569 | 16 | 100 | GTA VI recebe a maior atualização desde o lançamento: missões travadas, clima e bug do Xbox estão entre as correções | — |
 | FORTE | notícia | 3336 | 14 | 100 | GTA VI: seis imagens inéditas vazam na véspera do lançamento, com academia, assalto e Jason e Lucia de boia no mar | — |
+| FORTE | notícia | 2733 | 14 | 100 | GTA VI agora roda sem console nas TVs da Samsung pelo Xbox Cloud Gaming, e GTA V e Red Dead 2 também chegam à nuvem | — |
 | FORTE | notícia | 2875 | 11 | 100 | Rockstar explica por que GTA VI não tem parque como a Disney, nem dardos, nem sites: "Não temos tempo ilimitado" | — |
 | FORTE | notícia | 2747 | 11 | 100 | GTA VI tira a prostituição e os encontros casuais da série para focar no romance de Jason e Lucia | — |
 | FORTE | notícia | 2882 | 10 | 100 | GTA VI chega perto de 15 milhões de cópias em pré-venda e US$ 1,45 bilhão, estima Sensor Tower | — |
