@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1423
-- Forte: 1409
+- Total analisado: 1424
+- Forte: 1410
 - Revisar: 12
 - Prioridade: 2
 
@@ -1226,6 +1226,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 4827 | 20 | 100 | The Crew Motorfest: Showcase 2026 revela Ano 4, nova ilha, Tomb Raider e chegada ao Switch 2 | — |
 | FORTE | notícia | 2727 | 12 | 100 | The Division passa de 50 milhões de jogadores a uma semana da expansão Ecos do Central Park | — |
 | FORTE | notícia | 2857 | 12 | 100 | The Duskbloods é adiado para 2027, e FromSoftware cita ajustes depois do teste de rede | — |
+| FORTE | notícia | 2727 | 12 | 100 | The Duskbloods é classificado no Brasil para maiores de 16 anos, com distribuição da Nintendo | — |
 | FORTE | notícia | 2031 | 5 | 100 | The Duskbloods abre inscrições pro teste fechado em julho — e agosto vai ser tenso no Switch 2 | — |
 | FORTE | notícia | 3748 | 15 | 100 | Miyazaki entra no debate do SBMM: The Duskbloods vai ter matchmaking ranqueado e veteranos longe dos iniciantes | — |
 | FORTE | notícia | 3830 | 14 | 100 | The Duskbloods ganha novos detalhes de gameplay, narrativa e desenvolvimento | — |
