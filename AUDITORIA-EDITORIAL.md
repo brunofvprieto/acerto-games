@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1418
-- Forte: 1404
+- Total analisado: 1419
+- Forte: 1405
 - Revisar: 12
 - Prioridade: 2
 
@@ -1212,6 +1212,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2757 | 13 | 100 | Take-Two descarta venda como a da EA e diz que filme de GTA não está fora dos planos | — |
 | FORTE | notícia | 2860 | 11 | 100 | A uma semana de GTA VI, Take-Two já fala do próximo GTA e promete outro ritmo na próxima década | — |
 | FORTE | notícia | 2737 | 13 | 100 | Chefe da Take-Two elogia Zelda: "A Nintendo deve ficar muito orgulhosa", e diz que GTA VI é uma barganha a US$ 80 | — |
+| FORTE | notícia | 2781 | 13 | 100 | Talaka, roguelite brasileiro inspirado nos orixás, chega a todos os consoles e ao PC em 21 de janeiro | — |
 | FORTE | notícia | 3544 | 7 | 100 | Tales of Eternia Remastered revela lista enorme de mudanças — e tem coisa boa demais aí dentro | — |
 | FORTE | notícia | 2815 | 12 | 100 | Team Cherry, de Hollow Knight, vira distribuidora e apresenta três indies australianos | — |
 | FORTE | notícia | 2750 | 11 | 100 | Team Ninja, de Nioh, admite usar IA em testes, mas avisa: "Decidir o que torna o jogo divertido cabe aos humanos" | — |
