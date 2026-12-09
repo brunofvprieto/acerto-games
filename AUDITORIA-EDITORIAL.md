@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1417
-- Forte: 1403
+- Total analisado: 1418
+- Forte: 1404
 - Revisar: 12
 - Prioridade: 2
 
@@ -502,6 +502,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 4056 | 21 | 100 | Resident Evil Requiem é o Jogo do Ano no Golden Joystick 2026, e o fenômeno Meccha Chameleon empata em número de prêmios | — |
 | FORTE | notícia | 2778 | 11 | 100 | Golden Joystick 2026 abre votação para o jogo do ano, com Phantom Blade Zero entre os indicados | — |
 | FORTE | notícia | 2790 | 12 | 100 | Um jogo de Switch 2 será revelado hoje ao meio-dia — e a única pista são oito emojis | — |
+| FORTE | notícia | 2725 | 12 | 100 | Minecraft é o produto mais buscado do ano no Google no Brasil, e "quanto custa o GTA 6?" vira uma das perguntas de 2026 | — |
 | FORTE | notícia | 2902 | 9 | 100 | Pesquisar Zelda no Google agora leva a página de volta a 1998, com a Espada Mestra | — |
 | FORTE | artigo | 8247 | 28 | 100 | Gráficos ou IA? A indústria vem escolhendo errado — e Rockstar, Nintendo e Kojima já provaram isso | — |
 | FORTE | notícia | 2704 | 10 | 100 | Grammy 2027: Ghost of Yōtei, Wolverine e 007 First Light disputam o prêmio de melhor trilha de videogame | — |
