@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1427
-- Forte: 1413
+- Total analisado: 1428
+- Forte: 1414
 - Revisar: 12
 - Prioridade: 2
 
@@ -1281,6 +1281,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2800 | 13 | 100 | Total War: Warhammer 40,000 divide a galáxia em minicampanhas, cada uma com história própria | — |
 | FORTE | noticia | 2105 | 9 | 100 | Trash Day, jogo cooperativo de ex-desenvolvedores de Rocket League, chega em 13 de outubro | — |
 | FORTE | notícia | 2865 | 10 | 100 | Treyarch demite Craig Houston, roteirista dos Zumbis de Call of Duty há quase 20 anos, e Battlefield ganha chefe vindo do CoD | — |
+| FORTE | notícia | 2697 | 11 | 100 | Twin Peaks ganha jogo oficial com cara de PS1, e o agente Dale Cooper está preso no Black Lodge | — |
 | FORTE | notícia | 2872 | 10 | 100 | Twitch muda anúncios para streamers ganharem mais com GTA VI, e CEO fala em "um dos maiores momentos" da plataforma | — |
 | FORTE | notícia | 2731 | 12 | 100 | Twitch escolhe Stephen Gillett, presidente do conselho do Discord, como novo CEO | — |
 | FORTE | notícia | 1992 | 6 | 100 | Ubisoft demite equipe de Barcelona logo após Assassin's Creed Black Flag Resynced vender 2 milhões em 24 horas | — |
