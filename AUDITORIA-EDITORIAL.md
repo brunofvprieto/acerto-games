@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1419
-- Forte: 1405
+- Total analisado: 1420
+- Forte: 1406
 - Revisar: 12
 - Prioridade: 2
 
@@ -1138,6 +1138,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2689 | 11 | 100 | Solo Leveling: Arise Overdrive chega ao PS5 e Xbox em 3 de novembro, às 21h de Brasília | — |
 | FORTE | notícia | 2247 | 5 | 100 | O som dos passos do Mario em Sunshine é puro ASMR — e tem gente que percebeu isso 20 anos depois | — |
 | FORTE | notícia | 2751 | 12 | 100 | Sonic ganha curta animado de 35 anos, Memories and Beyond, com Eggman criando o Metal Sonic definitivo | — |
+| FORTE | notícia | 2694 | 11 | 100 | Sonic 4: O Filme ganha primeiro trailer, com Amy, Metal Sonic e viagem no tempo; estreia no Brasil é em 18 de março | — |
 | FORTE | notícia | 2715 | 14 | 100 | Sonic e McLaren ganham minissérie com Lando Norris e Oscar Piastri, e o primeiro episódio já está no ar | — |
 | FORTE | notícia | 2748 | 8 | 100 | Sonic Racing: CrossWorlds começa o Ano Dois com Bayonetta de graça, modo Duelo e Godzilla na pista | — |
 | FORTE | notícia | 2483 | 11 | 100 | Sonic Racing: CrossWorlds recebe Aang e Katara em pacote de Avatar Legends | — |
