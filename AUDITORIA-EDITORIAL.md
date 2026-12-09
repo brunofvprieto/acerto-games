@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1421
-- Forte: 1407
+- Total analisado: 1422
+- Forte: 1408
 - Revisar: 12
 - Prioridade: 2
 
@@ -1289,6 +1289,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3370 | 14 | 100 | União Europeia propõe proibir loot boxes para menores de 18 anos, regra que o Brasil já adota desde março | — |
 | FORTE | notícia | 3262 | 14 | 100 | Depois da EA, Arábia Saudita e Silver Lake negociam comprar a Unity por cerca de US$ 25 bilhões | — |
 | FORTE | notícia | 2751 | 14 | 100 | Unreal Engine 6 vai sair sem Blueprints, e a Epic aposta na IA para converter os jogos da UE5 | — |
+| FORTE | notícia | 2686 | 12 | 100 | Unrivaled Under the Sun, beat 'em up brasileiro inspirado em anime, faz o treino de luta virar pescaria e horta | — |
 | FORTE | notícia | 2806 | 9 | 100 | Until Dawn 2 terá gameplay inédito em 11 de dezembro, num evento em salas de cinema com transmissão ao vivo | — |
 | FORTE | notícia | 2764 | 12 | 100 | Until Dawn 2: Sony apresenta, um a um, os caçadores de fantasmas do Dead True | — |
 | FORTE | review | 4535 | 23 | 100 | Valor Mortis leva o parkour de Ghostrunner a uma Europa napoleônica em ruínas | — |
