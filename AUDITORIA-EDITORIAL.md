@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1420
-- Forte: 1406
+- Total analisado: 1421
+- Forte: 1407
 - Revisar: 12
 - Prioridade: 2
 
@@ -1138,7 +1138,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2689 | 11 | 100 | Solo Leveling: Arise Overdrive chega ao PS5 e Xbox em 3 de novembro, às 21h de Brasília | — |
 | FORTE | notícia | 2247 | 5 | 100 | O som dos passos do Mario em Sunshine é puro ASMR — e tem gente que percebeu isso 20 anos depois | — |
 | FORTE | notícia | 2751 | 12 | 100 | Sonic ganha curta animado de 35 anos, Memories and Beyond, com Eggman criando o Metal Sonic definitivo | — |
-| FORTE | notícia | 2694 | 11 | 100 | Sonic 4: O Filme ganha primeiro trailer, com Amy, Metal Sonic e viagem no tempo; estreia no Brasil é em 18 de março | — |
+| FORTE | notícia | 2707 | 11 | 100 | Sonic 4: O Filme ganha primeiro trailer, com Amy, Metal Sonic e viagem no tempo; estreia no Brasil é em 18 de março | — |
 | FORTE | notícia | 2715 | 14 | 100 | Sonic e McLaren ganham minissérie com Lando Norris e Oscar Piastri, e o primeiro episódio já está no ar | — |
 | FORTE | notícia | 2748 | 8 | 100 | Sonic Racing: CrossWorlds começa o Ano Dois com Bayonetta de graça, modo Duelo e Godzilla na pista | — |
 | FORTE | notícia | 2483 | 11 | 100 | Sonic Racing: CrossWorlds recebe Aang e Katara em pacote de Avatar Legends | — |
@@ -1154,6 +1154,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3673 | 10 | 100 | Sony vence no Reino Unido a ação de quase £2 bilhões sobre os preços da PlayStation Store | — |
 | FORTE | notícia | 2984 | 11 | 100 | Soulframe, dos criadores de Warframe, abre alfa gratuito para todos em 6 de novembro | — |
 | FORTE | notícia | 2875 | 9 | 100 | Diretor de South of Midnight diz que não teria financiado o próprio jogo e chama a "torneira de dinheiro" do Xbox de insustentável | — |
+| FORTE | notícia | 2764 | 12 | 100 | South of Midnight vai virar série de TV pela produtora de Barack e Michelle Obama | — |
 | FORTE | notícia | 2902 | 14 | 100 | São Paulo lança a Spcine Gamer, plataforma pública com demos de jogos paulistanos grátis no navegador | — |
 | FORTE | notícia | 2166 | 7 | 100 | Marvel's Spider-Man 2 ganha update grátis com trajes de Brand New Day e Tōkon — e um bug engraçado | — |
 | FORTE | notícia | 2825 | 7 | 100 | O diretor de Spider-Man: Brand New Day usou os jogos da Insomniac como manual de acrobacias | — |
