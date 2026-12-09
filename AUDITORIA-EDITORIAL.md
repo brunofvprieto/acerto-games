@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1422
-- Forte: 1408
+- Total analisado: 1423
+- Forte: 1409
 - Revisar: 12
 - Prioridade: 2
 
@@ -1238,6 +1238,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2740 | 13 | 100 | The Expanse: Osiris Reborn terá legendas e interface em português do Brasil, confirma Owlcat | — |
 | FORTE | noticia | 2818 | 11 | 100 | The First Zombie inverte o apocalipse: você é o primeiro zumbi e precisa transformar Tóquio | — |
 | FORTE | notícia | 2755 | 14 | 100 | The Game Awards 2026 terá transmissão no Disney+, e a Disney promete "grandes anúncios" de jogos | — |
+| FORTE | notícia | 2726 | 13 | 100 | The Game Awards 2026 é nesta quinta, às 21h30 de Brasília: onde assistir e o que já está confirmado | — |
 | FORTE | notícia | 2866 | 13 | 100 | Indicados do The Game Awards 2026 saem na terça, 17, e a premiação vai passar pela primeira vez no Roblox | — |
 | FORTE | notícia | 6252 | 36 | 100 | The Game Awards 2026: GTA VI e Zelda: Ocarina of Time disputam o Jogo do Ano, e Manni L. Perez, a Lucia, concorre a Melhor Atuação | — |
 | FORTE | notícia | 2734 | 13 | 100 | The Road of Dust and Sorrow, terror em pixel art inspirado em Resident Evil, é adiado para 19 de fevereiro | — |
