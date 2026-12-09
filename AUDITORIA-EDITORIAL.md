@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1416
-- Forte: 1402
+- Total analisado: 1417
+- Forte: 1403
 - Revisar: 12
 - Prioridade: 2
 
@@ -657,6 +657,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2792 | 15 | 100 | GTA VI recebe a primeira atualização antes mesmo do lançamento | — |
 | FORTE | notícia | 2948 | 14 | 100 | GTA VI não tem câmera em primeira pessoa, mas jogadores acharam um truque para ativar no PS5 e no Xbox | — |
 | FORTE | notícia | 2700 | 12 | 100 | GTA VI tem o primeiro personagem não binário da série, e o jogador não pode feri-lo | — |
+| FORTE | notícia | 2748 | 12 | 100 | GTA VI é proibido no Iraque, e quem vender o jogo pode pagar multa de 30 milhões de dinares | — |
 | FORTE | notícia | 2811 | 11 | 100 | GTA VI está pronto: Take-Two diz que a Rockstar concluiu o desenvolvimento, e risco de adiamento acaba | — |
 | FORTE | notícia | 2711 | 11 | 100 | GTA VI para PS5 sai por R$ 418,41 no Pix no KaBuM!, e cupom tira mais R$ 60 na pré-venda | — |
 | FORTE | notícia | 3021 | 11 | 100 | Jogador de GTA VI relata 30 dias sem mensagens na PSN por foto da colônia de nudismo | — |
