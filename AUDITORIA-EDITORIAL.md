@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1424
-- Forte: 1410
+- Total analisado: 1425
+- Forte: 1411
 - Revisar: 12
 - Prioridade: 2
 
@@ -1026,6 +1026,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2885 | 12 | 100 | Novo Professor Layton vai levar a série ao Japão pela primeira vez, inspirado na lenda da Princesa Kaguya | — |
 | FORTE | notícia | 2803 | 12 | 100 | GTA no Brasil? Esqueça por enquanto: "Não tivemos muitas conversas sobre outro lugar", diz chefe da Rockstar | — |
 | FORTE | notícia | 2717 | 10 | 100 | PS Plus de dezembro já está liberado com Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker | — |
+| FORTE | notícia | 2735 | 14 | 100 | PS Plus Extra e Deluxe de dezembro trazem Astro Bot e a trilogia Mass Effect a partir do dia 15 | — |
 | FORTE | notícia | 2799 | 9 | 100 | Death Stranding 2 chega ao PS Plus Extra em novembro, com Pirate Yakuza, Atomfall e Dragon Quest III | — |
 | FORTE | notícia | 2760 | 10 | 100 | Sony antecipa Dragon Quest III HD-2D Remake e Dynasty Warriors: Origins no PS Plus Extra | — |
 | FORTE | notícia | 2536 | 9 | 100 | Red Dead Redemption 2 também sai do PS Plus Extra em 17 de novembro, junto com GTA V e mais nove jogos | — |
