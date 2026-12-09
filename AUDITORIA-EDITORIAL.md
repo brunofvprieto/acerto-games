@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1425
-- Forte: 1411
+- Total analisado: 1426
+- Forte: 1412
 - Revisar: 12
 - Prioridade: 2
 
@@ -1255,6 +1255,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3432 | 7 | 100 | The Witcher 3: Songs of the Past tem data de revelação confirmada — e vem na Gamescom | — |
 | FORTE | noticia | 3132 | 10 | 100 | The Witcher 3 Remastered já está disponível e transforma o clássico com upgrade gratuito | — |
 | FORTE | notícia | 2829 | 13 | 100 | The Witcher 4 fecha acordo com a Sony, mas CD Projekt garante: "Ninguém fica para trás" | — |
+| FORTE | notícia | 2727 | 12 | 100 | The Witcher 4 aparece na loja do Xbox com imagem inédita de Ciri, e Microsoft tira a página do ar | — |
 | FORTE | notícia | 2809 | 13 | 100 | The Witcher 4 vai aparecer no The Game Awards: Geoff Keighley e CD Projekt confirmam novidade para 10 de dezembro | — |
 | FORTE | notícia | 2867 | 12 | 100 | The Wolf Among Us Remastered aparece na eShop para 29 de novembro no Switch, ainda sem anúncio da Telltale | — |
 | FORTE | notícia | 2895 | 10 | 100 | Thief: The Dark Project Remastered sai em 3 de dezembro com campanha nova feita pela equipe de The Black Parade | — |
