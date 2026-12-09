@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1426
-- Forte: 1412
+- Total analisado: 1427
+- Forte: 1413
 - Revisar: 12
 - Prioridade: 2
 
@@ -943,6 +943,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3069 | 13 | 100 | Nvidia avalia afastar Jensen Huang após segundo caso extraconjugal, e Tim Sweeney sai em defesa do CEO | — |
 | FORTE | notícia | 2780 | 13 | 100 | O Senhor dos Anéis: A Caçada a Gollum mostra Sam Heughan, de Outlander, como um dos últimos homens da Floresta das Trevas | — |
 | FORTE | notícia | 2705 | 11 | 100 | Obscurium, roguelike de cartas com o folclore brasileiro, ganha demo gratuita no Steam | — |
+| FORTE | notícia | 2695 | 12 | 100 | OD, de Hideo Kojima, deve aparecer no The Game Awards: Hunter Schafer e Sophia Lillis vão apresentar prêmios | — |
 | FORTE | notícia | 5436 | 28 | 100 | OD - Knock: tudo o que já sabemos do terror de Hideo Kojima, e o novo vídeo no set de captura | — |
 | FORTE | notícia | 2808 | 10 | 100 | OD - Knock ganha novo visual com Sophia Lillis, e a porta vermelha do teaser vira peça da exposição de Kojima | — |
 | FORTE | notícia | 2191 | 8 | 100 | Onimusha: Way of the Sword ganha gameplay no Nintendo Switch 2 | — |
