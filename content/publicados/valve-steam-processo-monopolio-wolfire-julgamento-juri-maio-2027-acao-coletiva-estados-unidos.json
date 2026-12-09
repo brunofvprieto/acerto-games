@@ -1,0 +1,39 @@
+{
+  "category": "notícia",
+  "author": "Redação Acerto Games",
+  "date": "9 dez 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-12-09T17:22:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "valve-steam-processo-monopolio-wolfire-julgamento-juri-maio-2027-acao-coletiva-estados-unidos",
+  "title": "Processo que acusa o Steam de monopólio vai a júri em maio de 2027, depois de quase seis anos",
+  "excerpt": "A ação aberta pela Wolfire Games em 2021 virou coletiva e questiona a regra de paridade de preços da Valve. No Reino Unido, outro processo pede £ 656 milhões.",
+  "image": "/img/steam-deck-oled-loja-steam-tela-oficial-valve.jpg",
+  "imageAlt": "Steam Deck OLED com a loja do Steam aberta na tela",
+  "imageCredit": "Steam Deck OLED. Divulgação/Valve",
+  "fonte": "PC Gamer",
+  "fonteUrl": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
+  "imageOrigem": "Capa: imagem oficial do Steam Deck OLED no site da Valve (cdn.akamai.steamstatic.com), inédita no acervo.",
+  "observacao": "Julgamento por júri do processo da Wolfire Games contra a Valve, quase seis anos e mais de 700 documentos depois: PC Gamer e Adrenaline em 9/12. Data de 17 de maio de 2027: Adrenaline, citando a newsletter GameDiscoverCo. Autores Wolfire Games, William Herbert e Daniel Escobar, classe de compradores e vendedores nos EUA desde 28/1/2017, acusação de paridade de preços: Adrenaline e reportagens anteriores do PC Gamer. Ação aberta em abril de 2021, rejeitada e reaberta, depoimento presencial de Gabe Newell ordenado em 2023: KitGuru e PC Gamer. Certificação como ação coletiva em novembro de 2024: PC Gamer e PYMNTS. Processo de Vicki Shotbolt no Reino Unido (£ 656 milhões), liberado pelo tribunal: Adrenaline, PC Gamer, Notebookcheck e GamesRadar+. Tribunal federal do Distrito Oeste de Washington, em Seattle: registros do processo (Law360) e Cohen Milstein. Wolfire como criadora de Overgrowth e do Humble Bundle: fato público. Taxa de 30% do Steam: termos públicos da Valve. Vitória da Sony no Reino Unido: nossa cobertura de 18/11.",
+  "body": [
+    "O Steam vai ser julgado por um júri nos Estados Unidos. O processo que acusa a Valve de monopolizar a venda de jogos para PC tem julgamento marcado para 17 de maio de 2027, segundo a newsletter GameDiscoverCo. A ação foi aberta pela Wolfire Games em 2021, num tribunal federal de Seattle, perto da sede da Valve, e chega ao julgamento quase seis anos e mais de 700 documentos depois.",
+    "A Wolfire é um estúdio independente americano, criador do jogo de luta Overgrowth e um dos fundadores do Humble Bundle, o pacote de jogos com preço definido pelo comprador. Além do estúdio, assinam a ação dois consumidores americanos, William Herbert e Daniel Escobar. O processo tem caráter coletivo e diz representar todas as pessoas e empresas que compraram ou venderam jogos para PC no Steam, nos Estados Unidos, desde janeiro de 2017.",
+    "## A regra da paridade de preços",
+    "A acusação central é que a Valve usa o domínio do Steam para \"distorcer a competição\". O ponto mais citado é a exigência de paridade de preços: os jogos vendidos no Steam não poderiam sair mais baratos em outras lojas.",
+    "Na prática, segundo o processo, os desenvolvedores perdem a liberdade de oferecer preços menores em lojas concorrentes, o que tornaria essas alternativas mais atraentes. Isso teria impedido o surgimento de uma concorrência de verdade.",
+    "A ação cita empresas que tentaram montar lojas próprias para PC e não conseguiram ameaçar o Steam. Entre elas estão Electronic Arts, Microsoft, Amazon, Google, Discord e Epic Games.",
+    "O processo também questiona a taxa de 30% que a Valve cobra sobre cada venda na loja, considerada alta demais pelos autores para um mercado com concorrência real.",
+    "## Idas e vindas",
+    "O caminho até o julgamento foi longo. A ação chegou a ser rejeitada no início, mas um juiz reverteu a decisão depois de um recurso da Wolfire. Em 2023, o tribunal determinou que Gabe Newell, fundador da Valve, prestasse depoimento presencialmente.",
+    "Em novembro de 2024, o processo foi certificado como ação coletiva. A decisão ampliou muito o alcance do caso, que deixou de envolver só a Wolfire e passou a falar em nome de milhares de desenvolvedores e consumidores.",
+    "## Outra frente no Reino Unido",
+    "A Valve também enfrenta um processo no Reino Unido. Aberta por Vicki Shotbolt, a ação afirma que a loja usou seu poder de mercado para inflar preços e cobra cerca de £ 656 milhões em nome dos consumidores britânicos. O tribunal já liberou o caso para seguir adiante.",
+    "Ações desse tipo nem sempre terminam como os autores esperam. Em novembro, a Sony venceu no Reino Unido um processo de quase £ 2 bilhões sobre os preços da PlayStation Store.",
+    "link: Sony vence no Reino Unido a ação de quase £2 bilhões sobre os preços da PlayStation Store | https://acertogames.com.br/noticia/sony-vence-acao-2-bilhoes-libras-precos-playstation-store-reino-unido-tribunal",
+    "O processo americano vale apenas para compras e vendas feitas nos Estados Unidos. Uma eventual derrota da Valve, porém, pode pressionar a empresa a rever regras que valem para a loja no mundo todo, inclusive no Brasil."
+  ],
+  "imageFilename": "steam-deck-oled-loja-steam-tela-oficial-valve.jpg"
+}
