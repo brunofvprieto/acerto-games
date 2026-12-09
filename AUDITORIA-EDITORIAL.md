@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1415
-- Forte: 1401
+- Total analisado: 1416
+- Forte: 1402
 - Revisar: 12
 - Prioridade: 2
 
@@ -735,6 +735,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 4881 | 24 | 100 | Indie World: Witchbrook ganha data, Slime Rancher 2 e R.E.P.O. chegam ao Switch 2; veja tudo | — |
 | FORTE | artigo | 5691 | 22 | 100 | A palestra mais importante da Gamescom não foi sobre jogo nenhum | — |
 | FORTE | notícia | 2783 | 10 | 100 | Infinity Nikki chama Maye Musk, mãe de Elon, para trailer, e parte dos fãs fala em boicote | — |
+| FORTE | notícia | 2741 | 12 | 100 | Injustice 3 vaza na véspera do The Game Awards, com arte e capturas de Batman, Superman e Batwoman | — |
 | FORTE | notícia | 2893 | 13 | 100 | Intergalactic está nos "últimos estágios de produção" e mistura Jak, Uncharted e The Last of Us, diz Neil Druckmann | — |
 | FORTE | Notícias | 1813 | 7 | 100 | Intergalactic: Naughty Dog encerra filmagens das cinemáticas e avança produção do novo jogo | — |
 | FORTE | notícia | 2841 | 10 | 100 | Prédio da inXile, estúdio do Xbox, é atingido por tiros na Califórnia; suspeito foi preso | — |
