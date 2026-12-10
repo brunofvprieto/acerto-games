@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1431
-- Forte: 1417
+- Total analisado: 1432
+- Forte: 1418
 - Revisar: 12
 - Prioridade: 2
 
@@ -1173,6 +1173,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2776 | 12 | 100 | Star Wars Battlefront 3 estaria em produção na DICE e na Respawn, diz Variety | — |
 | FORTE | notícia | 3575 | 12 | 100 | Star Wars: Galactic Racer chega hoje com corridas clandestinas e Sebulba | — |
 | FORTE | notícia | 2767 | 11 | 100 | Star Wars: Galactic Racer terá corridas em tela dividida para até quatro jogadores em 2027 | — |
+| FORTE | notícia | 2662 | 13 | 100 | Remake de Star Wars: KOTOR vaza na loja do Xbox com trailer, imagens e lançamento no Game Pass | — |
 | FORTE | notícia | 1944 | 7 | 100 | Star Wars: Zero Company revela elenco de vozes com veteranos de The Clone Wars e The Bad Batch | — |
 | FORTE | notícia | 2407 | 5 | 100 | StarCraft na BlizzCon: a Blizzard está nos dando pistas de um novo jogo ou a gente tá vendo coisa? | — |
 | FORTE | noticia | 5961 | 23 | 100 | StarCraft está de volta: novo jogo chega em 2030 e primeiro trailer marca uma nova era para a franquia | — |
