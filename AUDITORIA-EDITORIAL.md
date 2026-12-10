@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1430
-- Forte: 1416
+- Total analisado: 1431
+- Forte: 1417
 - Revisar: 12
 - Prioridade: 2
 
@@ -1069,6 +1069,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2721 | 16 | 100 | Chefe da Remedy elogia a Rockstar no remake de Max Payne 1 e 2: "Parceira incrível, e não é papo furado" | — |
 | FORTE | notícia | 3568 | 12 | 100 | Control Resonant triplica a receita da Remedy, e o Brasil fica entre os três maiores mercados nos consoles | — |
 | FORTE | review | 12574 | 28 | 100 | Remothered: Red Nun's Legacy prende pela história e pela fuga, não pelo combate | — |
+| FORTE | notícia | 2713 | 13 | 100 | Remothered Remastered Double Pack junta os dois primeiros jogos da série em versão física para PS5 e Switch 2 | — |
 | FORTE | noticia | 1983 | 8 | 100 | Resident Evil 2, 3 e 4 mostram primeiro gameplay no Nintendo Switch 2 | — |
 | FORTE | notícia | 2221 | 7 | 100 | Depois de 15 anos, Resident Evil 5 é destronado: RE2 Remake é o mais vendido da série | — |
 | FORTE | notícia | 3549 | 15 | 100 | Resident Evil: história atual deve terminar nos próximos 10 anos, diz produtor da Capcom | — |
