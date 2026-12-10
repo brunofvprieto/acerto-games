@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1429
-- Forte: 1415
+- Total analisado: 1430
+- Forte: 1416
 - Revisar: 12
 - Prioridade: 2
 
@@ -910,6 +910,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2749 | 9 | 100 | Nintendo encerra o login com Google e Apple na Conta Nintendo em 26 de janeiro de 2027 | — |
 | FORTE | notícia | 3076 | 12 | 100 | Nintendo promete "novas formas de jogar" no Switch 2, mas não fecha a porta para outro aumento de preço | — |
 | FORTE | noticia | 4152 | 10 | 100 | Nintendo supera PlayStation e Xbox na média de avaliações de 2026; veja todos os jogos | — |
+| FORTE | notícia | 2722 | 13 | 100 | Nintendo Mall Tour volta ao Brasil e começa nesta sexta no Rio, com Switch 2 de graça e fotos com Mario e Luigi | — |
 | FORTE | notícia | 2590 | 9 | 100 | Nintendo afirma que não pretende abandonar jogos em mídia física | — |
 | FORTE | notícia | 3327 | 16 | 100 | Nintendo criou o próprio upscaler para o Switch 2, o NDSR, e ele já está em pelo menos dez jogos | — |
 | FORTE | notícia | 2783 | 11 | 100 | Seu Switch antigo como segunda tela de DS e 3DS no Switch 2? Patentes da Nintendo alimentam a teoria | — |
