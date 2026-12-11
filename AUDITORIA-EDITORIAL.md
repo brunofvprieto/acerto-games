@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1447
-- Forte: 1433
+- Total analisado: 1448
+- Forte: 1434
 - Revisar: 12
 - Prioridade: 2
 
@@ -637,6 +637,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2766 | 14 | 100 | GTA VI pode bater recorde de download, e operadoras britânicas já se preparam para a estreia | — |
 | FORTE | notícia | 2786 | 13 | 100 | GTA VI deve sair com cortes no Japão: classificação não cita sexo nem drogas, e versão é 1,2 GB menor | — |
 | FORTE | notícia | 2821 | 12 | 100 | Jason de GTA VI foi inspirado em Steve McQueen e em veteranos do Exército, explica Rockstar | — |
+| FORTE | notícia | 2882 | 13 | 100 | GTA VI é o Jogo do Ano no The Game Awards 2026 e sai da premiação com oito troféus | — |
 | FORTE | notícia | 2930 | 10 | 100 | Sem disco na caixa, GTA VI tira de Ocarina of Time o posto de jogo físico mais vendido de 2026 nos EUA | — |
 | FORTE | notícia | 2718 | 14 | 100 | Dublador de Gojo em inglês gravou para GTA VI sem saber que era o jogo: "Imagina o meu susto" | — |
 | FORTE | notícia | 2809 | 16 | 100 | Mesmo sem disco na caixa, GTA VI estreia em primeiro nas vendas físicas do Reino Unido | — |
