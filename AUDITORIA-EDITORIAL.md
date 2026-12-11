@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1440
-- Forte: 1426
+- Total analisado: 1441
+- Forte: 1427
 - Revisar: 12
 - Prioridade: 2
 
@@ -174,6 +174,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 1753 | 8 | 99 | The Duskbloods segue para 2026, mas data continua em segredo após falso vazamento de setembro | texto curto |
 | FORTE | notícia | 1753 | 8 | 99 | Geralt terá ‘papel importante’ em The Witcher 4, confirma líder narrativo da CD Projekt Red | texto curto |
 | FORTE | notícia | 2024 | 8 | 100 | 007 First Light receberá DLC gratuito em 1º de outubro, confirma IO Interactive | — |
+| FORTE | notícia | 2734 | 13 | 100 | 007 First Light ganha novas missões de história em fevereiro, com Doja Cat e a volta de Bawma | — |
 | FORTE | notícia | 2709 | 14 | 100 | 007 First Light libera a missão da Islândia de graça no PC e no Xbox, e o PS5 recebe o pacote no dia 10 | — |
 | FORTE | noticia | 1786 | 9 | 100 | 007 First Light é adiado novamente no Switch 2 e fica para março de 2027 | texto curto |
 | FORTE | notícia | 2133 | 6 | 100 | 007 First Light no Switch 2: Amazon do Japão aponta setembro — mas segura a euforia | — |
@@ -761,7 +762,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2713 | 11 | 100 | Rumor: comercial da PlayStation indica que a Sony comprou a marca Kena, mas a loja ainda credita a Ember Lab | — |
 | FORTE | notícia | 2818 | 10 | 100 | Kingdom Hearts celebra 25 anos com trailer especial e prepara nova coletânea para esta semana | — |
 | FORTE | notícia | 3547 | 14 | 100 | Kingdom Hearts 4 abre o mundo de Coco, confirma Switch 2 e finalmente marca data: fim de 2027 | — |
-| FORTE | notícia | 2695 | 12 | 100 | Kingdom Hearts IV leva Sora a Zootopia e à Mansão Mal-Assombrada em novo trailer no The Game Awards | — |
+| FORTE | notícia | 3128 | 14 | 100 | Kingdom Hearts IV leva Sora a Zootopia e à Mansão Mal-Assombrada e traz Vincent Valentine, de Final Fantasy VII | — |
 | FORTE | notícia | 2786 | 11 | 100 | Nintendo cancela o Halloween de Kirby Air Riders depois de tela congelar no meio das corridas | — |
 | FORTE | notícia | 2731 | 12 | 100 | Kirby and the World Beyond sai em 4 de março de 2027, e a versão física vem mesmo em Game-Key Card | — |
 | FORTE | notícia | 3023 | 13 | 100 | Kirby and the World Beyond: Kirby vira carro, bola e flutua de guarda-chuva, revela Nintendo Dream | — |
