@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1433
-- Forte: 1419
+- Total analisado: 1434
+- Forte: 1420
 - Revisar: 12
 - Prioridade: 2
 
@@ -251,6 +251,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2929 | 12 | 100 | "Ninguém é forçado a fazer o que não quer", diz presidente da Bethesda depois de demissões e de Avowed 2 ir para a gaveta | — |
 | FORTE | notícia | 2063 | 8 | 100 | Beyond the Dark: Nightwatch chega ao Switch 2 com campeonato que premia a melhor dupla com viagem à Escócia | — |
 | FORTE | notícia | 2727 | 13 | 100 | Binding of Isaac usa música feita com IA em modo inspirado em GTA VI, leva bombardeio de críticas e recua | — |
+| FORTE | notícia | 2729 | 13 | 100 | BioShock está de volta: Memento Mori é o novo jogo da série, e o primeiro BioShock ganha remake em 2028 | — |
 | FORTE | notícia | 2777 | 10 | 100 | Cofundador da BioWare diz que compra da EA pela Arábia Saudita foi "o último prego no caixão" do estúdio | — |
 | FORTE | notícia | 3573 | 18 | 100 | BioWare vai fechar, e o próximo Mass Effect foi cancelado | — |
 | FORTE | notícia | 3635 | 13 | 100 | EA fechou a BioWare para apostar em Star Wars Battlefront 3, diz Bloomberg | — |
