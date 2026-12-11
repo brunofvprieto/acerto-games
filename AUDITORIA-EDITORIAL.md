@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1439
-- Forte: 1425
+- Total analisado: 1440
+- Forte: 1426
 - Revisar: 12
 - Prioridade: 2
 
@@ -1132,6 +1132,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2847 | 14 | 100 | Serious Sam: Shatterverse chega hoje e transforma a série em um FPS roguelite cooperativo para 5 jogadores | — |
 | FORTE | notícia | 1977 | 10 | 100 | Serious Sam: The Third Encounter é anunciado e continua a história de The Second Encounter | — |
 | FORTE | notícia | 3031 | 16 | 100 | Shinji Mikami, criador de Resident Evil, queria que a IA "desaparecesse do mundo", mas admite testá-la | — |
+| FORTE | notícia | 2822 | 12 | 100 | Shinji Mikami sobe ao palco do The Game Awards e revela três jogos do Unbound, incluindo o terror Project Sanguis | — |
 | FORTE | notícia | 2700 | 13 | 100 | Shrek 2 Remastered estreia com avaliações mistas no Steam: exige conta da Epic para o cooperativo e corta cenas no meio | — |
 | FORTE | noticia | 2137 | 10 | 100 | Signal Veil mistura survival horror, trauma psicológico e anime dos anos 90 | — |
 | FORTE | notícia | 2235 | 7 | 100 | Silent Hill: Townfall pede 32 GB de RAM no PC — os requisitos assustam mais que o jogo | — |
