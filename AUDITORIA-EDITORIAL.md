@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1436
-- Forte: 1422
+- Total analisado: 1437
+- Forte: 1423
 - Revisar: 12
 - Prioridade: 2
 
@@ -251,7 +251,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2929 | 12 | 100 | "Ninguém é forçado a fazer o que não quer", diz presidente da Bethesda depois de demissões e de Avowed 2 ir para a gaveta | — |
 | FORTE | notícia | 2063 | 8 | 100 | Beyond the Dark: Nightwatch chega ao Switch 2 com campeonato que premia a melhor dupla com viagem à Escócia | — |
 | FORTE | notícia | 2727 | 13 | 100 | Binding of Isaac usa música feita com IA em modo inspirado em GTA VI, leva bombardeio de críticas e recua | — |
-| FORTE | notícia | 3302 | 15 | 100 | BioShock está de volta: Memento Mori é o novo jogo da série, e o primeiro BioShock ganha remake em 2028 | — |
+| FORTE | notícia | 3444 | 15 | 100 | BioShock está de volta: Memento Mori é o novo jogo da série, e o primeiro BioShock ganha remake em 2028 | — |
 | FORTE | notícia | 2777 | 10 | 100 | Cofundador da BioWare diz que compra da EA pela Arábia Saudita foi "o último prego no caixão" do estúdio | — |
 | FORTE | notícia | 3573 | 18 | 100 | BioWare vai fechar, e o próximo Mass Effect foi cancelado | — |
 | FORTE | notícia | 3635 | 13 | 100 | EA fechou a BioWare para apostar em Star Wars Battlefront 3, diz Bloomberg | — |
@@ -347,6 +347,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2811 | 11 | 100 | Dave the Diver e Core Keeper trocam de mundo em crossover gratuito no dia 30 de novembro | — |
 | FORTE | notícia | 2443 | 6 | 100 | DC anuncia jogo de luta para mobile — mas não é o Injustice 3 que todo mundo queria | — |
 | FORTE | notícia | 2774 | 8 | 100 | Behaviour retira os DLCs que deu ao streamer TheBurntPeanut e pede desculpas à comunidade de Dead by Daylight | — |
+| FORTE | notícia | 2757 | 12 | 100 | Dead Rising Wreckoning traz Frank West de volta num estúdio de cinema infestado de zumbis em 2028 | — |
 | FORTE | notícia | 2866 | 13 | 100 | Romance oficial de Death Stranding 2 chega em inglês em dois volumes, e o segundo sai em janeiro | — |
 | FORTE | notícia | 2739 | 10 | 100 | Death Stranding 2 no Xbox? Evento na loja da Microsoft alimenta rumor, mas pode ser só a exposição de Kojima | — |
 | FORTE | notícia | 2731 | 13 | 100 | Death Stranding passa de 28 milhões de jogadores no aniversário de sete anos da série | — |
