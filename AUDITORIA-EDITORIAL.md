@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1434
-- Forte: 1420
+- Total analisado: 1435
+- Forte: 1421
 - Revisar: 12
 - Prioridade: 2
 
@@ -876,6 +876,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2745 | 13 | 100 | Monster Hunter Outlanders recebe Freya e Stylia, e Nergigante chega em 4 de dezembro | — |
 | FORTE | notícia | 2767 | 11 | 100 | Monster Hunter Outlanders chega ao celular de graça, em português e com a Garena no Brasil | — |
 | FORTE | notícia | 3933 | 13 | 100 | Monster Hunter Rise atinge 20 milhões de cópias e celebra caçadores de Kamura | — |
+| FORTE | notícia | 2708 | 13 | 100 | Monster Hunter Wilds: Ascendance ganha beta aberto de surpresa no The Game Awards, com Teostra e a Braçadeira de Reforço | — |
 | FORTE | Notícias | 1863 | 8 | 100 | Monster Hunter Wilds: Ascendance mostra novas ações do Martelo em trailer | — |
 | FORTE | noticia | 2024 | 7 | 100 | Nintendo anuncia Switch 2 com Monster Hunter Wilds para dezembro; pacote inclui jogo digital e bônus | — |
 | FORTE | notícia | 3515 | 12 | 100 | Monster Hunter Wilds fica R$ 110 mais barato e ganha demo grátis que salva seu progresso | — |
