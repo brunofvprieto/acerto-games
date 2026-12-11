@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1435
-- Forte: 1421
+- Total analisado: 1436
+- Forte: 1422
 - Revisar: 12
 - Prioridade: 2
 
@@ -251,7 +251,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2929 | 12 | 100 | "Ninguém é forçado a fazer o que não quer", diz presidente da Bethesda depois de demissões e de Avowed 2 ir para a gaveta | — |
 | FORTE | notícia | 2063 | 8 | 100 | Beyond the Dark: Nightwatch chega ao Switch 2 com campeonato que premia a melhor dupla com viagem à Escócia | — |
 | FORTE | notícia | 2727 | 13 | 100 | Binding of Isaac usa música feita com IA em modo inspirado em GTA VI, leva bombardeio de críticas e recua | — |
-| FORTE | notícia | 2729 | 13 | 100 | BioShock está de volta: Memento Mori é o novo jogo da série, e o primeiro BioShock ganha remake em 2028 | — |
+| FORTE | notícia | 3302 | 15 | 100 | BioShock está de volta: Memento Mori é o novo jogo da série, e o primeiro BioShock ganha remake em 2028 | — |
 | FORTE | notícia | 2777 | 10 | 100 | Cofundador da BioWare diz que compra da EA pela Arábia Saudita foi "o último prego no caixão" do estúdio | — |
 | FORTE | notícia | 3573 | 18 | 100 | BioWare vai fechar, e o próximo Mass Effect foi cancelado | — |
 | FORTE | notícia | 3635 | 13 | 100 | EA fechou a BioWare para apostar em Star Wars Battlefront 3, diz Bloomberg | — |
@@ -1264,6 +1264,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2829 | 13 | 100 | The Witcher 4 fecha acordo com a Sony, mas CD Projekt garante: "Ninguém fica para trás" | — |
 | FORTE | notícia | 2727 | 12 | 100 | The Witcher 4 aparece na loja do Xbox com imagem inédita de Ciri, e Microsoft tira a página do ar | — |
 | FORTE | notícia | 2809 | 13 | 100 | The Witcher 4 vai aparecer no The Game Awards: Geoff Keighley e CD Projekt confirmam novidade para 10 de dezembro | — |
+| FORTE | notícia | 3045 | 12 | 100 | The Witcher 4 mostra Geralt, revela Lady Gaga como a governadora de Cintra e confirma 2028 em trailer no The Game Awards | — |
 | FORTE | notícia | 2867 | 12 | 100 | The Wolf Among Us Remastered aparece na eShop para 29 de novembro no Switch, ainda sem anúncio da Telltale | — |
 | FORTE | notícia | 2895 | 10 | 100 | Thief: The Dark Project Remastered sai em 3 de dezembro com campanha nova feita pela equipe de The Black Parade | — |
 | FORTE | notícia | 2747 | 9 | 100 | NC assume Throne and Liberty no lugar da Amazon e dá a todos os jogadores um ticket que leva o personagem direto ao equipamento de nível 75 | — |
