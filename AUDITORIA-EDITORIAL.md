@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1444
-- Forte: 1430
+- Total analisado: 1445
+- Forte: 1431
 - Revisar: 12
 - Prioridade: 2
 
@@ -1205,6 +1205,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2887 | 14 | 100 | Stranger Than Heaven mostra Daito entrando para a yakuza em Kure, no trailer mais violento até agora | — |
 | FORTE | notícia | 2728 | 15 | 100 | Stranger Than Heaven leva Daito ao show business de Osaka em 1943, no trailer do Ato 3 | — |
 | FORTE | notícia | 2849 | 13 | 100 | Chefe da Take-Two já é perguntado sobre GTA 7 no dia do lançamento de GTA VI: "Deixa eu ver o relógio" | — |
+| FORTE | notícia | 2713 | 12 | 100 | Tifa, de Final Fantasy VII, chega a Street Fighter 6 em 26 de janeiro, revela trailer do The Game Awards | — |
 | FORTE | notícia | 3307 | 14 | 100 | Street Fighter estreia em primeiro nos EUA, mas abre abaixo de Mortal Kombat II | — |
 | FORTE | notícia | 2712 | 8 | 100 | Capcom aprova novo filme de Street Fighter, e diretor revela reação de criador dos jogos | — |
 | FORTE | noticia | 2165 | 9 | 100 | Filme de Street Fighter vai eternizar o EVO Moment 37 e terá Justin Wong em cena | — |
