@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1441
-- Forte: 1427
+- Total analisado: 1442
+- Forte: 1428
 - Revisar: 12
 - Prioridade: 2
 
@@ -1241,6 +1241,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2857 | 12 | 100 | The Duskbloods é adiado para 2027, e FromSoftware cita ajustes depois do teste de rede | — |
 | FORTE | notícia | 2727 | 12 | 100 | The Duskbloods é classificado no Brasil para maiores de 16 anos, com distribuição da Nintendo | — |
 | FORTE | notícia | 2031 | 5 | 100 | The Duskbloods abre inscrições pro teste fechado em julho — e agosto vai ser tenso no Switch 2 | — |
+| FORTE | notícia | 2742 | 13 | 100 | The Duskbloods tem data: jogo da FromSoftware chega ao Switch 2 em 18 de março de 2027 | — |
 | FORTE | notícia | 3748 | 15 | 100 | Miyazaki entra no debate do SBMM: The Duskbloods vai ter matchmaking ranqueado e veteranos longe dos iniciantes | — |
 | FORTE | notícia | 3830 | 14 | 100 | The Duskbloods ganha novos detalhes de gameplay, narrativa e desenvolvimento | — |
 | FORTE | notícia | 5261 | 24 | 100 | Vazamento revela os 14 personagens de The Duskbloods — e cada um deles é mais perturbado que o anterior | — |
