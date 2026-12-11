@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1445
-- Forte: 1431
+- Total analisado: 1446
+- Forte: 1432
 - Revisar: 12
 - Prioridade: 2
 
@@ -496,6 +496,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2695 | 14 | 100 | God of War Laufey é adiado para 20 de maio de 2027 | — |
 | FORTE | noticia | 4271 | 12 | 100 | God of War Laufey revela edição Deluxe em púrpura e detalha o Arco de Serpente de Faye | — |
 | FORTE | notícia | 2926 | 10 | 100 | God of War Laufey entra no top 5 da PS Store no Brasil e dispara nas pré-vendas | — |
+| FORTE | notícia | 2846 | 13 | 100 | God of War Laufey revela os deuses da guerra Sekhmet e Begtse e a magia de Faye em trailer de história no The Game Awards | — |
 | FORTE | notícia | 2804 | 13 | 100 | God of War Ragnarök parece ser o jogo da PlayStation que mais faturou nesta geração, com Spider-Man 2 logo atrás | — |
 | FORTE | noticia | 3219 | 12 | 100 | God of War terá outro Atreus: série prepara troca de ator para a segunda temporada | — |
 | FORTE | notícia | 2673 | 5 | 100 | Série de God of War deve trocar o ator de Atreus na 2ª temporada — e dessa vez a troca faz sentido | — |
