@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1432
-- Forte: 1418
+- Total analisado: 1433
+- Forte: 1419
 - Revisar: 12
 - Prioridade: 2
 
@@ -1221,6 +1221,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2737 | 13 | 100 | Chefe da Take-Two elogia Zelda: "A Nintendo deve ficar muito orgulhosa", e diz que GTA VI é uma barganha a US$ 80 | — |
 | FORTE | notícia | 2781 | 13 | 100 | Talaka, roguelite brasileiro inspirado nos orixás, chega a todos os consoles e ao PC em 21 de janeiro | — |
 | FORTE | notícia | 3544 | 7 | 100 | Tales of Eternia Remastered revela lista enorme de mudanças — e tem coisa boa demais aí dentro | — |
+| FORTE | notícia | 2795 | 14 | 100 | Tales of the Abyss ganha remake: Tales of the Abyss Reprise chega em 2027, com legendas em português | — |
 | FORTE | notícia | 2815 | 12 | 100 | Team Cherry, de Hollow Knight, vira distribuidora e apresenta três indies australianos | — |
 | FORTE | notícia | 2750 | 11 | 100 | Team Ninja, de Nioh, admite usar IA em testes, mas avisa: "Decidir o que torna o jogo divertido cabe aos humanos" | — |
 | FORTE | notícia | 2982 | 5 | 100 | Menos de 10 pessoas sabiam: a Nintendo guardou o anúncio de Tears of the Kingdom com sigilo de operação militar | — |
