@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1443
-- Forte: 1429
+- Total analisado: 1444
+- Forte: 1430
 - Revisar: 12
 - Prioridade: 2
 
@@ -419,6 +419,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2783 | 9 | 100 | Evercade Nexus chega às lojas com Banjo-Kazooie e Banjo-Tooie na caixa e aposta só no cartucho | — |
 | FORTE | notícia | 2778 | 12 | 100 | Evo Brazil 2027 terá oito jogos e R$ 1 milhão em prêmios; ingressos custam a partir de R$ 240 | — |
 | FORTE | notícia | 2776 | 6 | 100 | Ex-dev da Rockstar explica o motivo real de GTA 6 sair primeiro nos consoles — e faz todo sentido | — |
+| FORTE | notícia | 2726 | 11 | 100 | Exodus libera demo grátis no PS5, Xbox e PC depois de novo trailer no The Game Awards | — |
 | FORTE | notícia | 2898 | 9 | 100 | Exodus refaz o rosto de Jun Aslan depois das críticas, e a versão feminina vem em breve | — |
 | FORTE | notícia | 2909 | 11 | 100 | Exodus mostra a versão feminina de Jun em trailer e revela as vozes das duas versões do protagonista | — |
 | FORTE | notícia | 3149 | 14 | 100 | Fable mostra 18 minutos de gameplay e revela uma Bowerstone onde quase tudo pode fazer parte da sua vida | — |
