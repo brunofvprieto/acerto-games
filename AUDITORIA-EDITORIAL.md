@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1454
-- Forte: 1440
+- Total analisado: 1455
+- Forte: 1441
 - Revisar: 12
 - Prioridade: 2
 
@@ -182,6 +182,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | especial | 7704 | 21 | 100 | Os 10 maiores pais dos videogames | — |
 | FORTE | notícia | 3695 | 13 | 100 | Mistério resolvido: os oito emojis eram 1000xRESIST, que chega ao Switch 2 já na quinta-feira | — |
 | FORTE | notícia | 2763 | 11 | 100 | 8BitDo lança controle no estilo GameCube para Switch 2 por US$ 49,99, mais barato que o da Nintendo | — |
+| FORTE | notícia | 2756 | 11 | 100 | Phoenix Wright está de volta: Ace Attorney: Next Chapter fecha o The Game Awards, com o criador Shu Takumi e legendas em português | — |
 | FORTE | noticia | 2457 | 11 | 100 | Ace Combat 8 traz de volta Annihilation Battle e novo trailer mostra superarmas e a guerra de Wings of Theve | — |
 | FORTE | notícia | 2702 | 11 | 100 | Ace Combat 8 recebe na sexta atualização que destrava dez missões da campanha e mexe no online | — |
 | FORTE | noticia | 3840 | 12 | 100 | Ace Combat 8 decola hoje e encerra espera de sete anos por um novo capítulo principal | — |
