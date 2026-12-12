@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1448
-- Forte: 1434
+- Total analisado: 1449
+- Forte: 1435
 - Revisar: 12
 - Prioridade: 2
 
@@ -219,6 +219,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2801 | 14 | 100 | Arknights: Endfield, indicado ao The Game Awards, leva os jogadores ao Mundo dos Cogumelos em 25 de novembro, com Mimino de graça | — |
 | FORTE | notícia | 3842 | 13 | 100 | Arknights: Endfield chega ao Steam com Santuário de Tinta, Si e Argent Flow | — |
 | FORTE | noticia | 5042 | 17 | 100 | Armed Fantasia tem desenvolvimento descontinuado pela Digital Bros após anos de produção | — |
+| FORTE | notícia | 2691 | 12 | 100 | FromSoftware anuncia Armored Core: Prisoner's Vigil, o maior jogo da série, para 2027 | — |
 | FORTE | notícia | 2738 | 12 | 100 | Chefe do Xbox defende futuro em que "uma pequena equipe vai construir mundos que hoje exigem centenas de desenvolvedores" | — |
 | FORTE | notícia | 5666 | 24 | 100 | Asha Sharma reforça Xbox Series, detalha família Helix e indica um Game Pass mais flexível | — |
 | FORTE | notícia | 2074 | 6 | 100 | Black Flag Resynced ganha atualização que deixa esconder a zarabatana das costas do Edward | — |
