@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1451
-- Forte: 1437
+- Total analisado: 1452
+- Forte: 1438
 - Revisar: 12
 - Prioridade: 2
 
@@ -1267,6 +1267,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2760 | 12 | 100 | O Senhor dos Anéis ganha jogo do Legolas, feito pelo estúdio de Tomb Raider, anunciado no The Game Awards | — |
 | FORTE | notícia | 2734 | 13 | 100 | The Road of Dust and Sorrow, terror em pixel art inspirado em Resident Evil, é adiado para 19 de fevereiro | — |
 | FORTE | notícia | 2768 | 13 | 100 | The Simpsons: Hit & Run pode ter perdido o retorno: projeto da New Radical Games foi cancelado | — |
+| FORTE | notícia | 2709 | 12 | 100 | The Simpsons: Hit & Run volta remasterizado no inverno de 2027, com legendas em português | — |
 | FORTE | notícia | 1926 | 6 | 100 | The Sinking City 2 mostra 12 minutos de gameplay: mercado de peixe, monstros e survival horror puro | — |
 | FORTE | notícia | 3608 | 9 | 100 | The Witcher 3 Remastered ganha novas imagens no Switch 2 — e o salto visual chama atenção | — |
 | FORTE | notícia | 2731 | 12 | 100 | The Witcher 3 Remastered recebe o patch 5.02 e acaba com as travadas do salvamento automático no PS5 | — |
