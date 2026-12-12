@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1455
-- Forte: 1441
+- Total analisado: 1456
+- Forte: 1442
 - Revisar: 12
 - Prioridade: 2
 
@@ -751,6 +751,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2893 | 13 | 100 | Intergalactic está nos "últimos estágios de produção" e mistura Jak, Uncharted e The Last of Us, diz Neil Druckmann | — |
 | FORTE | Notícias | 1813 | 7 | 100 | Intergalactic: Naughty Dog encerra filmagens das cinemáticas e avança produção do novo jogo | — |
 | FORTE | notícia | 2841 | 10 | 100 | Prédio da inXile, estúdio do Xbox, é atingido por tiros na Califórnia; suspeito foi preso | — |
+| FORTE | notícia | 2770 | 14 | 100 | It Takes Another Two: Hazelight anuncia continuação com Cody e a filha Rose para 2028 | — |
 | FORTE | notícia | 2850 | 10 | 100 | Jak and Daxter faz 25 anos e a Naughty Dog leva Sandover para o menu do PS5, com quatro avatares grátis | — |
 | FORTE | notícia | 2854 | 12 | 100 | "Vocês são uns idiotas": Jeff Kaplan conta que foi contra o anúncio de Overwatch 2 e culpa executivos da Blizzard | — |
 | FORTE | notícia | 2728 | 10 | 100 | Jensen Huang avalia voltar ao comando da Nvidia quatro dias após renunciar, e aliados montam "sala de guerra" | — |
