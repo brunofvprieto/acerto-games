@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1453
-- Forte: 1439
+- Total analisado: 1454
+- Forte: 1440
 - Revisar: 12
 - Prioridade: 2
 
@@ -1088,6 +1088,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2921 | 12 | 100 | Resident Evil Requiem ganha expansão Echoes of Spencer com Chris Redfield, em 19 de março | — |
 | FORTE | artigo | 5659 | 22 | 100 | 22% contra 55%: os números de Resident Evil Requiem mostram que o "fim natural" da mídia física é uma história contada com os dados de um país só | — |
 | FORTE | notícia | 2721 | 12 | 100 | Resident Evil: Veronica volta a aparecer no The Game Awards depois de seis meses de silêncio | — |
+| FORTE | notícia | 2719 | 12 | 100 | Resident Evil Veronica apresenta Alfred Ashford em novo trailer e chega no fim de 2027 | — |
 | FORTE | notícia | 8345 | 32 | 100 | A Plague Tale não precisava de outra história — e é justamente por isso que Resonance precisa justificar sua existência | — |
 | FORTE | notícia | 2812 | 11 | 100 | Resonance of Fate volta ao PS5 e ao PC com Enhanced Remaster e modo de velocidade dupla | — |
 | FORTE | notícia | 1796 | 9 | 100 | Riders Republic chega ao Nintendo Switch 2 em 9 de dezembro, no aniversário de cinco anos | texto curto |
