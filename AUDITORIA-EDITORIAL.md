@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1452
-- Forte: 1438
+- Total analisado: 1453
+- Forte: 1439
 - Revisar: 12
 - Prioridade: 2
 
@@ -1179,6 +1179,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1890 | 8 | 100 | Splatoon Raiders ganha novas builds oficiais para transformar Salmonids em caos no Switch 2 | — |
 | FORTE | notícia | 2348 | 6 | 100 | Splatoon Raiders faz história: maior nota de usuários da Nintendo no Metacritic (e top 10 de todos os tempos) | — |
 | FORTE | notícia | 3001 | 10 | 100 | Splatoon Raiders vende quase meio milhão em uma semana no Japão e carrega o Switch 2 nas costas | — |
+| FORTE | notícia | 2692 | 12 | 100 | Spyro: A Realm Beyond chega em 2 de abril, no Game Pass e por R$ 199 na Steam | — |
 | FORTE | notícia | 2754 | 12 | 100 | Spyro: A Realm Beyond ganha novas imagens da região de Painted Plains, e Activision provoca o The Game Awards | — |
 | FORTE | notícia | 3050 | 10 | 100 | Square Enix vende 21,9% mais no semestre com Rebirth no Switch 2 e no Xbox, e eleva a previsão de lucro em 20% | — |
 | FORTE | notícia | 3114 | 12 | 100 | Atualização 2.1 de STALKER 2 já está disponível e amplia o alcance do A-Life | — |
