@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1456
-- Forte: 1442
+- Total analisado: 1457
+- Forte: 1443
 - Revisar: 12
 - Prioridade: 2
 
@@ -1268,6 +1268,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2726 | 13 | 100 | The Game Awards 2026 é nesta quinta, às 21h30 de Brasília: onde assistir e o que já está confirmado | — |
 | FORTE | notícia | 2866 | 13 | 100 | Indicados do The Game Awards 2026 saem na terça, 17, e a premiação vai passar pela primeira vez no Roblox | — |
 | FORTE | notícia | 6252 | 36 | 100 | The Game Awards 2026: GTA VI e Zelda: Ocarina of Time disputam o Jogo do Ano, e Manni L. Perez, a Lucia, concorre a Melhor Atuação | — |
+| FORTE | notícia | 3642 | 19 | 100 | The Game Awards 2026: Metro 2039, Judas, Lords of the Fallen II e os outros anúncios da noite | — |
 | FORTE | notícia | 2760 | 12 | 100 | O Senhor dos Anéis ganha jogo do Legolas, feito pelo estúdio de Tomb Raider, anunciado no The Game Awards | — |
 | FORTE | notícia | 2734 | 13 | 100 | The Road of Dust and Sorrow, terror em pixel art inspirado em Resident Evil, é adiado para 19 de fevereiro | — |
 | FORTE | notícia | 2768 | 13 | 100 | The Simpsons: Hit & Run pode ter perdido o retorno: projeto da New Radical Games foi cancelado | — |
