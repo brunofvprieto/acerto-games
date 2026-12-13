@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1460
-- Forte: 1446
+- Total analisado: 1461
+- Forte: 1447
 - Revisar: 12
 - Prioridade: 2
 
@@ -354,6 +354,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2866 | 13 | 100 | Romance oficial de Death Stranding 2 chega em inglês em dois volumes, e o segundo sai em janeiro | — |
 | FORTE | notícia | 2739 | 10 | 100 | Death Stranding 2 no Xbox? Evento na loja da Microsoft alimenta rumor, mas pode ser só a exposição de Kojima | — |
 | FORTE | notícia | 2731 | 13 | 100 | Death Stranding passa de 28 milhões de jogadores no aniversário de sete anos da série | — |
+| FORTE | notícia | 3097 | 13 | 100 | Death Stranding quase terminou com Lou adulto revelado como Ludens, mostra exposição de Kojima | — |
 | FORTE | notícia | 3845 | 12 | 100 | "Minha mãe virou uma cratera": Death Stranding Isolations ganha primeiro teaser e estreia em 2027 | — |
 | FORTE | notícia | 2771 | 10 | 100 | Death Stranding Odradek: Kojima e Niantic levam as entidades encalhadas para as ruas de Tóquio em realidade aumentada | — |
 | FORTE | notícia | 2736 | 15 | 100 | Deborah Ann Woll, a Faye dos jogos, vai viver a mesma personagem na série de God of War da Amazon | — |
