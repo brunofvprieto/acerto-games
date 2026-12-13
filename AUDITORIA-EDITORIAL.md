@@ -1272,7 +1272,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2866 | 13 | 100 | Indicados do The Game Awards 2026 saem na terça, 17, e a premiação vai passar pela primeira vez no Roblox | — |
 | FORTE | notícia | 6252 | 36 | 100 | The Game Awards 2026: GTA VI e Zelda: Ocarina of Time disputam o Jogo do Ano, e Manni L. Perez, a Lucia, concorre a Melhor Atuação | — |
 | FORTE | notícia | 3642 | 19 | 100 | The Game Awards 2026: Metro 2039, Judas, Lords of the Fallen II e os outros anúncios da noite | — |
-| FORTE | notícia | 4078 | 14 | 100 | The Game Awards 2026: todos os vencedores, categoria por categoria | — |
+| FORTE | notícia | 4102 | 14 | 100 | The Game Awards 2026: todos os vencedores, categoria por categoria | — |
 | FORTE | notícia | 2760 | 12 | 100 | O Senhor dos Anéis ganha jogo do Legolas, feito pelo estúdio de Tomb Raider, anunciado no The Game Awards | — |
 | FORTE | notícia | 2734 | 13 | 100 | The Road of Dust and Sorrow, terror em pixel art inspirado em Resident Evil, é adiado para 19 de fevereiro | — |
 | FORTE | notícia | 2768 | 13 | 100 | The Simpsons: Hit & Run pode ter perdido o retorno: projeto da New Radical Games foi cancelado | — |
