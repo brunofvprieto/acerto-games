@@ -1,0 +1,40 @@
+{
+  "category": "notícia",
+  "author": "Redação Acerto Games",
+  "date": "14 dez 2026",
+  "readTime": "4 min",
+  "publicadoEm": "2026-12-14T14:29:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "nintendo-eshop-novas-regras-jogos-baixo-esforco-imitacoes-6-janeiro-2027-switch-2",
+  "title": "Nintendo cria regras contra jogos de baixo esforço e imitações na eShop a partir de 6 de janeiro",
+  "excerpt": "As novas diretrizes valem para o Switch e o Switch 2 e alcançam até jogos já aprovados. A punição pode ir da retirada da busca ao banimento da editora inteira.",
+  "image": "/img/nintendo-switch-2-familia-sofa-oficial-nintendo.jpg",
+  "imageAlt": "Mãe e filho jogam Nintendo Switch 2 no sofá de casa",
+  "imageCredit": "Nintendo Switch 2. Divulgação/Nintendo",
+  "fonte": "Nintendo",
+  "fonteUrl": "https://developer.nintendo.com/",
+  "imageOrigem": "Capa e corpo: fotos oficiais do site japonês do Nintendo Switch 2 (nintendo.com/jp/hardware/switch2), inéditas no acervo. A Nintendo não divulgou imagens das diretrizes, publicadas no portal fechado de desenvolvedores.",
+  "observacao": "Diretrizes publicadas no portal de desenvolvedores da Nintendo, divulgadas por Simon Carless (GameDiscoverCo) no LinkedIn e com autenticidade verificada pelo Game Developer: Game Developer, Nintendo Life, Nintendo World Report, Universo Nintendo, Nintendo Everything. Data de 6/1/2027: Game Developer, Nintendo Life, Nintendo World Report, Universo Nintendo. Texto integral dos critérios, punições, Lot Check, editoras afiliadas: Nintendo World Report (citações em inglês) e Universo Nintendo (tradução); tradução feita pela redação a partir do texto em inglês. Ausência de menção a IA generativa: Universo Nintendo e Game Developer (Carless cita IA como agravante). Avaliação de Carless sobre critérios subjetivos e uso de palavras-chave: Universo Nintendo e Game Developer. Comparação com a Steam: Game Developer.",
+  "body": [
+    "A Nintendo decidiu enfrentar o excesso de jogos de baixa qualidade na eShop. A empresa publicou novas diretrizes de conteúdo no portal de desenvolvedores, que passam a valer em 6 de janeiro de 2027 no Switch e no Switch 2.",
+    "\"Os padrões definidos nestas diretrizes buscam garantir que nossos consumidores consigam encontrar com mais facilidade o conteúdo de qualidade que esperam\", diz o texto. A meta declarada também é evitar \"mal-entendidos e confusão entre os consumidores na Nintendo eShop\".",
+    "As regras vieram a público nesta segunda-feira, 14, numa captura de tela publicada no LinkedIn por Simon Carless, fundador da consultoria GameDiscoverCo. O site Game Developer confirmou a autenticidade do documento.",
+    "## O que deixa de ser permitido",
+    "A Nintendo lista oito critérios. Basta um deles para o jogo ficar fora das plataformas da empresa.",
+    "lista: O que a Nintendo passa a proibir na eShop | Repetição excessiva de recursos e inconsistências por falta de revisão e controle de qualidade; Funções limitadas ou controles repetitivos que não oferecem uma experiência de jogo significativa; Reaproveitamento de recursos, jogabilidade, páginas e material de marketing de outro jogo sem mudanças relevantes, mesmo da mesma editora; Bugs e problemas técnicos graves não resolvidos, inclusive em conversões; Títulos, imagens e descrições que imitam outro jogo ou franquia, sem autorização do dono da marca; Páginas e propaganda que mostram de forma enganosa a jogabilidade e o conteúdo; Títulos e descrições feitos para confundir o consumidor ou manipular a busca da loja; Padrão de lançamentos parecidos e pouco diferentes entre si, que indique produção em massa",
+    "Na prática, a lista mira problemas conhecidos de quem navega pela eShop. Há jogos que copiam o visual de franquias famosas e versões quase idênticas do mesmo produto. Outros enchem o título de palavras populares só para aparecer nas buscas.",
+    "img: /img/nintendo-switch-2-modo-portatil-jogadora-oficial-nintendo.jpg | As regras valem para a eShop do Switch e do Switch 2. Imagem: Divulgação/Nintendo",
+    "## Até jogos já aprovados",
+    "O ponto mais duro está nas punições. A Nintendo diz que pode agir contra jogos e editoras que violem as regras \"mesmo que o conteúdo tenha sido aprovado anteriormente\" no Lot Check, o processo de certificação da empresa. Ou seja, o catálogo atual também entra na mira.",
+    "As medidas vão de esconder o jogo das abas de lançamentos e de ofertas e tirá-lo dos resultados de busca até removê-lo da loja. Nos casos mais graves, a Nintendo pode suspender ou encerrar a conta da editora no portal de desenvolvedores. Nesse caso, todos os jogos dela podem sair da eShop, mesmo os que não violam nenhuma regra.",
+    "A empresa também fechou uma brecha comum. Se tiver motivos razoáveis para acreditar que uma editora está ligada a outra já punida, a Nintendo pode aplicar as mesmas medidas, o que dificulta trocar de nome para voltar a publicar.",
+    "## E a inteligência artificial?",
+    "O documento não cita a inteligência artificial generativa. Usar IA, por si só, não é infração. Mas boa parte do que a eShop recebe hoje, os jogos que a imprensa internacional apelidou de \"eSlop\", se encaixa nos critérios de repetição, cópia e produção em massa.",
+    "Carless elogiou a iniciativa e lembrou que a GameDiscoverCo já acompanhava o uso estratégico de palavras-chave e de capturas enganosas na loja. Ele ponderou, porém, que a Nintendo precisará ser criteriosa na aplicação, porque parte dos critérios é subjetiva.",
+    "A Steam enfrenta um problema parecido. O excesso de jogos de baixo esforço tem pesado na revisão de novos títulos na loja da Valve, que ainda não anunciou regras desse tipo."
+  ],
+  "imageFilename": "nintendo-switch-2-familia-sofa-oficial-nintendo.jpg"
+}
