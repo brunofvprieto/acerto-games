@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1466
-- Forte: 1452
+- Total analisado: 1467
+- Forte: 1453
 - Revisar: 12
 - Prioridade: 2
 
@@ -421,6 +421,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | especial | 11219 | 32 | 100 | Especial Metal Gear #2 — Sons of Liberty (2001): o jogo que enganou o mundo inteiro e previu o futuro | — |
 | FORTE | notícia | 2785 | 10 | 100 | Esports Awards 2026: Counter-Strike 2 é o jogo do ano, e FalleN entra para o time das lendas | — |
 | FORTE | noticia | 2220 | 9 | 100 | Eternal Anima resgata a era de ouro dos JRPGs com viagem no tempo e batalhas que preveem o futuro | — |
+| FORTE | notícia | 2937 | 12 | 100 | Vazamento em EVE Online expõe quais personagens pertencem a cada jogador, e às vezes quem está por trás deles | — |
 | FORTE | notícia | 2783 | 9 | 100 | Evercade Nexus chega às lojas com Banjo-Kazooie e Banjo-Tooie na caixa e aposta só no cartucho | — |
 | FORTE | notícia | 2778 | 12 | 100 | Evo Brazil 2027 terá oito jogos e R$ 1 milhão em prêmios; ingressos custam a partir de R$ 240 | — |
 | FORTE | notícia | 2776 | 6 | 100 | Ex-dev da Rockstar explica o motivo real de GTA 6 sair primeiro nos consoles — e faz todo sentido | — |
