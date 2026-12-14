@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1467
-- Forte: 1453
+- Total analisado: 1468
+- Forte: 1454
 - Revisar: 12
 - Prioridade: 2
 
@@ -1145,6 +1145,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 1781 | 9 | 100 | SEGA e Balenciaga fecham parceria com coleção limitada e arcade jogável de Sonic the Fighters | texto curto |
 | FORTE | notícia | 2794 | 11 | 100 | Sonic vai ganhar uma pista de kart de verdade em Londres, com projeções e mundos digitais | — |
 | FORTE | notícia | 3883 | 20 | 100 | SEGA Shop lança coleção de fim de ano de Sonic e abre loja de Angry Birds para o terceiro filme | — |
+| FORTE | notícia | 2930 | 11 | 100 | SEGA abre votação mundial para escolher os clássicos que voltam aos holofotes em 2027 | — |
 | FORTE | notícia | 2737 | 11 | 100 | SEGA confirma vazamento de 2,19 milhões de e-mails após ataque a empresa que enviava suas newsletters | — |
 | FORTE | notícia | 2181 | 7 | 100 | O Senhor dos Anéis: War in the North volta em Legacy Edition — anunciado e lançado no mesmo dia | — |
 | FORTE | notícia | 2847 | 14 | 100 | Serious Sam: Shatterverse chega hoje e transforma a série em um FPS roguelite cooperativo para 5 jogadores | — |
