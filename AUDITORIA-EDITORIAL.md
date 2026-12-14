@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1464
-- Forte: 1450
+- Total analisado: 1465
+- Forte: 1451
 - Revisar: 12
 - Prioridade: 2
 
@@ -979,8 +979,9 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2115 | 5 | 100 | Palworld 1.0 já vendeu mais de 1,8 milhão de cópias desde o lançamento, aponta analista | — |
 | FORTE | notícia | 2467 | 6 | 100 | Palworld está dominando a Steam de novo — e quase repetiu a marca de 1 milhão de jogadores simultâneos | — |
 | FORTE | notícia | 2762 | 12 | 100 | Panini confirma cards de The Legend of Zelda no Brasil em 2027 | — |
+| FORTE | notícia | 2791 | 12 | 100 | Path of Exile 2 chega a 958 mil jogadores simultâneos e bate o próprio recorde na Steam | — |
 | FORTE | notícia | 2814 | 12 | 100 | Path of Exile 2 sai do acesso antecipado em 11 de dezembro, com classe Sombra e guerra entre jogadores | — |
-| FORTE | notícia | 2743 | 13 | 100 | Path of Exile 2 sai do acesso antecipado e chega a 573 mil jogadores simultâneos na Steam | — |
+| FORTE | notícia | 2976 | 14 | 100 | Path of Exile 2 sai do acesso antecipado e chega a 573 mil jogadores simultâneos na Steam | — |
 | FORTE | notícia | 2788 | 10 | 100 | Patrick Stewart, de Star Trek e X-Men, morre aos 86 anos; ator foi o imperador de Oblivion | — |
 | FORTE | notícia | 3926 | 11 | 100 | As caçadas de Monster Hunter sobreviveram: Peace Walker mantém a parceria com a Capcom na Master Collection Vol. 2 | — |
 | FORTE | notícia | 2981 | 14 | 100 | Criadora de Crimson Desert vai usar IA em todo o desenvolvimento, e DokeV fica para 2028 | — |
