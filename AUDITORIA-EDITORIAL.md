@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1462
-- Forte: 1448
+- Total analisado: 1463
+- Forte: 1449
 - Revisar: 12
 - Prioridade: 2
 
@@ -703,6 +703,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2849 | 12 | 100 | Itens da Ultimate Edition de GTA VI saem aos poucos na história, e alguns só valem no primeiro capítulo | — |
 | FORTE | notícia | 3172 | 13 | 100 | Vídeo de GTA VI tão realista que parecia gravado em Miami é mesmo do jogo, e a Rockstar confirmou | — |
 | FORTE | notícia | 3174 | 13 | 100 | Bug da Retomada Rápida destrava os 30 FPS de GTA VI no Xbox, mas o jogo inteiro fica acelerado | — |
+| FORTE | notícia | 2721 | 11 | 100 | Xbox reverte suspensões de quem desbloqueou conquista com palavrão em GTA VI | — |
 | FORTE | notícia | 2778 | 12 | 100 | YouTubers levam bloqueios por vídeos de GTA VI por causa de um cantor de reggaeton, que pede desculpas | — |
 | FORTE | notícia | 3649 | 6 | 100 | GTA Wiki acusa Fandom de plagiar seus artigos — e as provas são constrangedoras | — |
 | FORTE | notícia | 2732 | 11 | 100 | Gundam Battle Operation 3 é anunciado para PS5 e PC, gratuito e com jogo cruzado, mas sem português | — |
