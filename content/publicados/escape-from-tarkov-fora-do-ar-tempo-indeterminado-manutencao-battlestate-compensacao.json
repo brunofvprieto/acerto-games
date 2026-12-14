@@ -1,0 +1,43 @@
+{
+  "category": "notícia",
+  "author": "Redação Acerto Games",
+  "date": "14 dez 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-12-14T12:13:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "escape-from-tarkov-fora-do-ar-tempo-indeterminado-manutencao-battlestate-compensacao",
+  "title": "Escape from Tarkov está fora do ar há mais de um dia, e a Battlestate não tem previsão de volta",
+  "excerpt": "Uma manutenção que deveria durar seis horas foi estendida por tempo indeterminado. O estúdio promete compensação e diz que os perfis dos jogadores estão seguros.",
+  "image": "/img/escape-from-tarkov-bear-usec-arte-oficial-steam.jpg",
+  "imageAlt": "Um operador da BEAR e um da USEC, as duas facções de Escape from Tarkov, diante dos prédios de Tarkov",
+  "imageCredit": "Escape from Tarkov. Divulgação/Battlestate Games",
+  "fonte": "Battlestate Games",
+  "fonteUrl": "https://x.com/tarkov/status/2132226278669603001",
+  "imageOrigem": "Capa: arte oficial da página do jogo na Steam (library_hero, recortada). Corpo: capturas oficiais da página na Steam (app 3932890), inéditas no acervo.",
+  "observacao": "Manutenção iniciada no domingo, 13, prevista para seis horas: Eurogamer, Insider Gaming, Dexerto, Adrenaline. Comunicado de extensão por tempo indeterminado e promessa de compensação: post oficial (21h28 UTC de 13/12), Eurogamer, Insider Gaming, Dexerto, Adrenaline. Declaração de Nikita Buyanov: post original (7h54 UTC de 14/12), Dexerto, Insider Gaming. Causa não explicada: Eurogamer e Adrenaline. Modos offline dependem de conexão inicial: Eurogamer e Adrenaline. 846 jogadores na Steam às 12h30 de 14/12: consulta própria à API da Steam. Preço, idiomas e lançamento na Steam: página oficial. Evento Hold the Point e Twitch Drops de 11 a 18/12: só Eurogamer, não usado. Influência no gênero de extração: Eurogamer e Adrenaline. Alfa em 2016 e beta em 2017: histórico da Battlestate. Média de 40 mil jogadores: só Adrenaline, não usada.",
+  "body": [
+    "Escape from Tarkov está impossível de jogar desde o domingo, 13. A Battlestate Games tirou os servidores do ar para uma manutenção que deveria durar cerca de seis horas, mas o prazo passou, e o estúdio estendeu a parada por tempo indeterminado.",
+    "\"Gostaríamos de informar que a manutenção nos servidores de Escape from Tarkov foi estendida indefinidamente\", escreveu a Battlestate no X, às 18h28 de domingo, no horário de Brasília. \"Durante a manutenção, tornou-se necessário implementar medidas adicionais para garantir que o jogo funcione de forma suave e correta depois do relançamento.\"",
+    "tweet: https://x.com/tarkov/status/2132226278669603001",
+    "O estúdio pediu desculpas e prometeu devolver o acesso assim que tiver certeza de que todos os sistemas estão funcionando. \"Todos os jogadores receberão uma compensação pelo tempo em que os servidores ficaram indisponíveis\", diz o comunicado. A Battlestate não disse o que vai oferecer.",
+    "## \"Seus perfis estão seguros\"",
+    "A causa do problema não foi explicada. Na madrugada desta segunda-feira, 14, Nikita Buyanov, chefe da Battlestate e diretor do jogo, tentou acalmar a comunidade.",
+    "\"Tivemos alguns problemas técnicos inesperados no backend. Está tudo bem e seguro, seus perfis estão protegidos, então não se preocupem\", escreveu. \"Estamos fazendo uma manutenção para evitar isso no futuro. Desculpem o transtorno. O jogo vai voltar o mais rápido possível.\"",
+    "tweet: https://x.com/nikgeneburn/status/2132383784184185280",
+    "img: /img/escape-from-tarkov-rua-blindado-oficial-steam.jpg | Escape from Tarkov depende dos servidores até nos modos offline. Imagem: Divulgação/Battlestate Games",
+    "## Nem o modo offline escapa",
+    "Como em quase todo jogo de extração, o progresso de Tarkov fica guardado nos servidores do estúdio. Até os modos offline e o PvE precisam de uma conexão inicial para abrir, então a parada atinge todo mundo.",
+    "Na Steam, o efeito aparece no contador de jogadores. Às 12h30 desta segunda, menos de 900 pessoas estavam com o jogo aberto, segundo a própria API da loja. Na prática, quem aparece ali está parado no menu, à espera de que os servidores voltem a aceitar conexões.",
+    "img: /img/escape-from-tarkov-floresta-neve-oficial-steam.jpg | Mapa nevado de Escape from Tarkov. Imagem: Divulgação/Battlestate Games",
+    "## Um momento ruim",
+    "Tarkov é um dos jogos mais influentes da última década. O jogo de tiro realista da Battlestate popularizou o gênero de extração. Nele, o jogador entra no mapa, saqueia o que pode e precisa sair vivo para manter o que conseguiu. Quem morre perde quase tudo o que levou para a partida.",
+    "O jogo passou quase uma década em testes. O alfa fechado começou em 2016, e o beta, no ano seguinte.",
+    "A queda acontece pouco mais de um ano depois da versão 1.0, lançada em 15 de novembro de 2025. O lançamento tirou o jogo do beta e marcou a estreia de Tarkov na Steam. Até então, ele era vendido só pelo site oficial da Battlestate.",
+    "Na loja da Valve, Escape from Tarkov custa R$ 115 e tem interface e legendas em português do Brasil. A versão separada, Escape from Tarkov: PVE Zone, sai por R$ 60, e também depende dos servidores fora do ar.",
+    "O estúdio prometeu publicar uma atualização assim que a manutenção terminar. Até a publicação desta matéria, os servidores seguiam desligados."
+  ],
+  "imageFilename": "escape-from-tarkov-bear-usec-arte-oficial-steam.jpg"
+}
