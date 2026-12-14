@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1468
-- Forte: 1454
+- Total analisado: 1469
+- Forte: 1455
 - Revisar: 12
 - Prioridade: 2
 
@@ -752,7 +752,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 4881 | 24 | 100 | Indie World: Witchbrook ganha data, Slime Rancher 2 e R.E.P.O. chegam ao Switch 2; veja tudo | — |
 | FORTE | artigo | 5691 | 22 | 100 | A palestra mais importante da Gamescom não foi sobre jogo nenhum | — |
 | FORTE | notícia | 2783 | 10 | 100 | Infinity Nikki chama Maye Musk, mãe de Elon, para trailer, e parte dos fãs fala em boicote | — |
-| FORTE | notícia | 2721 | 12 | 100 | Injustice 3 é oficial: jogo de luta da DC chega em 27 de abril, dublado em português e por R$ 299,99 no PC | — |
+| FORTE | notícia | 2791 | 12 | 100 | Injustice 3 é oficial: jogo de luta da DC chega em 27 de abril, dublado em português e por R$ 299,99 no PC | — |
 | FORTE | notícia | 2741 | 12 | 100 | Injustice 3 vaza na véspera do The Game Awards, com arte e capturas de Batman, Superman e Batwoman | — |
 | FORTE | notícia | 2893 | 13 | 100 | Intergalactic está nos "últimos estágios de produção" e mistura Jak, Uncharted e The Last of Us, diz Neil Druckmann | — |
 | FORTE | Notícias | 1813 | 7 | 100 | Intergalactic: Naughty Dog encerra filmagens das cinemáticas e avança produção do novo jogo | — |
@@ -1293,6 +1293,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3432 | 7 | 100 | The Witcher 3: Songs of the Past tem data de revelação confirmada — e vem na Gamescom | — |
 | FORTE | noticia | 3132 | 10 | 100 | The Witcher 3 Remastered já está disponível e transforma o clássico com upgrade gratuito | — |
 | FORTE | notícia | 2829 | 13 | 100 | The Witcher 4 fecha acordo com a Sony, mas CD Projekt garante: "Ninguém fica para trás" | — |
+| FORTE | notícia | 3276 | 14 | 100 | The Witcher 4: Geralt não será jogável, e só "menos de 100 pessoas" sabiam de Lady Gaga | — |
 | FORTE | notícia | 2727 | 12 | 100 | The Witcher 4 aparece na loja do Xbox com imagem inédita de Ciri, e Microsoft tira a página do ar | — |
 | FORTE | notícia | 2809 | 13 | 100 | The Witcher 4 vai aparecer no The Game Awards: Geoff Keighley e CD Projekt confirmam novidade para 10 de dezembro | — |
 | FORTE | notícia | 3045 | 12 | 100 | The Witcher 4 mostra Geralt, revela Lady Gaga como a governadora de Cintra e confirma 2028 em trailer no The Game Awards | — |
