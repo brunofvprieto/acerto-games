@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1469
-- Forte: 1455
+- Total analisado: 1470
+- Forte: 1456
 - Revisar: 12
 - Prioridade: 2
 
@@ -925,6 +925,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1988 | 7 | 100 | Nintendo marca Direct dedicado a Fire Emblem: Fortune's Weave para esta terça | — |
 | FORTE | noticia | 2726 | 10 | 100 | Nintendo transforma o DK Challenge em coleção física com 39 cards de Donkey Kong | — |
 | FORTE | Notícias | 2790 | 12 | 100 | Nintendo anuncia dois Directs seguidos; Zelda terá especial de 40 anos e comunidade já faz apostas | — |
+| FORTE | notícia | 3388 | 12 | 100 | Nintendo cria regras contra jogos de baixo esforço e imitações na eShop a partir de 6 de janeiro | — |
 | FORTE | notícia | 2803 | 12 | 100 | Nintendo explica por que Kirby and the World Beyond sai em Game-Key Card: "Escolhemos o formato mais adequado para cada jogo" | — |
 | FORTE | notícia | 2749 | 9 | 100 | Nintendo encerra o login com Google e Apple na Conta Nintendo em 26 de janeiro de 2027 | — |
 | FORTE | notícia | 3076 | 12 | 100 | Nintendo promete "novas formas de jogar" no Switch 2, mas não fecha a porta para outro aumento de preço | — |
