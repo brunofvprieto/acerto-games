@@ -1,0 +1,40 @@
+{
+  "category": "notícia",
+  "author": "Bruno Vazquez",
+  "date": "14 dez 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-12-14T12:11:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "gta-vi-xbox-suspensoes-conquista-palavrao-moderacao-automatica-microsoft-reverte",
+  "title": "Xbox reverte suspensões de quem desbloqueou conquista com palavrão em GTA VI",
+  "excerpt": "A moderação automática da Microsoft puniu jogadores denunciados por uma conquista do capítulo 2. O suporte do Xbox admitiu o erro e diz que já está retirando as suspensões.",
+  "image": "/img/gta-vi-jason-telefone-escuro-oficial-rockstar.jpg",
+  "imageAlt": "Jason Duval fala ao celular num ambiente escuro em GTA VI",
+  "imageCredit": "Grand Theft Auto VI. Divulgação/Rockstar Games",
+  "fonte": "Xbox Support",
+  "fonteUrl": "https://x.com/XBOXSupport/status/2132340890689585367",
+  "imageOrigem": "Capa: captura oficial do pacote de imagens de GTA VI no site da Rockstar Games, inédita no acervo.",
+  "observacao": "Conquista do fim do capítulo 2, compartilhada no feed de atividades, denúncias de outros jogadores e suspensão automática: The Verge, VGC, Pure Xbox, IGN. Suspensão de dois dias sem recurso e contagem como advertência: The Verge (relatos no Reddit) e VGC (dois dias). Aviso automático citado: VGC. Declaração do Xbox Support no X: The Verge, VGC, Pure Xbox, IGN e post original. Tom Warren, do The Verge, entre os suspensos: The Verge, Pure Xbox e post original. Sistema de oito advertências criado em outubro de 2023: anúncio oficial do Xbox Wire. Denúncias de perfis públicos por grupos: IGN. Banimentos anteriores por capturas com NPCs: só Pure Xbox, não usado.",
+  "body": [
+    "A Microsoft voltou atrás nas suspensões aplicadas a jogadores de GTA VI no Xbox. A punição veio por causa de uma conquista com palavrão no nome, que o próprio jogo entrega a quem termina as missões principais do capítulo 2.",
+    "A conquista se chama \"T**s Ass Drug Money\". Quando alguém a desbloqueia, o aviso vai automaticamente para o feed de atividades do perfil. Outros jogadores começaram a denunciar essas publicações, e o sistema de moderação automática do Xbox suspendeu as contas denunciadas por linguagem imprópria.",
+    "## Dois dias sem jogar online",
+    "Os relatos começaram a aparecer na última semana. Os jogadores recebiam um aviso de que a conta tinha violado os Padrões da Comunidade e sofrido \"ação automática\". Durante a suspensão, a conta não podia conversar com outros jogadores, entrar em partidas multijogador nem enviar capturas para a rede do Xbox.",
+    "Segundo os relatos, as suspensões duravam dois dias, sem possibilidade de recurso. Muitos jogadores não entendiam o motivo, porque nem todo mundo que desbloqueou a conquista foi punido. A diferença estava nas denúncias: só caía quem tinha a publicação reportada por outra pessoa.",
+    "A punição também contava como advertência no histórico da conta. Desde 2023, o Xbox usa um sistema de advertências acumuladas, em que cada infração soma pontos. Quem chega a oito advertências fica um ano sem acesso aos recursos sociais da plataforma.",
+    "Até Tom Warren, editor do The Verge, entrou na lista. \"Fui banido do feed de atividades do Xbox por dois dias porque completei a conquista em GTA 6. Excelente moderação por IA aí, Xbox\", escreveu ele no X.",
+    "tweet: https://x.com/tomwarren/status/2132300171203715375",
+    "## O Xbox admite o erro",
+    "A resposta veio pelo perfil oficial de suporte do Xbox no X. \"Algumas contas do Xbox foram suspensas incorretamente pelos nossos sistemas depois que conquistas com palavrões foram compartilhadas automaticamente e denunciadas por outros jogadores\", diz a publicação.",
+    "\"Já aplicamos uma correção e começamos a remover as suspensões dadas por esse motivo\", completou o suporte. A empresa não disse quantas contas foram afetadas nem se as advertências também saem do histórico.",
+    "tweet: https://x.com/XBOXSupport/status/2132340890689585367",
+    "O problema estava no caminho da denúncia. O sistema tratou o aviso automático da conquista como se fosse uma mensagem escrita pelo próprio jogador e puniu a conta por algo que ela não publicou por vontade própria.",
+    "## Uma tradição da Rockstar",
+    "Nomes provocativos de conquistas e troféus são comuns nos jogos da Rockstar, e GTA VI segue a linha. O jogo saiu em 19 de novembro para PS5 e Xbox Series X|S e domina as conversas desde então, com um número enorme de jogadores avançando pela história ao mesmo tempo.",
+    "Foi isso que transformou um detalhe de humor em problema. Com milhões de pessoas chegando ao fim do capítulo 2 nas mesmas semanas, a conquista apareceu em massa nos feeds, e as denúncias se acumularam."
+  ],
+  "imageFilename": "gta-vi-jason-telefone-escuro-oficial-rockstar.jpg"
+}
