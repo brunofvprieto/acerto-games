@@ -1,0 +1,41 @@
+{
+  "category": "notícia",
+  "author": "Redação Acerto Games",
+  "date": "14 dez 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-12-14T12:18:00-03:00",
+  "cover": [
+    "#1a0a2a",
+    "#04060a"
+  ],
+  "slug": "eve-online-vazamento-dados-fenris-creations-personagens-contas-nomes-reais-expostos",
+  "title": "Vazamento em EVE Online expõe quais personagens pertencem a cada jogador, e às vezes quem está por trás deles",
+  "excerpt": "A Fenris Creations, ex-CCP Games, confirmou que um invasor coletou e-mails, nomes de usuário e nomes de personagens. Para algumas contas antigas, também saíram nome completo e data de nascimento.",
+  "image": "/img/eve-online-naves-nebulosa-combate-oficial-steam.jpg",
+  "imageAlt": "Naves de EVE Online em combate diante de uma nebulosa colorida",
+  "imageCredit": "EVE Online. Divulgação/Fenris Creations",
+  "fonte": "Fenris Creations",
+  "fonteUrl": "https://www.eveonline.com/",
+  "imageOrigem": "Capa e corpo: capturas oficiais da página de EVE Online na Steam (app 8500), inéditas no acervo.",
+  "observacao": "Comunicado e perguntas frequentes da Fenris Creations, com datas (invasão em 5/12, detecção e correção em 9/12), dados expostos, contas anteriores a junho de 2019, EVE Vanguard, citações e medidas (autoridade islandesa de proteção de dados, revisão de sistemas): GamesIndustry, Eurogamer e PC Gamer. Anúncio na sexta-feira, 11: PC Gamer. Personagens espiões e alts em facções rivais: PC Gamer e Eurogamer. Fenris como novo nome da CCP Games: GamesIndustry, Eurogamer, PC Gamer. Idiomas: Steam em 14/12.",
+  "body": [
+    "A Fenris Creations, estúdio de EVE Online que até pouco tempo se chamava CCP Games, confirmou um vazamento de dados dos jogadores. Em boa parte das contas, quem tem o material consegue ver quais personagens pertencem à mesma pessoa. Em algumas, dá para saber até o nome real de quem joga.",
+    "Segundo o comunicado, publicado na sexta-feira, 11, a invasão aconteceu no sábado, 5. \"Um terceiro obteve uma credencial interna do nosso serviço de login a partir de um dos nossos sites\", explica o estúdio. Com ela, o invasor coletou \"informações de contas em grande escala\".",
+    "A Fenris identificou o problema na quarta-feira, 9. No mesmo dia, fechou a falha e trocou a credencial em todos os seus sistemas.",
+    "## O que vazou",
+    "Foram expostos e-mails, nomes de usuário e nomes de personagens da \"maioria das contas\". Para parte delas, principalmente as criadas antes de junho de 2019, também saíram o nome completo e a data de nascimento cadastrados.",
+    "Senhas, dados de pagamento, personagens e itens do jogo não foram afetados, segundo o estúdio. A Fenris diz que não encontrou sinal de contas invadidas nem de publicação dos dados. EVE Vanguard, o jogo de tiro ligado ao universo de EVE, usa as mesmas contas, então os mesmos dados podem ter sido levados.",
+    "img: /img/eve-online-mineracao-asteroides-oficial-steam.jpg | Mineração de asteroides em EVE Online. Imagem: Divulgação/Fenris Creations",
+    "## Um problema maior em EVE",
+    "Em quase todo jogo, um vazamento assim preocupa pelo risco de golpes. Em EVE Online, o estrago pode ser maior. O jogo vive de política, guerra e comércio entre corporações. É comum o mesmo jogador manter vários personagens, às vezes em lados opostos. Muitos usam um deles como espião dentro de um grupo rival.",
+    "Nesse universo, a identidade de um personagem vale muito. Uma aliança que descobre quem é o espião pode expulsá-lo, cortar o acesso a recursos e mudar planos de guerra inteiros. Por isso, a ligação entre personagens e contas sempre foi tratada como segredo pelos jogadores.",
+    "O próprio estúdio reconhece o risco. \"Quem tem esses dados pode, na maioria das contas, ver quais personagens pertencem à mesma conta e ao mesmo e-mail\", diz a Fenris nas perguntas frequentes. \"Em algumas contas, também o nome da pessoa por trás deles.\"",
+    "\"Se você mantém seus personagens separados uns dos outros ou da sua identidade real, considere que essas ligações agora são conhecidas\", completou.",
+    "img: /img/eve-online-nave-estacao-oficial-steam.jpg | Uma nave atracada em estação de EVE Online. Imagem: Divulgação/Fenris Creations",
+    "## A resposta do estúdio",
+    "A Fenris afirma que reforçou a proteção dos serviços afetados e bloqueou as contas e os endereços de rede usados no ataque. O estúdio também avisou a autoridade de proteção de dados da Islândia, onde fica sua sede, e começou uma revisão completa dos sistemas.",
+    "A empresa recomendou que os jogadores ativem a autenticação em dois fatores. Também alertou para mensagens que usem o nome do personagem ou o nome real do jogador para parecer confiáveis. \"Saber quem você é não significa que alguém seja da Fenris Creations ou que conheça você\", disse o estúdio.",
+    "EVE Online está no ar desde 2003 e é um dos MMOs mais antigos ainda em atividade. O jogo não tem versão em português. A Fenris não informou quantas contas foram atingidas."
+  ],
+  "imageFilename": "eve-online-naves-nebulosa-combate-oficial-steam.jpg"
+}
