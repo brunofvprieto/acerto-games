@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1463
-- Forte: 1449
+- Total analisado: 1464
+- Forte: 1450
 - Revisar: 12
 - Prioridade: 2
 
@@ -412,6 +412,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3233 | 11 | 100 | Epic Games diz que seus engenheiros não escrevem mais a maior parte do código da Unreal e do Fortnite | — |
 | FORTE | notícia | 3029 | 14 | 100 | Separa a graninha: Promoção de Verão da Epic tem jogão por menos de R$ 10 e descontos de até 90% | — |
 | FORTE | noticia | 1985 | 8 | 100 | Escape From Playtime leva os Smiling Critters ao terror cooperativo e chega em outubro | — |
+| FORTE | notícia | 2751 | 12 | 100 | Escape from Tarkov está fora do ar há mais de um dia, e a Battlestate não tem previsão de volta | — |
 | FORTE | notícia | 3008 | 6 | 100 | Japão manda recado à Nintendo: escritório de patentes rejeita mais uma do processo contra Palworld | — |
 | FORTE | notícia | 1786 | 10 | 100 | eShop tem promoção da Capcom com Street Fighter 6 por R$ 76,40 até 5 de novembro | texto curto |
 | FORTE | especial | 7386 | 26 | 100 | Hideo Kojima faz 63 anos: o homem que recusou fazer jogos normais e mudou a indústria três vezes | — |
