@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1476
-- Forte: 1462
+- Total analisado: 1477
+- Forte: 1463
 - Revisar: 12
 - Prioridade: 2
 
@@ -450,6 +450,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 1799 | 8 | 100 | Final Fantasy Resonance ganha trailer da TGS 2026 antes do lançamento em outubro | texto curto |
 | FORTE | notícia | 2756 | 8 | 100 | Final Fantasy VII Remake e Rebirth saem por R$ 88,71 juntos na eShop do Switch 2 até 17 de novembro | — |
 | FORTE | notícia | 2768 | 14 | 100 | Final Fantasy VII Revelation é classificado nos EUA e segue para 8 de abril, inclusive no Switch 2 | — |
+| FORTE | notícia | 2799 | 14 | 100 | Final Fantasy VII Revelation vai pedir 250 GB de SSD no PC, mais espaço que GTA VI | — |
 | FORTE | notícia | 2675 | 11 | 100 | Final Fantasy VII Revelation traz Kadaj, de Advent Children, no trailer final do The Game Awards | — |
 | FORTE | notícia | 4006 | 6 | 100 | Vinte e cinco anos depois, Final Fantasy X ainda tem a melhor abertura da série — e tem ranking pra provar | — |
 | FORTE | notícia | 2728 | 10 | 100 | Final Fantasy XIV: Evercold é adiado para 23 de fevereiro e revela a Zephyr, job de besta e pássaro | — |
