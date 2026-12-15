@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1481
-- Forte: 1467
+- Total analisado: 1482
+- Forte: 1468
 - Revisar: 12
 - Prioridade: 2
 
@@ -173,6 +173,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1746 | 5 | 99 | Super Mario Sunshine chega ao Nintendo Switch Online em 13 de agosto | texto curto |
 | FORTE | noticia | 1753 | 8 | 99 | The Duskbloods segue para 2026, mas data continua em segredo após falso vazamento de setembro | texto curto |
 | FORTE | notícia | 1753 | 8 | 99 | Geralt terá ‘papel importante’ em The Witcher 4, confirma líder narrativo da CD Projekt Red | texto curto |
+| FORTE | notícia | 2740 | 11 | 100 | 007 First Light entra no Amazon Luna para assinantes Prime, mas o jogo em nuvem não chega ao Brasil | — |
 | FORTE | notícia | 2024 | 8 | 100 | 007 First Light receberá DLC gratuito em 1º de outubro, confirma IO Interactive | — |
 | FORTE | notícia | 2734 | 13 | 100 | 007 First Light ganha novas missões de história em fevereiro, com Doja Cat e a volta de Bawma | — |
 | FORTE | notícia | 2709 | 14 | 100 | 007 First Light libera a missão da Islândia de graça no PC e no Xbox, e o PS5 recebe o pacote no dia 10 | — |
