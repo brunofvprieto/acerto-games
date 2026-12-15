@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1479
-- Forte: 1465
+- Total analisado: 1480
+- Forte: 1466
 - Revisar: 12
 - Prioridade: 2
 
@@ -955,6 +955,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 2086 | 10 | 100 | Nintendo Switch 2 finalmente recebe VRR no modo TV com atualização 23.0.0 | — |
 | FORTE | noticia | 2003 | 7 | 100 | Nintendo Switch Online recebe atualização com indícios de novo sistema de “Event Gifts” | — |
 | FORTE | Retrô | 1984 | 7 | 100 | Nintendo Switch Online recebe Ninja Gaiden III, Ikari Warriors e R.C. Pro-Am II no catálogo de NES | — |
+| FORTE | notícia | 2701 | 13 | 100 | Nintendo Today! ganha a versão 5.0 nesta quarta com botão de seguir jogos, coleções e histórico de conteúdos | — |
 | FORTE | notícia | 2900 | 17 | 100 | Nioh 3 Complete Edition sai em 28 de janeiro e leva a série ao Xbox pela primeira vez; DLC Bloody Insurrection chega em 17 de dezembro | — |
 | FORTE | notícia | 2941 | 16 | 100 | Nioh 3 Complete Edition aparece na classificação etária da Coreia antes de ser anunciada | — |
 | FORTE | notícia | 1882 | 5 | 100 | Nioh 3: primeira DLC "Hell Rising" ganha trailer e data — 19 de agosto no PS5 e PC | — |
