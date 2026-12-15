@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1470
-- Forte: 1456
+- Total analisado: 1474
+- Forte: 1460
 - Revisar: 12
 - Prioridade: 2
 
@@ -388,6 +388,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2784 | 11 | 100 | Discord ganha tema de Vice City para a estreia de GTA VI, grátis e sem precisar de Nitro | — |
 | FORTE | notícia | 2808 | 15 | 100 | Dispatch terá 2ª temporada, e as escolhas da primeira vão continuar valendo | — |
 | FORTE | notícia | 3108 | 15 | 100 | Divinity faz Baldur's Gate 3 "parecer linear", diz chefe da Larian em documentário | — |
+| FORTE | notícia | 2749 | 9 | 100 | Divinity terá primeiro gameplay ao vivo na PAX East, em 22 de abril: 90 minutos sem cortes com Swen Vincke | — |
 | FORTE | notícia | 1907 | 6 | 100 | DLC de Resident Evil Requiem só deve chegar no fim de 2027, mas tem um motivo pra sorrir | — |
 | FORTE | notícia | 2347 | 12 | 100 | DLSS 4.5 chega a Modern Warfare 4 e Cyberpunk 2077, e novo driver acaba com a espera de shaders no CoD | — |
 | FORTE | notícia | 2804 | 13 | 100 | Doja Cat reclama de ficar fora da trilha de GTA VI: "Vocês partiram meu coração". Anitta, por outro lado, ganhou programa no jogo | — |
@@ -465,6 +466,8 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 2760 | 7 | 100 | Forza Horizon 6 chega ao PS5 em janeiro de 2027 com 60 FPS, cross-save e primeira expansão | — |
 | FORTE | notícia | 2763 | 12 | 100 | Anime de Free Fire terá estreia gratuita no mundo todo em abril, depois de exibir o primeiro episódio na CCXP | — |
 | FORTE | notícia | 2942 | 12 | 100 | Anime de Free Fire, Daybreak terá estreia mundial na CCXP26, com painel e show de Alok | — |
+| FORTE | notícia | 2860 | 9 | 100 | Free Fire congela Bermuda: evento Nova Alvorada começa nesta quarta com o personagem Frey e abre a contagem para os 10 anos | — |
+| FORTE | notícia | 2823 | 9 | 100 | Frostpunk 2: The Surge, a última DLC, já está disponível por R$ 37 e encerra a história do jogo | — |
 | FORTE | notícia | 2787 | 11 | 100 | FSR 4.1 chega ao Xbox Series X|S, e o Project Helix vai usar o FSR Diamond | — |
 | FORTE | notícia | 2021 | 9 | 100 | Nintendo Classics recebe Avenging Spirit, Mole Mania e Revenge of the 'Gator no Game Boy em 27 de outubro | — |
 | FORTE | noticia | 2578 | 12 | 100 | Game Freak anuncia Ame no Chi Hare Onna, novo jogo que transforma a previsão do tempo em mecânica | — |
@@ -715,6 +718,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2564 | 6 | 100 | O cara que vazou o GTA 6 saiu do hospital de segurança e vai a julgamento em novembro — o mesmo mês do lançamento | — |
 | FORTE | notícia | 2836 | 12 | 100 | Halloween brasileiro na Steam: Asleep sai de graça, Enigma do Medo tem desconto e Caravana 2000 ganha demo | — |
 | FORTE | notícia | 2151 | 6 | 100 | Halo estreia no PS5 e atrai só 1% dos jogadores no dia de lançamento nos EUA | — |
+| FORTE | notícia | 2698 | 9 | 100 | Firefight chega hoje a Halo: Campaign Evolved, de graça, com 10 mapas, nove modos e crossplay com o PS5 | — |
 | FORTE | notícia | 2724 | 14 | 100 | Halo: Campaign Evolved ganha modo Firefight de graça, inclusive no PS5; detalhes saem no Halo Fest | — |
 | FORTE | notícia | 2743 | 14 | 100 | Artes do battle royale cancelado de Halo, o Project Tatanka, aparecem pela primeira vez | — |
 | FORTE | noticia | 5480 | 21 | 100 | Halo Studios teria apenas 30 funcionários e pode desaparecer após última atualização de Campaign Evolved | — |
