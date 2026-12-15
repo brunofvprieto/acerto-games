@@ -1,0 +1,43 @@
+{
+  "category": "notícia",
+  "author": "Bruno Vazquez",
+  "date": "15 dez 2026",
+  "readTime": "4 min",
+  "publicadoEm": "2026-12-15T14:10:00-03:00",
+  "cover": [
+    "#1a2238",
+    "#04060a"
+  ],
+  "slug": "final-fantasy-vii-revelation-pc-requisitos-250-gb-ssd-maior-que-gta-vi-rtx-2060-windows-11",
+  "title": "Final Fantasy VII Revelation vai pedir 250 GB de SSD no PC, mais espaço que GTA VI",
+  "excerpt": "A Square Enix divulgou os requisitos de PC do capítulo final da trilogia Remake. O jogo exige Windows 11, 16 GB de RAM e pelo menos 250 GB livres em SSD, 38 GB a mais que GTA VI.",
+  "image": "/img/final-fantasy-vii-revelation-premium-plus-edition-arte-oficial-microsoft-store.jpg",
+  "imageAlt": "Arte oficial da Premium Plus Edition de Final Fantasy VII Revelation, com Cloud, Aerith, Zack, Sephiroth e o grupo entre nuvens",
+  "imageCredit": "Divulgação/Square Enix",
+  "fonte": "Square Enix",
+  "fonteUrl": "https://store.steampowered.com/app/4354570/",
+  "imageOrigem": "Capa: arte oficial da Premium Plus Edition na Microsoft Store (produto 9NQH5FWJQ15L), variante inédita no acervo. A key art sem selo de edição já foi usada como capa em matéria anterior.",
+  "observacao": "Rodada de pautas de 15/12. Requisitos (mínimo, recomendado e ultra, com CPU, GPU, RAM, presets e 250 GB em SSD): página oficial na Steam (app 4354570, conferida em 15/12, mínimo e recomendado), KitGuru, TweakTown e RPG Site (divulgação da Square Enix no X depois do TGA). Tier ultra (Ryzen 7 7700 ou i7-12700, RX 7900 XTX ou RTX 5070 Ti, 4K a 60 qps no preset alto): KitGuru e TweakTown. Windows 11, DirectX 12 Ultimate e Shader Model 6.6 obrigatórios: Steam e KitGuru. Rebirth 155 GB e Remake Intergrade 100 GB: páginas oficiais na Steam. GTA VI 212 GB: Rockstar e nossas matérias de novembro. R$ 399,90 e legendas em PT-BR: Steam em 15/12. Lançamento simultâneo em 8/4/2027 no PS5, Switch 2, Xbox Series e PC: nossa cobertura do TGA. Fora do texto por fonte única: uso de Unreal Engine 4 customizada (TweakTown). Edição Trilogia com preço promocional até 8/4: nossa cobertura do TGA (vídeo oficial). Remake e Rebirth no PC depois do PlayStation: datas públicas (Remake Intergrade PC dez/2021, Rebirth PC jan/2025). Requisitos de Rebirth (Windows 10 no mínimo, Ryzen 5 1400/i3-8100, RX 6600/Arc A580/RTX 2060): página oficial na Steam (app 2909400) em 15/12 e cobertura do lançamento de Rebirth no PC em 2025.",
+  "body": [
+    "Final Fantasy VII Revelation vai exigir um bom espaço livre no PC. A Square Enix divulgou os requisitos do capítulo final da trilogia Remake, e todas as configurações pedem pelo menos 250 GB em SSD. É mais do que os 212 GB que GTA VI ocupa nos consoles.",
+    "O jogo chega em 8 de abril de 2027, no mesmo dia no PC, PS5, Switch 2 e Xbox Series. Revelation será o primeiro capítulo da trilogia a sair no PC junto com os consoles. Remake e Rebirth só chegaram ao computador depois, em 2021 e em 2025.",
+    "## Os requisitos",
+    "A configuração mínima mira 1080p a 30 quadros por segundo, no preset baixo. Ela pede processador AMD Ryzen 5 3600 ou Intel Core i5-8400 e placa de vídeo Radeon RX 6600, Intel Arc A580 ou GeForce RTX 2060.",
+    "A recomendada busca 1080p a 60 quadros, no preset médio. Nesse caso, a Square Enix lista Ryzen 7 5700X ou Core i7-10700, com Radeon RX 7600 XT ou GeForce RTX 3060.",
+    "Para 4K a 60 quadros, no preset alto, o salto é grande. A empresa pede Ryzen 7 7700 ou Core i7-12700, com Radeon RX 7900 XTX ou GeForce RTX 5070 Ti.",
+    "Em todas as configurações, a lista inclui Windows 11 de 64 bits, 16 GB de RAM e 250 GB livres em SSD. A placa de vídeo também precisa ser compatível com DirectX 12 Ultimate e Shader Model 6.6.",
+    "## Uma trilogia cada vez maior",
+    "O tamanho acompanha o crescimento da série. Remake Intergrade pede 100 GB no PC, e Rebirth subiu para 155 GB. Revelation chega com quase 100 GB a mais que o capítulo anterior, e a Square Enix ainda usa a expressão \"250 GB ou mais\" na descrição oficial.",
+    "A exigência de Windows 11 e de DirectX 12 Ultimate deixa de fora parte dos computadores mais antigos.",
+    "Os requisitos de memória são modestos para um jogo desse porte. Os 16 GB de RAM valem do mínimo ao 4K, e a diferença entre as configurações está quase toda no processador e na placa de vídeo.",
+    "## O que mudou em relação a Rebirth",
+    "Na placa de vídeo, o piso continua o mesmo de Rebirth. O capítulo anterior já pedia Radeon RX 6600, Arc A580 ou GeForce RTX 2060 na configuração mínima.",
+    "A mudança está no resto. Rebirth aceitava Windows 10 no mínimo e se contentava com um Ryzen 5 1400 ou um Core i3-8100. Revelation exige Windows 11 em todas as configurações e sobe o processador mínimo para um Ryzen 5 3600 ou um Core i5-8400.",
+    "Na configuração recomendada, o salto é parecido. Para 1080p a 60 quadros no preset médio, Rebirth pedia uma GeForce RTX 2070 ou uma Radeon RX 6700 XT. Revelation pede uma RTX 3060 ou uma RX 7600 XT para o mesmo alvo.",
+    "## Preço e idioma",
+    "Na Steam brasileira, a pré-venda de Final Fantasy VII Revelation custa R$ 399,90. A página oficial lista legendas e interface em português do Brasil. O áudio completo fica em inglês, japonês, francês e alemão.",
+    "Na mesma loja, Rebirth custa R$ 219,90. Remake Intergrade sai por R$ 174,90. A Square Enix também vende a Edição Trilogia, com os três jogos, por preço promocional até o dia do lançamento.",
+    "link: Final Fantasy VII Revelation traz Kadaj, de Advent Children, no trailer final do The Game Awards | https://acertogames.com.br/noticia/final-fantasy-vii-revelation-trailer-the-game-awards-kadaj-advent-children-trilogy-edition-8-abril"
+  ],
+  "imageFilename": "final-fantasy-vii-revelation-premium-plus-edition-arte-oficial-microsoft-store.jpg"
+}
