@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1478
-- Forte: 1464
+- Total analisado: 1479
+- Forte: 1465
 - Revisar: 12
 - Prioridade: 2
 
@@ -969,6 +969,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2774 | 13 | 100 | Nuuvem dá GTA VI de presente aos 86 funcionários na véspera do lançamento | — |
 | FORTE | notícia | 2136 | 6 | 100 | Nvidia sobe preços das placas de vídeo de novo — GeForce RTX até 30% mais caras | — |
 | FORTE | notícia | 3069 | 13 | 100 | Nvidia avalia afastar Jensen Huang após segundo caso extraconjugal, e Tim Sweeney sai em defesa do CEO | — |
+| FORTE | notícia | 2799 | 13 | 100 | nWay, estúdio de Power Rangers: Battle for the Grid, fecha as portas depois de 15 anos | — |
 | FORTE | notícia | 2780 | 13 | 100 | O Senhor dos Anéis: A Caçada a Gollum mostra Sam Heughan, de Outlander, como um dos últimos homens da Floresta das Trevas | — |
 | FORTE | notícia | 2705 | 11 | 100 | Obscurium, roguelike de cartas com o folclore brasileiro, ganha demo gratuita no Steam | — |
 | FORTE | notícia | 2695 | 12 | 100 | OD, de Hideo Kojima, deve aparecer no The Game Awards: Hunter Schafer e Sophia Lillis vão apresentar prêmios | — |
