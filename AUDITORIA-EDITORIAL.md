@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1480
-- Forte: 1466
+- Total analisado: 1481
+- Forte: 1467
 - Revisar: 12
 - Prioridade: 2
 
@@ -248,6 +248,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 2618 | 10 | 100 | Battlefield 6 leva guerra a Las Vegas e Área 51 no trailer da Temporada 5 | — |
 | FORTE | notícia | 2859 | 9 | 100 | Battlefield 6 inicia Temporada 5 com Vegas Strip, dois mapas e quatro novas armas | — |
 | FORTE | notícia | 4071 | 14 | 100 | Battlefield 6 leva Top Gun pro Pacífico em 18 de agosto: jatos de dois lugares, Ilha Wake de volta e uma batalha de porta-aviões 32 contra 32 | — |
+| FORTE | notícia | 2733 | 11 | 100 | BeamNG.drive ganha mapa de montanha com neve e gelo na atualização 0.41, no PC e no PS5 | — |
 | FORTE | review | 7335 | 37 | 100 | BeamNG.drive no PS5 cobra paciência | — |
 | FORTE | notícia | 2868 | 10 | 100 | Rumor: novo jogo da Bend Studio, de Days Gone, é cooperativo e sai em 2027 | — |
 | FORTE | notícia | 2714 | 13 | 100 | Fã com câncer joga The Elder Scrolls VI antes de todo mundo, a convite da Bethesda | — |
