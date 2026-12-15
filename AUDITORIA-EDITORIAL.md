@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1482
-- Forte: 1468
+- Total analisado: 1483
+- Forte: 1469
 - Revisar: 12
 - Prioridade: 2
 
@@ -262,6 +262,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3573 | 18 | 100 | BioWare vai fechar, e o próximo Mass Effect foi cancelado | — |
 | FORTE | notícia | 3635 | 13 | 100 | EA fechou a BioWare para apostar em Star Wars Battlefront 3, diz Bloomberg | — |
 | FORTE | notícia | 3226 | 10 | 100 | No primeiro N7 Day sem BioWare, petição no Parlamento do Canadá pede dinheiro público para o estúdio e documentário promete contar o fim | — |
+| FORTE | notícia | 2706 | 12 | 100 | Black Desert mostra o Despertar do Agent, dragões domáveis e o plano para o início de 2027 no Banquete de Calpheon | — |
 | FORTE | notícia | 3196 | 16 | 100 | Diretor global de Black Desert surpreende fãs em São Paulo, e Pearl Abyss promete festa maior nos 10 anos do jogo no Brasil | — |
 | FORTE | notícia | 2886 | 12 | 100 | Estúdio dos remakes de Destroy All Humans compra a própria saída da THQ Nordic e cria grupo de estúdios independentes | — |
 | FORTE | notícia | 2739 | 9 | 100 | Black Friday da PlayStation entra na segunda fase com PS VR2 e DualSense em oferta, mas sem PS5 | — |
