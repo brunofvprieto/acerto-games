@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1474
-- Forte: 1460
+- Total analisado: 1475
+- Forte: 1461
 - Revisar: 12
 - Prioridade: 2
 
@@ -848,6 +848,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2783 | 9 | 100 | Metaphor: ReFantazio no Switch 2 troca as cores de personagens depois de horas de jogo, e Atlus prepara correção | — |
 | FORTE | noticia | 4794 | 15 | 100 | Metro Redux ganha upgrade gratuito para PS5 e Xbox Series após franquia superar 50 milhões | — |
 | FORTE | notícia | 2696 | 14 | 100 | Metroid Ravenous ganha bônus de pré-venda na França: cartas decorativas e pins de Samus e dos Chozo | — |
+| FORTE | notícia | 2813 | 14 | 100 | Metroid Ravenous ganha Direct próprio em 7 de janeiro, às 11h de Brasília, com 15 minutos de novidades | — |
 | FORTE | notícia | 2751 | 11 | 100 | Metroid Ravenous: Samus ganha traje Metroid e vai devorar inimigos para sobreviver, revela Nintendo Dream | — |
 | FORTE | noticia | 2138 | 9 | 100 | Metroid Ravenous é oficial: Samus abraça seus instintos Metroid em nova aventura 2D no Switch 2 | — |
 | FORTE | notícia | 3731 | 18 | 100 | Vazamento de Metroid Ravenous revela mapa que se monta como quebra-cabeça e luta em 3D contra os Space Ninjas | — |
