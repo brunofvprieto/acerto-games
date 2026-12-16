@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1493
-- Forte: 1479
+- Total analisado: 1494
+- Forte: 1480
 - Revisar: 12
 - Prioridade: 2
 
@@ -929,6 +929,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2748 | 9 | 100 | Netflix demite mais funcionários da área de jogos e muda de novo a estratégia | — |
 | FORTE | noticia | 2479 | 12 | 100 | Netflix e SEGA fecham acordo para filme de Crazy Taxi, nova série de Sonic e adaptação de Stranger Than Heaven | — |
 | FORTE | notícia | 3000 | 10 | 100 | Neuralink mostra paciente jogando GTA VI só com o pensamento | — |
+| FORTE | notícia | 3077 | 12 | 100 | GTA VI lidera o New York Game Awards 2027 com oito indicações; Nintendo fica fora de Jogo do Ano | — |
 | FORTE | notícia | 2941 | 5 | 100 | De Nirvana a Metallica: como o ator de Leon Kennedy usou música pra construir cada fase do personagem | — |
 | FORTE | notícia | 2767 | 12 | 100 | Atualização de NieR: Automata faz o jogo pedir 366 GB no PC, e Square Enix pede desculpas | — |
 | FORTE | notícia | 2811 | 13 | 100 | Night of the Living Toys, jogo cooperativo de arrumar uma loja de brinquedos assombrada, sai em 10 de dezembro | — |
