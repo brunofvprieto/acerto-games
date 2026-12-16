@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1490
-- Forte: 1476
+- Total analisado: 1491
+- Forte: 1477
 - Revisar: 12
 - Prioridade: 2
 
@@ -1211,6 +1211,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3001 | 10 | 100 | Splatoon Raiders vende quase meio milhão em uma semana no Japão e carrega o Switch 2 nas costas | — |
 | FORTE | notícia | 2692 | 12 | 100 | Spyro: A Realm Beyond chega em 2 de abril, no Game Pass e por R$ 199 na Steam | — |
 | FORTE | notícia | 2754 | 12 | 100 | Spyro: A Realm Beyond ganha novas imagens da região de Painted Plains, e Activision provoca o The Game Awards | — |
+| FORTE | notícia | 2725 | 11 | 100 | Squadron 42 tem data: a campanha de Star Citizen chega em 30 de junho de 2027 | — |
 | FORTE | notícia | 3050 | 10 | 100 | Square Enix vende 21,9% mais no semestre com Rebirth no Switch 2 e no Xbox, e eleva a previsão de lucro em 20% | — |
 | FORTE | notícia | 3114 | 12 | 100 | Atualização 2.1 de STALKER 2 já está disponível e amplia o alcance do A-Life | — |
 | FORTE | notícia | 2908 | 11 | 100 | Naves em formação e tochas acesas: jogadores de Star Trek Online se despedem de Patrick Stewart | — |
