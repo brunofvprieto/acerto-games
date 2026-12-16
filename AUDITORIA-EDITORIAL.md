@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1492
-- Forte: 1478
+- Total analisado: 1493
+- Forte: 1479
 - Revisar: 12
 - Prioridade: 2
 
@@ -416,6 +416,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | artigo | 9345 | 32 | 100 | O maior desperdício da indústria: as engines que custaram fortunas e viraram pó | — |
 | FORTE | artigo | 5109 | 24 | 100 | Enshrouded 1.0: 25 horas num mundo aberto que dá vontade de explorar até o último canto | — |
 | FORTE | notícia | 5018 | 15 | 100 | Epic Games adia jogo de Marvel e Star Wars e determina uso intensivo de inteligência artificial | — |
+| FORTE | notícia | 2745 | 9 | 100 | Diretor criativo da Epic diz que nada em GTA VI está fora do alcance da IA, e Tim Sweeney concorda | — |
 | FORTE | notícia | 3233 | 11 | 100 | Epic Games diz que seus engenheiros não escrevem mais a maior parte do código da Unreal e do Fortnite | — |
 | FORTE | notícia | 3029 | 14 | 100 | Separa a graninha: Promoção de Verão da Epic tem jogão por menos de R$ 10 e descontos de até 90% | — |
 | FORTE | noticia | 1985 | 8 | 100 | Escape From Playtime leva os Smiling Critters ao terror cooperativo e chega em outubro | — |
