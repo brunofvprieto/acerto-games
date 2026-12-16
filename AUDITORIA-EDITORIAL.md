@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1487
-- Forte: 1473
+- Total analisado: 1488
+- Forte: 1474
 - Revisar: 12
 - Prioridade: 2
 
@@ -1120,6 +1120,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1796 | 9 | 100 | Riders Republic chega ao Nintendo Switch 2 em 9 de dezembro, no aniversário de cinco anos | texto curto |
 | FORTE | notícia | 3594 | 6 | 100 | Riftbound revela o calendário completo de sets para 2026 — e a pergunta é: vai ter produto na prateleira? | — |
 | FORTE | notícia | 3265 | 11 | 100 | Robert Pattinson é o novo James Bond: Amazon confirma o ator como 007 no filme de Denis Villeneuve | — |
+| FORTE | notícia | 2730 | 10 | 100 | Brookhaven no topo: Roblox revela os cinco jogos mais jogados pelos brasileiros em 2026 | — |
 | FORTE | notícia | 2861 | 12 | 100 | Demitidos pela Rockstar em 2025 aparecem nos créditos de GTA VI, e julgamento contra a empresa termina sem sentença | — |
 | FORTE | notícia | 2719 | 12 | 100 | Rockstar é acusada de copiar desenho de artista furry na submetralhadora personalizada de GTA VI | — |
 | FORTE | notícia | 3295 | 6 | 100 | Depois do Hot Coffee, a Rockstar passou a apagar tudo que corta de um jogo — e faz isso até hoje | — |
