@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1483
-- Forte: 1469
+- Total analisado: 1484
+- Forte: 1470
 - Revisar: 12
 - Prioridade: 2
 
@@ -402,6 +402,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 1909 | 8 | 100 | Dragon Quest supera 100 milhões de unidades vendidas no ano de seu 40º aniversário | — |
 | FORTE | notícia | 2779 | 10 | 100 | Dragon Quest Monsters: The Withered World chega hoje com Bianca e Nera, de Dragon Quest V, e mais de 500 monstros | — |
 | FORTE | noticia | 3693 | 16 | 100 | Dragon's Dogma 2: Dark Arisen ganha trailer principal com Norgan, novos monstros e desafios | — |
+| FORTE | notícia | 2868 | 12 | 100 | EA vai se juntar ao Savvy Games Group, da Arábia Saudita, e Andrew Wilson comanda a nova Savvy Entertainment | — |
 | FORTE | notícia | 3600 | 11 | 100 | EA relança 25 clássicos do PC, de Wing Commander a Road Rash, e GOG leva o Galaxy ao Linux no primeiro showcase | — |
 | FORTE | notícia | 3596 | 14 | 100 | "A moral está péssima": funcionários da EA relatam pressão por IA e demissões em segredo | — |
 | FORTE | notícia | 2479 | 6 | 100 | Venda da EA por US$ 55 bilhões será concluída na próxima semana — a maior da história dos games | — |
