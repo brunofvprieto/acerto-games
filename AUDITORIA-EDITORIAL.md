@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1489
-- Forte: 1475
+- Total analisado: 1490
+- Forte: 1476
 - Revisar: 12
 - Prioridade: 2
 
@@ -1371,6 +1371,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2963 | 12 | 100 | Virtua Fighter Crossroads revela Lionel Rafale, lutador que parece ser a nova versão de Lion | — |
 | FORTE | notícia | 1931 | 5 | 100 | Virtual Boy ganha dois jogos inéditos no NSO, incluindo um F-Zero que nunca saiu | — |
 | FORTE | notícia | 2792 | 15 | 100 | Wardens of Avalon, RPG de ação em uma Camelot sombria, chega ao PC em 9 de fevereiro | — |
+| FORTE | notícia | 2799 | 12 | 100 | Wardens of Avalon mostra o Feudo, a base que o jogador reconstrói entre uma masmorra e outra | — |
 | FORTE | noticia | 2309 | 9 | 100 | WARDOGS supera 1 milhão de cópias no primeiro dia e estreia gigante no Steam | — |
 | FORTE | notícia | 3880 | 13 | 100 | WARDOGS chega à Temporada 3 em 12 de novembro com mapa urbano, 185 mil contas banidas e progressão mais lenta | — |
 | FORTE | notícia | 2716 | 11 | 100 | Warframe: Tau chega em 9 de dezembro de graça e leva o jogo a um novo sistema solar: "Seria um Warframe 2" | — |
