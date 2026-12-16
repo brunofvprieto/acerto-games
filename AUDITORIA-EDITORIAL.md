@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1486
-- Forte: 1472
+- Total analisado: 1487
+- Forte: 1473
 - Revisar: 12
 - Prioridade: 2
 
@@ -395,6 +395,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1907 | 6 | 100 | DLC de Resident Evil Requiem só deve chegar no fim de 2027, mas tem um motivo pra sorrir | — |
 | FORTE | notícia | 2347 | 12 | 100 | DLSS 4.5 chega a Modern Warfare 4 e Cyberpunk 2077, e novo driver acaba com a espera de shaders no CoD | — |
 | FORTE | notícia | 2804 | 13 | 100 | Doja Cat reclama de ficar fora da trilha de GTA VI: "Vocês partiram meu coração". Anitta, por outro lado, ganhou programa no jogo | — |
+| FORTE | notícia | 2801 | 11 | 100 | DokeV mostra gameplay com cidade coreana, pistolas d'água e Yutnori, e sai em 2028 para PS5, Xbox e PC | — |
 | FORTE | notícia | 2769 | 11 | 100 | Domino's lança pizza quadrada de Minecraft Dungeons II, com item exclusivo no jogo | — |
 | FORTE | notícia | 2679 | 15 | 100 | DOOM: The Dark Ages nasceu exclusivo do Xbox e só virou multiplataforma "bem tarde", diz ex-id Software | — |
 | FORTE | notícia | 2290 | 7 | 100 | Dragon Ball: Sparking! Zero mostra DLC "Super Limit-Breaking NEO" e update grátis com 33 lutadores novos | — |
