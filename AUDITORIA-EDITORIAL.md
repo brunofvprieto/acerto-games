@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1485
-- Forte: 1471
+- Total analisado: 1486
+- Forte: 1472
 - Revisar: 12
 - Prioridade: 2
 
@@ -1351,6 +1351,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3262 | 14 | 100 | Depois da EA, Arábia Saudita e Silver Lake negociam comprar a Unity por cerca de US$ 25 bilhões | — |
 | FORTE | notícia | 2751 | 14 | 100 | Unreal Engine 6 vai sair sem Blueprints, e a Epic aposta na IA para converter os jogos da UE5 | — |
 | FORTE | notícia | 2686 | 12 | 100 | Unrivaled Under the Sun, beat 'em up brasileiro inspirado em anime, faz o treino de luta virar pescaria e horta | — |
+| FORTE | notícia | 2730 | 10 | 100 | Until Dawn 2 vai rodar a 30 quadros por segundo em todos os PS5, inclusive no Pro | — |
 | FORTE | notícia | 2806 | 9 | 100 | Until Dawn 2 terá gameplay inédito em 11 de dezembro, num evento em salas de cinema com transmissão ao vivo | — |
 | FORTE | notícia | 2764 | 12 | 100 | Until Dawn 2: Sony apresenta, um a um, os caçadores de fantasmas do Dead True | — |
 | FORTE | notícia | 2743 | 11 | 100 | Untitled Goose Game sai da loja do Xbox, e a Microsoft responde ao pedido de boicote feito no The Game Awards | — |
