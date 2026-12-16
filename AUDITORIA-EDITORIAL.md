@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1494
-- Forte: 1480
+- Total analisado: 1495
+- Forte: 1481
 - Revisar: 12
 - Prioridade: 2
 
@@ -969,6 +969,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1882 | 5 | 100 | Nioh 3: primeira DLC "Hell Rising" ganha trailer e data — 19 de agosto no PS5 e PC | — |
 | FORTE | noticia | 2600 | 10 | 100 | No Man’s Sky recebe patch 7.01 após Cosmos e corrige dezenas de problemas no espaço | — |
 | FORTE | notícia | 3264 | 11 | 100 | Suda51 garante a volta de Travis Touchdown nos 20 anos de No More Heroes e quer resgatar Moonlight Syndrome | — |
+| FORTE | notícia | 2860 | 11 | 100 | Beta de No Rest for the Wicked com as novas classes abre nesta quinta, às 14h, e vai até 11 de janeiro | — |
 | FORTE | notícia | 2801 | 12 | 100 | Nobunaga's Ambition: Hishou tem a versão de Switch cancelada e sai só no PS5, Switch 2 e PC | — |
 | FORTE | notícia | 1840 | 7 | 100 | Novo jogo dos criadores de Genshin será gratuito, mas abandona gacha de personagens | — |
 | FORTE | notícia | 3072 | 9 | 100 | Chefe da Avalanche assume a Nordisk Games, dona da Supermassive, e Estocolmo vira o centro do grupo | — |
