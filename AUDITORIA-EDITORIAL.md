@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1499
-- Forte: 1485
+- Total analisado: 1500
+- Forte: 1486
 - Revisar: 12
 - Prioridade: 2
 
@@ -1346,6 +1346,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2764 | 9 | 100 | Torchlight: Infinite terá colaboração com Assassin's Creed em janeiro de 2027 | — |
 | FORTE | notícia | 1813 | 7 | 100 | Total War: Warhammer 40,000 impressiona na Gamescom com batalhas gigantes e campanha ambiciosa | — |
 | FORTE | notícia | 2800 | 13 | 100 | Total War: Warhammer 40,000 divide a galáxia em minicampanhas, cada uma com história própria | — |
+| FORTE | notícia | 2722 | 11 | 100 | Falcom anuncia Trails beyond the Horizon II, o fim da saga de Van, e remakes de Trails in the Sky the 3rd e Trails from Zero | — |
 | FORTE | noticia | 2105 | 9 | 100 | Trash Day, jogo cooperativo de ex-desenvolvedores de Rocket League, chega em 13 de outubro | — |
 | FORTE | notícia | 2865 | 10 | 100 | Treyarch demite Craig Houston, roteirista dos Zumbis de Call of Duty há quase 20 anos, e Battlefield ganha chefe vindo do CoD | — |
 | FORTE | notícia | 2697 | 11 | 100 | Twin Peaks ganha jogo oficial com cara de PS1, e o agente Dale Cooper está preso no Black Lodge | — |
