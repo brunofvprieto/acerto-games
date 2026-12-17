@@ -1,0 +1,40 @@
+{
+  "category": "notícia",
+  "author": "Redação Acerto Games",
+  "date": "17 dez 2026",
+  "readTime": "4 min",
+  "publicadoEm": "2026-12-17T19:18:00-03:00",
+  "cover": [
+    "#6a4a1a",
+    "#0c0804"
+  ],
+  "slug": "paradox-interactive-ia-obrigatoria-funcionarios-recusa-tem-consequencias-vertical-slice-crusader-kings",
+  "title": "Paradox torna o uso de IA obrigatório para funcionários: \"recusar tem consequências\"",
+  "excerpt": "Uma apresentação interna, revelada pela Vertical Slice, diz que a IA é \"uma direção da empresa, não uma escolha pessoal\". A dona de Crusader Kings admitiu que o tom foi agressivo, mas manteve a exigência, uma semana depois da polêmica de Silk & Silver.",
+  "image": "/img/crusader-kings-3-silk-silver-companhia-comercio-mapa-capa.jpg",
+  "imageAlt": "Mapa ilustrado de uma companhia de comércio sobre o mapa-múndi de Crusader Kings III, em captura oficial da expansão Silk & Silver",
+  "imageCredit": "Divulgação/Paradox Interactive",
+  "fonte": "Vertical Slice",
+  "fonteUrl": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+  "imageOrigem": "Capa e corpo: capturas oficiais da página de Crusader Kings III: Silk & Silver na Steam (app 4232910), inéditas no acervo (conferidas por dhash).",
+  "observacao": "Rodada de pautas de 17/12. Apuração exclusiva da Vertical Slice, com o slide da reunião visto pelo site e confirmado por várias fontes, repercutida por PC Gamer, Kotaku e Aftermath, que conferem entre si: texto do slide, 'recusar tem consequências', mensagem de Serge de Gosson de Varennes no Slack, relatos de funcionários anônimos e nota oficial da Paradox. Ficaram de fora, por serem de fonte única (PC Gamer): mais de mil avaliações negativas de Silk & Silver em dezembro e as ações na Nasdaq Stockholm desde junho. Explicações dos estúdios da Paradox sobre IA e a fala de Thomas Johansson em 8/12: GamingOnLinux, God is a Geek e GameBusiness.jp. Fala do diretor de Europa Universalis 5: PC Gamer e iXBT. Caso de Silk & Silver: nossa matéria de 4/12.",
+  "body": [
+    "A Paradox Interactive, dona de Crusader Kings, Europa Universalis e Stellaris, tornou o uso de inteligência artificial obrigatório para todos os funcionários. A ordem foi dada numa reunião interna nesta semana e revelada pela Vertical Slice, que teve acesso a um slide da apresentação, confirmado por várias fontes dentro da empresa.",
+    "\"Cada um de nós aprende IA para a sua função e a usa onde ela agregar valor, a partir de agora\", diz o texto. \"Ter experimentado não basta: esteja pronto para mostrar onde a IA faz parte do seu trabalho e para explicar onde não faz.\"",
+    "O slide também lista o que a empresa diz não aceitar mais. \"Ficar de fora. Esperar passar. Torcer para a IA ir embora. Escolher não desenvolver a habilidade. Nada disso vai servir.\" Segundo a apresentação, a IA passou a ser \"uma direção da empresa, não uma escolha pessoal\", e \"recusar tem consequências\".",
+    "## \"Seria desonesto não deixar claro\"",
+    "A reação interna foi ruim, e o vice-presidente de dados, análise e IA, Serge de Gosson de Varennes, foi ao Slack da empresa explicar a frase. Segundo ele, quem optar por ficar de fora vai ter isso discutido nas conversas normais com o gestor, como acontece com qualquer expectativa de trabalho.",
+    "Ele reconheceu que \"o tom caiu mal\" para alguns funcionários, mas não recuou. \"A empresa sustenta essa expectativa, e eu sustento a forma como coloquei. Seria desonesto não deixar claro que essas expectativas vêm com consequências\", escreveu.",
+    "img: /img/crusader-kings-3-silk-silver-evento-janela-oficial.jpg | Um evento de Silk & Silver, o tipo de texto que gerou a polêmica. Imagem: Divulgação/Paradox Interactive",
+    "## O que dizem os funcionários",
+    "Funcionários ouvidos pela Vertical Slice sem se identificar dizem temer que a política seja usada para negar promoções e aumentos. Um deles contou que há colegas pedindo à IA para gerar material inútil, que nunca entra em jogo nenhum, só para ter uso registrado no histórico.",
+    "\"A única coisa que importa para a empresa é o resultado financeiro. Avaliações negativas em massa não significam nada se as pessoas continuam comprando os jogos\", disse uma das fontes. Outra chamou de \"extremamente condescendentes\" as respostas da direção a quem levantou preocupações.",
+    "## A resposta oficial",
+    "Em nota à Vertical Slice, a Paradox admitiu que errou na forma. \"Infelizmente, parte da linguagem e do tom usados na apresentação foi desnecessariamente agressiva\", disse a empresa. Segundo a nota, as equipes têm liberdade para decidir como usar a tecnologia. Mas a exigência continua: \"Queremos que elas usem IA e tenham um plano para isso, porque acreditamos que é uma ferramenta que pode nos apoiar.\"",
+    "## Depois de Silk & Silver",
+    "A reunião veio uma semana depois de a empresa tentar acalmar os fãs. No começo de dezembro, o diretor de Crusader Kings 3, Alexander Oltner, admitiu que escreveu com IA eventos da expansão Silk & Silver, que entraram no jogo sem revisão de mais ninguém. Em seguida, Thomas Johansson, chefe da Paradox Development Studios, e outros estúdios do grupo detalharam como usam a tecnologia.",
+    "link: Diretor de Crusader Kings 3 admite que usou IA em eventos da expansão Silk & Silver, e textos serão reescritos | https://acertogames.com.br/noticia/crusader-kings-3-silk-and-silver-diretor-admite-ia-eventos-reescritos-atualizacao-1-21-2",
+    "O diretor de Europa Universalis 5 foi um dos que defenderam a ferramenta em público. Ele disse que o número de jogadores caiu desde o lançamento e que as expansões vinham sendo mal avaliadas. Segundo ele, a IA serve para melhorar a qualidade do jogo e salvar o maior número possível de empregos no estúdio, e ninguém deveria chamar isso de \"ganância corporativa\"."
+  ],
+  "imageFilename": "crusader-kings-3-silk-silver-companhia-comercio-mapa-capa.jpg"
+}
