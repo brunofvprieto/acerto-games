@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1500
-- Forte: 1486
+- Total analisado: 1501
+- Forte: 1487
 - Revisar: 12
 - Prioridade: 2
 
@@ -1200,6 +1200,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2777 | 9 | 100 | Dark Horse abre pré-venda de figuras de vinil de Sonic e Tails clássicos, com bases inspiradas em Sonic 2 | — |
 | FORTE | notícia | 2686 | 12 | 100 | Sonic X Shadow Generations passa de 3 milhões de cópias no aniversário de dois anos | — |
 | FORTE | notícia | 3210 | 16 | 100 | Marvel's Wolverine passa de 2,4 milhões, PS5 chega a 97,9 milhões e Sony diz que o PS6 segue no cronograma | — |
+| FORTE | notícia | 2913 | 9 | 100 | CEO da Sony diz que não precisa forçar a troca de geração, e o PS6 em 2027 fica mais distante | — |
 | FORTE | notícia | 2905 | 10 | 100 | Sony abre nova fase do China Hero Project com US$ 1 milhão por jogo, na semana do sucesso de Phantom Blade Zero | — |
 | FORTE | notícia | 2734 | 13 | 100 | Sony vai desligar o app do PS Plus para PC em 10 de dezembro: menos de 0,4% dos assinantes usavam | — |
 | FORTE | notícia | 3096 | 11 | 100 | Sem leitor de disco e mais caro, PlayStation ainda é mais barato que PC gamer, diz a Sony | — |
