@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1497
-- Forte: 1483
+- Total analisado: 1498
+- Forte: 1484
 - Revisar: 12
 - Prioridade: 2
 
@@ -731,6 +731,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2724 | 14 | 100 | Halo: Campaign Evolved ganha modo Firefight de graça, inclusive no PS5; detalhes saem no Halo Fest | — |
 | FORTE | notícia | 2743 | 14 | 100 | Artes do battle royale cancelado de Halo, o Project Tatanka, aparecem pela primeira vez | — |
 | FORTE | noticia | 5480 | 21 | 100 | Halo Studios teria apenas 30 funcionários e pode desaparecer após última atualização de Campaign Evolved | — |
+| FORTE | notícia | 2821 | 11 | 100 | Pierre Hintze deixa a Halo Studios, e o próximo Halo ganha um veterano da Bungie para a história | — |
 | FORTE | notícia | 2772 | 11 | 100 | Halo vai virar filme, mas como comédia sobre a Bungie: Halo'd conta como o jogo foi criado | — |
 | FORTE | notícia | 2722 | 10 | 100 | Hanno: A Magical Tale, aventura de um menino e um filhote de elefante mágico, vai à G-STAR | — |
 | FORTE | notícia | 3359 | 6 | 100 | Harada achou que ia apanhar quando fãs o convidaram pro churrasco depois do Leroy Smith | — |
