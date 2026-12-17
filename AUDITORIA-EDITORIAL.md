@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1501
-- Forte: 1487
+- Total analisado: 1502
+- Forte: 1488
 - Revisar: 12
 - Prioridade: 2
 
@@ -1323,6 +1323,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 3132 | 10 | 100 | The Witcher 3 Remastered já está disponível e transforma o clássico com upgrade gratuito | — |
 | FORTE | notícia | 2829 | 13 | 100 | The Witcher 4 fecha acordo com a Sony, mas CD Projekt garante: "Ninguém fica para trás" | — |
 | FORTE | notícia | 3276 | 14 | 100 | The Witcher 4: Geralt não será jogável, e só "menos de 100 pessoas" sabiam de Lady Gaga | — |
+| FORTE | notícia | 3135 | 10 | 100 | Iorveth volta em The Witcher 4 porque "o papel foi escrito para ele", e a CD Projekt diz ter solução para os finais de Witcher 3 | — |
 | FORTE | notícia | 2727 | 12 | 100 | The Witcher 4 aparece na loja do Xbox com imagem inédita de Ciri, e Microsoft tira a página do ar | — |
 | FORTE | notícia | 2809 | 13 | 100 | The Witcher 4 vai aparecer no The Game Awards: Geoff Keighley e CD Projekt confirmam novidade para 10 de dezembro | — |
 | FORTE | notícia | 3045 | 12 | 100 | The Witcher 4 mostra Geralt, revela Lady Gaga como a governadora de Cintra e confirma 2028 em trailer no The Game Awards | — |
