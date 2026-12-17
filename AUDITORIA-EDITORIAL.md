@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1503
-- Forte: 1489
+- Total analisado: 1504
+- Forte: 1490
 - Revisar: 12
 - Prioridade: 2
 
@@ -1243,6 +1243,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2729 | 10 | 100 | Steam fica instável e trava jogadores na tela "Carregando dados do usuário" | — |
 | FORTE | notícia | 2717 | 12 | 100 | Steam Machine de 512 GB já pode ser comprada sem fila, mas a Valve avisa que o preço pode subir de novo | — |
 | FORTE | notícia | 2111 | 5 | 100 | Steam Machine acima de US$ 1.000 e sem previsão de queda: a crise de memória, segundo a Valve, só piora | — |
+| FORTE | notícia | 2926 | 10 | 100 | Promoção de Inverno da Steam começa e vai até 4 de janeiro; Resident Evil Requiem sai por R$ 170 e Hogwarts Legacy por R$ 24,99 | — |
 | FORTE | notícia | 3827 | 12 | 100 | Steam supera 43,5 milhões de usuários simultâneos; veja o que os dados revelam sobre o Brasil | — |
 | FORTE | notícia | 1871 | 5 | 100 | Já pode ir separando a graninha: Steam revela todas as datas de promoções e eventos temáticos do primeiro semestre de 2027 | — |
 | FORTE | notícia | 3509 | 16 | 100 | Steam leva até 12 dias úteis para aprovar jogos, e Valve culpa estúdios que nem testam o jogo pela loja | — |
