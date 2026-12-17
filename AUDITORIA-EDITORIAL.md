@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1495
-- Forte: 1481
+- Total analisado: 1496
+- Forte: 1482
 - Revisar: 12
 - Prioridade: 2
 
@@ -658,6 +658,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2718 | 14 | 100 | Dublador de Gojo em inglês gravou para GTA VI sem saber que era o jogo: "Imagina o meu susto" | — |
 | FORTE | notícia | 2809 | 16 | 100 | Mesmo sem disco na caixa, GTA VI estreia em primeiro nas vendas físicas do Reino Unido | — |
 | FORTE | notícia | 2740 | 13 | 100 | GTA VI terá desenho animado de Macca the Gator na TV do jogo, e o primeiro teaser já saiu | — |
+| FORTE | notícia | 2794 | 11 | 100 | GTA VI é o maior lançamento da história dos EUA e puxa o melhor novembro do mercado de games | — |
 | FORTE | notícia | 2958 | 15 | 100 | GTA VI é o maior lançamento da história do PlayStation, com mais de 39 milhões de jogadores no PS5 | — |
 | FORTE | notícia | 2734 | 12 | 100 | GTA VI ocupou mais de 40% de todo o tempo de jogo no PS5 e no Xbox na semana de estreia | — |
 | FORTE | notícia | 3444 | 17 | 100 | Mapa completo de GTA VI vaza da caixa de colecionador e mostra Leonida de norte a sul | — |
