@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1496
-- Forte: 1482
+- Total analisado: 1497
+- Forte: 1483
 - Revisar: 12
 - Prioridade: 2
 
@@ -658,7 +658,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2718 | 14 | 100 | Dublador de Gojo em inglês gravou para GTA VI sem saber que era o jogo: "Imagina o meu susto" | — |
 | FORTE | notícia | 2809 | 16 | 100 | Mesmo sem disco na caixa, GTA VI estreia em primeiro nas vendas físicas do Reino Unido | — |
 | FORTE | notícia | 2740 | 13 | 100 | GTA VI terá desenho animado de Macca the Gator na TV do jogo, e o primeiro teaser já saiu | — |
-| FORTE | notícia | 2794 | 11 | 100 | GTA VI é o maior lançamento da história dos EUA e puxa o melhor novembro do mercado de games | — |
+| FORTE | notícia | 2803 | 11 | 100 | GTA VI é o maior lançamento da história dos EUA e puxa o melhor novembro do mercado de games | — |
 | FORTE | notícia | 2958 | 15 | 100 | GTA VI é o maior lançamento da história do PlayStation, com mais de 39 milhões de jogadores no PS5 | — |
 | FORTE | notícia | 2734 | 12 | 100 | GTA VI ocupou mais de 40% de todo o tempo de jogo no PS5 e no Xbox na semana de estreia | — |
 | FORTE | notícia | 3444 | 17 | 100 | Mapa completo de GTA VI vaza da caixa de colecionador e mostra Leonida de norte a sul | — |
@@ -845,6 +845,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2633 | 5 | 100 | Matt Damon finalmente chegou ao Fortnite — mas sua estreia nos games quase aconteceu anos atrás, graças a Jason Bourne | — |
 | FORTE | notícia | 2743 | 5 | 100 | Matt Damon chegou ao Fortnite — mas quase tinha entrado nos games bem antes, como Jason Bourne | — |
 | FORTE | notícia | 2366 | 6 | 100 | Clones de Meccha Chameleon no Roblox têm mais jogadores que o jogo original no Steam — e isso diz muito sobre a plataforma | — |
+| FORTE | notícia | 2882 | 10 | 100 | Mega Man: Dual Override sai em 23 de abril, a partir de R$ 169, e o Blue Bomber ganha voz nova | — |
 | FORTE | notícia | 2831 | 14 | 100 | Mega Man: Dual Override revela Boat Man, um barco de pesca tímido que quer vingança | — |
 | FORTE | notícia | 2932 | 10 | 100 | Mega Man: Dual Override revela Cleanser Man, o chefe criado por um fã | — |
 | FORTE | notícia | 4623 | 17 | 100 | Mega Man: Dual Override nasceu das lições de Mega Man 11 — e Proto Man voltou porque os fãs pediram | — |
