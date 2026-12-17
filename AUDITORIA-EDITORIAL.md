@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1505
-- Forte: 1491
+- Total analisado: 1506
+- Forte: 1492
 - Revisar: 12
 - Prioridade: 2
 
@@ -1004,6 +1004,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2115 | 5 | 100 | Palworld 1.0 já vendeu mais de 1,8 milhão de cópias desde o lançamento, aponta analista | — |
 | FORTE | notícia | 2467 | 6 | 100 | Palworld está dominando a Steam de novo — e quase repetiu a marca de 1 milhão de jogadores simultâneos | — |
 | FORTE | notícia | 2762 | 12 | 100 | Panini confirma cards de The Legend of Zelda no Brasil em 2027 | — |
+| FORTE | notícia | 3125 | 10 | 100 | Paradox torna o uso de IA obrigatório para funcionários: "recusar tem consequências" | — |
 | FORTE | notícia | 2791 | 12 | 100 | Path of Exile 2 chega a 958 mil jogadores simultâneos e bate o próprio recorde na Steam | — |
 | FORTE | notícia | 2814 | 12 | 100 | Path of Exile 2 sai do acesso antecipado em 11 de dezembro, com classe Sombra e guerra entre jogadores | — |
 | FORTE | notícia | 2976 | 14 | 100 | Path of Exile 2 sai do acesso antecipado e chega a 573 mil jogadores simultâneos na Steam | — |
