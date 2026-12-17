@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1498
-- Forte: 1484
+- Total analisado: 1499
+- Forte: 1485
 - Revisar: 12
 - Prioridade: 2
 
@@ -1248,6 +1248,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2784 | 13 | 100 | Stellar Blade já está no Switch 2: veja o que vem nos pacotes de NieR, Nikke e Bayonetta incluídos na Complete Edition | — |
 | FORTE | notícia | 3013 | 9 | 100 | Stellar Blade chega ao Switch 2 nesta quinta, e as primeiras análises mostram o preço dos 60 fps | — |
 | FORTE | notícia | 2069 | 9 | 100 | Stranger Than Heaven ganha 12 minutos de gameplay e mostra combate bem diferente de Yakuza | — |
+| FORTE | notícia | 2941 | 11 | 100 | Stranger Than Heaven ganha demo gratuita do prólogo no PS5 e no Xbox, e o progresso vai para o jogo completo | — |
 | FORTE | notícia | 2887 | 14 | 100 | Stranger Than Heaven mostra Daito entrando para a yakuza em Kure, no trailer mais violento até agora | — |
 | FORTE | notícia | 2728 | 15 | 100 | Stranger Than Heaven leva Daito ao show business de Osaka em 1943, no trailer do Ato 3 | — |
 | FORTE | notícia | 2849 | 13 | 100 | Chefe da Take-Two já é perguntado sobre GTA 7 no dia do lançamento de GTA VI: "Deixa eu ver o relógio" | — |
