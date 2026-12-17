@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1504
-- Forte: 1490
+- Total analisado: 1505
+- Forte: 1491
 - Revisar: 12
 - Prioridade: 2
 
@@ -1370,6 +1370,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2686 | 12 | 100 | Unrivaled Under the Sun, beat 'em up brasileiro inspirado em anime, faz o treino de luta virar pescaria e horta | — |
 | FORTE | notícia | 2730 | 10 | 100 | Until Dawn 2 vai rodar a 30 quadros por segundo em todos os PS5, inclusive no Pro | — |
 | FORTE | notícia | 2806 | 9 | 100 | Until Dawn 2 terá gameplay inédito em 11 de dezembro, num evento em salas de cinema com transmissão ao vivo | — |
+| FORTE | notícia | 2819 | 10 | 100 | Until Dawn 2 fica pronto: Firesprite anuncia versão gold a seis semanas do lançamento no PS5 | — |
 | FORTE | notícia | 2764 | 12 | 100 | Until Dawn 2: Sony apresenta, um a um, os caçadores de fantasmas do Dead True | — |
 | FORTE | notícia | 2743 | 11 | 100 | Untitled Goose Game sai da loja do Xbox, e a Microsoft responde ao pedido de boicote feito no The Game Awards | — |
 | FORTE | review | 4535 | 23 | 100 | Valor Mortis leva o parkour de Ghostrunner a uma Europa napoleônica em ruínas | — |
