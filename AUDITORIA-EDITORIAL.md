@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1506
-- Forte: 1492
+- Total analisado: 1507
+- Forte: 1493
 - Revisar: 12
 - Prioridade: 2
 
@@ -769,6 +769,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | artigo | 5691 | 22 | 100 | A palestra mais importante da Gamescom não foi sobre jogo nenhum | — |
 | FORTE | notícia | 2783 | 10 | 100 | Infinity Nikki chama Maye Musk, mãe de Elon, para trailer, e parte dos fãs fala em boicote | — |
 | FORTE | notícia | 2791 | 12 | 100 | Injustice 3 é oficial: jogo de luta da DC chega em 27 de abril, dublado em português e por R$ 299,99 no PC | — |
+| FORTE | notícia | 2726 | 11 | 100 | Injustice 3 volta em janeiro: NetherRealm anuncia a primeira transmissão do jogo com mensagem do Brother Eye | — |
 | FORTE | notícia | 2741 | 12 | 100 | Injustice 3 vaza na véspera do The Game Awards, com arte e capturas de Batman, Superman e Batwoman | — |
 | FORTE | notícia | 2893 | 13 | 100 | Intergalactic está nos "últimos estágios de produção" e mistura Jak, Uncharted e The Last of Us, diz Neil Druckmann | — |
 | FORTE | Notícias | 1813 | 7 | 100 | Intergalactic: Naughty Dog encerra filmagens das cinemáticas e avança produção do novo jogo | — |
