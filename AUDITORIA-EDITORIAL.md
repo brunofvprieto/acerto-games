@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1509
-- Forte: 1495
+- Total analisado: 1510
+- Forte: 1496
 - Revisar: 12
 - Prioridade: 2
 
@@ -391,6 +391,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2780 | 13 | 100 | Justiça libera lives no Discord para maiores de 18 anos no Brasil, com multa de até R$ 10 milhões | — |
 | FORTE | notícia | 2784 | 11 | 100 | Discord ganha tema de Vice City para a estreia de GTA VI, grátis e sem precisar de Nitro | — |
 | FORTE | notícia | 2808 | 15 | 100 | Dispatch terá 2ª temporada, e as escolhas da primeira vão continuar valendo | — |
+| FORTE | notícia | 2758 | 10 | 100 | Dispatch vai ficar sem censura no Switch e no Switch 2 depois que a Nintendo liberou a versão completa | — |
 | FORTE | notícia | 3108 | 15 | 100 | Divinity faz Baldur's Gate 3 "parecer linear", diz chefe da Larian em documentário | — |
 | FORTE | notícia | 2749 | 9 | 100 | Divinity terá primeiro gameplay ao vivo na PAX East, em 22 de abril: 90 minutos sem cortes com Swen Vincke | — |
 | FORTE | notícia | 1907 | 6 | 100 | DLC de Resident Evil Requiem só deve chegar no fim de 2027, mas tem um motivo pra sorrir | — |
