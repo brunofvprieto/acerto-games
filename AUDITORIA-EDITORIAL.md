@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1508
-- Forte: 1494
+- Total analisado: 1509
+- Forte: 1495
 - Revisar: 12
 - Prioridade: 2
 
@@ -188,6 +188,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2702 | 11 | 100 | Ace Combat 8 recebe na sexta atualização que destrava dez missões da campanha e mexe no online | — |
 | FORTE | noticia | 3840 | 12 | 100 | Ace Combat 8 decola hoje e encerra espera de sete anos por um novo capítulo principal | — |
 | FORTE | notícia | 2732 | 14 | 100 | Ace Combat 8 recebe a temporada 2 do online em 1º de dezembro, com o avião do "Rei dos Céus" e missões grátis | — |
+| FORTE | notícia | 2810 | 10 | 100 | Ace Combat 8 ganha demo grátis no PS5, Xbox e PC, com quatro missões que contam no jogo completo | — |
 | FORTE | notícia | 2741 | 14 | 100 | Acornia: Mirror Worlds mostra fazenda, funcionários e eventos de cada estação, e ganha janela: primavera de 2027 | — |
 | FORTE | notícia | 2756 | 16 | 100 | Activision se apresenta como "casa" de Banjo-Kazooie em vaga de emprego, e fãs sonham com volta | — |
 | FORTE | notícia | 2698 | 14 | 100 | Activision compra a Methodical Games para fazer o próximo Halo | — |
