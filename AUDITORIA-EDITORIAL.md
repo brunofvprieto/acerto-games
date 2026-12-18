@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1512
-- Forte: 1498
+- Total analisado: 1513
+- Forte: 1499
 - Revisar: 12
 - Prioridade: 2
 
@@ -856,6 +856,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2932 | 10 | 100 | Mega Man: Dual Override revela Cleanser Man, o chefe criado por um fã | — |
 | FORTE | notícia | 4623 | 17 | 100 | Mega Man: Dual Override nasceu das lições de Mega Man 11 — e Proto Man voltou porque os fãs pediram | — |
 | FORTE | notícia | 6474 | 20 | 100 | Mega Man: Dual Override não quer apenas trazer o Blue Bomber de volta — quer fazê-lo evoluir | — |
+| FORTE | notícia | 2748 | 11 | 100 | Mega Man: Dual Override será Game-Key Card no Switch 2, e a Capcom troca a caixa depois de reclamação | — |
 | FORTE | notícia | 2736 | 12 | 100 | Mega Man: Dual Override revela Tank Man, um gerente de petróleo furioso | — |
 | FORTE | notícia | 2736 | 11 | 100 | Mega Man Legends aparece em lista de sindicato de atores no Canadá, e fãs sonham com a volta da série | — |
 | FORTE | artigo | 13158 | 41 | 100 | As melhores sequências de abertura de todos os tempos — Parte 1 | — |
