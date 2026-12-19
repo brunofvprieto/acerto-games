@@ -1,0 +1,40 @@
+{
+  "category": "notícia",
+  "author": "Redação Acerto Games",
+  "date": "19 dez 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-12-19T18:52:00-03:00",
+  "cover": [
+    "#1b2838",
+    "#66c0f4"
+  ],
+  "slug": "valve-recusa-eventos-de-demos-terceiros-steam-vem-ai-next-fest-cancelado-fevereiro-2027",
+  "title": "Valve não vai aceitar festivais de demos de terceiros no lugar do Next Fest cancelado",
+  "excerpt": "A empresa diz que esses eventos esbarram na mesma fila de revisão que derrubou a edição de fevereiro. Eventos de terceiros agora precisam de tema definido.",
+  "image": "/img/steamworks-eventos-de-terceiros-calendario-arte-oficial-valve.jpg",
+  "imageAlt": "Arte do comunicado da Valve sobre eventos de terceiros na Steam, com um calendário",
+  "imageCredit": "Divulgação/Valve",
+  "fonte": "Valve (Steamworks)",
+  "fonteUrl": "https://store.steampowered.com/news/group/4145017/view/689776572217952829",
+  "imageOrigem": "Imagem de título do próprio comunicado no Steamworks (clan 4145017).",
+  "observacao": "Comunicado oficial em PT-BR (Steamworks, 18/12). Segunda fonte: GamesRadar, Insider Gaming, Inven Global, VGTimes, EGW. Osaka Game Dungeon como exemplo: GamesRadar. Cancelamento 30/11 e revisão de 12 dias: nossas matérias de novembro e 01/12. IA como causa: GamesRadar; a Valve não associa oficialmente à IA (EGW), por isso 'apontada'.",
+  "body": [
+    "Os estúdios que pensavam em criar o próprio festival de demos no lugar do Steam Next Fest de fevereiro vão ficar sem essa saída. A Valve avisou na sexta-feira (18) que não vai aceitar eventos de terceiros voltados para demonstrações na Steam.",
+    "A decisão veio num comunicado do portal Steamworks sobre novas regras para eventos organizados por desenvolvedores e editoras. Na versão em português, o Next Fest aparece com o nome que a Valve usa no Brasil, Steam Vem Aí.",
+    "\"Quando anunciamos o cancelamento da edição de fevereiro de 2027 do Steam Vem Aí, recebemos um grande volume de propostas de terceiros\", explica a empresa. Eram estúdios e editoras que queriam organizar os próprios eventos de demonstrações na mesma época.",
+    "## A mesma fila de sempre",
+    "O motivo é o mesmo que derrubou o festival. \"Infelizmente, a organização desses eventos no Steam depende do mesmo processo de análise de versão, cuja fila foi justamente o que nos levou a cancelar essa edição\", diz o texto.",
+    "A Valve acrescenta que, pelas novas regras, \"um evento de terceiros voltado para demonstrações, sem um foco específico, não atende aos requisitos\". E encerra o assunto: \"Por isso, não aceitaremos essas propostas.\"",
+    "img: /img/steamworks-eventos-de-terceiros-calendario-arte-oficial-valve.jpg | A arte do comunicado da Valve sobre as novas regras para eventos de terceiros. Imagem: Divulgação/Valve",
+    "## As novas regras",
+    "A mudança vai além das demos. Os eventos de terceiros agora precisam ser \"claramente definidos\", voltados para um tema, um gênero ou um grupo de jogadores. Também devem ter o mínimo de sobreposição possível com outros eventos.",
+    "A forma de exibir esses eventos também muda. Com a página inicial da Steam cada vez mais personalizada, o destaque vai depender dos jogos participantes, dos descontos e da proporção de jogos em promoção. Fora os eventos de exposição, a escolha será feita só por algoritmo, de acordo com o gosto de cada usuário. Os de exposição, sem descontos como atrativo, continuam podendo ganhar um banner abaixo do carrossel da página inicial.",
+    "Eventos como o Osaka Game Dungeon, dedicado a jogos independentes japoneses, ou as promoções de uma editora específica continuam permitidos. O que fica de fora é a vitrine genérica de demos, o formato que o Next Fest popularizou.",
+    "## O que pesa para os independentes",
+    "Para os estúdios pequenos, o Next Fest é uma das poucas vitrines com alcance real na loja. Ele concentra a atenção dos jogadores e costuma render listas de desejo às vésperas dos lançamentos. Com a edição de fevereiro cancelada em 30 de novembro, o próximo festival é o de junho.",
+    "Quem já organiza um evento e tem dúvida se ainda cumpre os requisitos pode pedir uma análise à própria Valve, segundo a seção de perguntas frequentes do comunicado.",
+    "A Valve diz que tem feito \"progresso substancial\" no tempo de análise de versões e na aceitação de novos parceiros. Em novembro, a empresa admitiu que a revisão, que costumava levar de 3 a 5 dias úteis, chegava a 12. A explosão de lançamentos, alimentada em parte por jogos feitos com inteligência artificial, é apontada como uma das causas.",
+    "link: Valve cancela o Steam Next Fest de fevereiro de 2027 e admite que a fila de revisão saiu do controle | https://acertogames.com.br/noticia/valve-cancela-steam-next-fest-fevereiro-2027-fila-revisao-junho"
+  ],
+  "imageFilename": "steamworks-eventos-de-terceiros-calendario-arte-oficial-valve.jpg"
+}
