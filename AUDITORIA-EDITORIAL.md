@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1518
-- Forte: 1504
+- Total analisado: 1520
+- Forte: 1506
 - Revisar: 12
 - Prioridade: 2
 
@@ -918,6 +918,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2710 | 8 | 100 | Trilha de Modern Warfare 4 sai com 35 faixas, gayageum coreano e a volta de Stephen Barton à série | — |
 | FORTE | notícia | 2745 | 13 | 100 | Monster Hunter Outlanders recebe Freya e Stylia, e Nergigante chega em 4 de dezembro | — |
 | FORTE | notícia | 2767 | 11 | 100 | Monster Hunter Outlanders chega ao celular de graça, em português e com a Garena no Brasil | — |
+| FORTE | notícia | 2803 | 11 | 100 | Monster Hunter Outlanders abre a Temporada 1 no Natal, com Ruger Aidal em nova forma e o Lago de Magma | — |
 | FORTE | notícia | 3933 | 13 | 100 | Monster Hunter Rise atinge 20 milhões de cópias e celebra caçadores de Kamura | — |
 | FORTE | notícia | 2708 | 13 | 100 | Monster Hunter Wilds: Ascendance ganha beta aberto de surpresa no The Game Awards, com Teostra e a Braçadeira de Reforço | — |
 | FORTE | Notícias | 1863 | 8 | 100 | Monster Hunter Wilds: Ascendance mostra novas ações do Martelo em trailer | — |
@@ -1391,6 +1392,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 4076 | 15 | 100 | Valve admite que Next Fest expôs jogos de IA de baixa qualidade, mas diz que não vai barrar a ferramenta | — |
 | FORTE | notícia | 2898 | 10 | 100 | Valve cancela o Steam Next Fest de fevereiro de 2027 e admite que a fila de revisão saiu do controle | — |
 | FORTE | notícia | 2841 | 14 | 100 | Valve desliga a busca de parceiros do cooperativo de Portal 2 em atualização de segurança | — |
+| FORTE | notícia | 2835 | 11 | 100 | Valve não vai aceitar festivais de demos de terceiros no lugar do Next Fest cancelado | — |
 | FORTE | notícia | 2750 | 11 | 100 | Processo que acusa o Steam de monopólio vai a júri em maio de 2027, depois de quase seis anos | — |
 | FORTE | notícia | 3507 | 6 | 100 | Vídeo vazado do cancelado Kingdom Hearts: Missing-Link mostra astronautas empunhando Keyblade — e os fãs enlouqueceram | — |
 | FORTE | noticia | 3860 | 14 | 100 | Suposto vazamento da EB Games revela novo Mario Sluggers, Metroid: Ravenous e datas para jogos da Nintendo | — |
