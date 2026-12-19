@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1516
-- Forte: 1502
+- Total analisado: 1518
+- Forte: 1504
 - Revisar: 12
 - Prioridade: 2
 
@@ -260,6 +260,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2063 | 8 | 100 | Beyond the Dark: Nightwatch chega ao Switch 2 com campeonato que premia a melhor dupla com viagem à Escócia | — |
 | FORTE | notícia | 2727 | 13 | 100 | Binding of Isaac usa música feita com IA em modo inspirado em GTA VI, leva bombardeio de críticas e recua | — |
 | FORTE | notícia | 3548 | 15 | 100 | BioShock está de volta: Memento Mori é o novo jogo da série, e o primeiro BioShock ganha remake em 2028 | — |
+| FORTE | notícia | 2839 | 12 | 100 | Remake de BioShock passa de 1 milhão de listas de desejo em uma semana | — |
 | FORTE | notícia | 2833 | 13 | 100 | Remake de BioShock terá arma e Plasmídeo ao mesmo tempo, áreas novas e escolhas com mais peso | — |
 | FORTE | notícia | 2777 | 10 | 100 | Cofundador da BioWare diz que compra da EA pela Arábia Saudita foi "o último prego no caixão" do estúdio | — |
 | FORTE | notícia | 3573 | 18 | 100 | BioWare vai fechar, e o próximo Mass Effect foi cancelado | — |
@@ -1338,6 +1339,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3276 | 14 | 100 | The Witcher 4: Geralt não será jogável, e só "menos de 100 pessoas" sabiam de Lady Gaga | — |
 | FORTE | notícia | 3135 | 10 | 100 | Iorveth volta em The Witcher 4 porque "o papel foi escrito para ele", e a CD Projekt diz ter solução para os finais de Witcher 3 | — |
 | FORTE | notícia | 2727 | 12 | 100 | The Witcher 4 aparece na loja do Xbox com imagem inédita de Ciri, e Microsoft tira a página do ar | — |
+| FORTE | notícia | 2754 | 11 | 100 | The Witcher 4 vai esconder pistas dos próximos jogos da trilogia de Ciri, diz a CD Projekt | — |
 | FORTE | notícia | 2809 | 13 | 100 | The Witcher 4 vai aparecer no The Game Awards: Geoff Keighley e CD Projekt confirmam novidade para 10 de dezembro | — |
 | FORTE | notícia | 3045 | 12 | 100 | The Witcher 4 mostra Geralt, revela Lady Gaga como a governadora de Cintra e confirma 2028 em trailer no The Game Awards | — |
 | FORTE | notícia | 2867 | 12 | 100 | The Wolf Among Us Remastered aparece na eShop para 29 de novembro no Switch, ainda sem anúncio da Telltale | — |
