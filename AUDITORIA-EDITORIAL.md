@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1515
-- Forte: 1501
+- Total analisado: 1516
+- Forte: 1502
 - Revisar: 12
 - Prioridade: 2
 
@@ -174,6 +174,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 1753 | 8 | 99 | The Duskbloods segue para 2026, mas data continua em segredo após falso vazamento de setembro | texto curto |
 | FORTE | notícia | 1753 | 8 | 99 | Geralt terá ‘papel importante’ em The Witcher 4, confirma líder narrativo da CD Projekt Red | texto curto |
 | FORTE | notícia | 2740 | 11 | 100 | 007 First Light entra no Amazon Luna para assinantes Prime, mas o jogo em nuvem não chega ao Brasil | — |
+| FORTE | notícia | 2862 | 11 | 100 | 007 First Light vai ganhar continuação, e o jogo de James Bond passa de 5 milhões de cópias | — |
 | FORTE | notícia | 2024 | 8 | 100 | 007 First Light receberá DLC gratuito em 1º de outubro, confirma IO Interactive | — |
 | FORTE | notícia | 2734 | 13 | 100 | 007 First Light ganha novas missões de história em fevereiro, com Doja Cat e a volta de Bawma | — |
 | FORTE | notícia | 2709 | 14 | 100 | 007 First Light libera a missão da Islândia de graça no PC e no Xbox, e o PS5 recebe o pacote no dia 10 | — |
@@ -733,7 +734,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2151 | 6 | 100 | Halo estreia no PS5 e atrai só 1% dos jogadores no dia de lançamento nos EUA | — |
 | FORTE | notícia | 2698 | 9 | 100 | Firefight chega hoje a Halo: Campaign Evolved, de graça, com 10 mapas, nove modos e crossplay com o PS5 | — |
 | FORTE | notícia | 2724 | 14 | 100 | Halo: Campaign Evolved ganha modo Firefight de graça, inclusive no PS5; detalhes saem no Halo Fest | — |
-| FORTE | notícia | 2726 | 12 | 100 | Halo vai ganhar o primeiro filme para o cinema, e Warcraft vira série com a equipe de Fallout | — |
+| FORTE | notícia | 2812 | 12 | 100 | Halo vai ganhar o primeiro filme para o cinema, e Warcraft vira série com a equipe de Fallout | — |
 | FORTE | notícia | 2743 | 14 | 100 | Artes do battle royale cancelado de Halo, o Project Tatanka, aparecem pela primeira vez | — |
 | FORTE | noticia | 5480 | 21 | 100 | Halo Studios teria apenas 30 funcionários e pode desaparecer após última atualização de Campaign Evolved | — |
 | FORTE | notícia | 2821 | 11 | 100 | Pierre Hintze deixa a Halo Studios, e o próximo Halo ganha um veterano da Bungie para a história | — |
