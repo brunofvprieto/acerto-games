@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1514
-- Forte: 1500
+- Total analisado: 1515
+- Forte: 1501
 - Revisar: 12
 - Prioridade: 2
 
@@ -733,6 +733,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2151 | 6 | 100 | Halo estreia no PS5 e atrai só 1% dos jogadores no dia de lançamento nos EUA | — |
 | FORTE | notícia | 2698 | 9 | 100 | Firefight chega hoje a Halo: Campaign Evolved, de graça, com 10 mapas, nove modos e crossplay com o PS5 | — |
 | FORTE | notícia | 2724 | 14 | 100 | Halo: Campaign Evolved ganha modo Firefight de graça, inclusive no PS5; detalhes saem no Halo Fest | — |
+| FORTE | notícia | 2726 | 12 | 100 | Halo vai ganhar o primeiro filme para o cinema, e Warcraft vira série com a equipe de Fallout | — |
 | FORTE | notícia | 2743 | 14 | 100 | Artes do battle royale cancelado de Halo, o Project Tatanka, aparecem pela primeira vez | — |
 | FORTE | noticia | 5480 | 21 | 100 | Halo Studios teria apenas 30 funcionários e pode desaparecer após última atualização de Campaign Evolved | — |
 | FORTE | notícia | 2821 | 11 | 100 | Pierre Hintze deixa a Halo Studios, e o próximo Halo ganha um veterano da Bungie para a história | — |
