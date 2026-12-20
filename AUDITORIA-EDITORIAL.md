@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1525
-- Forte: 1511
+- Total analisado: 1527
+- Forte: 1513
 - Revisar: 12
 - Prioridade: 2
 
@@ -555,6 +555,8 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | guia | 3448 | 17 | 100 | GTA 6: os comandos escondidos que o jogo não ensina, do motor ligado ao dedo do meio | — |
 | FORTE | guia | 2857 | 14 | 100 | GTA 6: onde encontrar o carro do Brian, de Velozes e Furiosos, e levar de graça | — |
 | FORTE | guia | 3740 | 18 | 100 | GTA 6: como encontrar o Pé-Grande e completar a caçada ao Mister Mangrove | — |
+| FORTE | guia | 2800 | 12 | 100 | GTA 6: como entrar na base militar sem nível de procurado usando o tanque Hauners Ridgway | — |
+| FORTE | guia | 2731 | 13 | 100 | GTA 6: como fazer o desafio do Salto da Ponte Levadiça, com os três saltos de mais de 100 pés | — |
 | FORTE | guia | 2807 | 13 | 100 | GTA 6: o truque do guincho com C4 para roubar caixas eletrônicos em segundos | — |
 | FORTE | notícia | 13508 | 43 | 100 | GTA 6 vai reagir às suas escolhas até no corpo de Jason e Lucia — tudo o que a Rockstar revelou à Dazed | — |
 | FORTE | notícia | 3519 | 14 | 100 | O primeiro grande racha de GTA 6 não é sobre gráficos: é sobre ter que abastecer o carro | — |
