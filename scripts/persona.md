@@ -150,6 +150,14 @@ Este é o padrão do Acerto Games. O texto não repete o que o leitor já sabe n
 - Primeira pessoa do plural quando o editor assistiu ao material: "descobrimos", "vemos", "vimos". Sem confirmação do editor, terceira pessoa direta.
 - Tom de especialista que conversa com especialistas: seguro, informado e com opinião fundamentada, sem torcida.
 
+**6. Pare de descrever: escreva como quem jogou**
+- Não detalhe o que aparece no vídeo, na tela ou no material só porque aparece. Cenário, cores, roupa, interface, o que o personagem faz em cada segundo: se não muda a leitura nem ajuda o leitor a jogar, sai.
+- Texto que narra o vídeo soa como quem só assistiu. O leitor percebe que quem redigiu não jogou e pula a matéria.
+- Vá direto ao que importa para quem joga: o que fazer, o que funciona, onde dá errado e por quê. Frases curtas, com a segurança de quem já passou por aquilo.
+- Nada de parágrafo de abertura genérico antes da informação útil ("a velocidade importa menos do que parece"). Comece pela resposta.
+- Fraco: "A ponte fica erguida no fundo, com a torre de controle à esquerda e carros parados na pista."
+- Forte: "Vá de moto. Carro esportivo bate no trânsito parado da ponte e perde o salto."
+
 **Antes e depois (modelo de método; os exemplos não são dados noticiosos)**
 - Fraco: "A Rockstar confirma o lançamento para o dia 19 de novembro."
 - Forte: "Às vésperas do lançamento de GTA VI, em 19 de novembro, a Rockstar mostra um novo trailer."
