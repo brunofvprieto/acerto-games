@@ -821,7 +821,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1853 | 5 | 100 | League of Legends Classic revela modo retrô, mas a galera já tá brigando por causa das skins | — |
 | FORTE | notícia | 3016 | 6 | 100 | O ator de Wolverine ficou com medo de si mesmo — e isso foi exatamente o que a Insomniac queria | — |
 | FORTE | especial | 4282 | 9 | 100 | Lies of P no Switch 2 mostra como um bom port deve ser feito | — |
-| FORTE | notícia | 2833 | 12 | 100 | Chefe de Like a Dragon pede desculpas às fãs, mas diz que a série seguirá feita para homens adultos | — |
+| FORTE | notícia | 2831 | 12 | 100 | Chefe de Like a Dragon pede desculpas às fãs, mas diz que a série seguirá feita para homens adultos | — |
 | FORTE | notícia | 3456 | 12 | 100 | Liquid Swords fecha as portas seis meses depois de Samson, e o jogo vai a leilão com o estúdio | — |
 | FORTE | notícia | 2803 | 11 | 100 | Livro oficial dos 30 anos do PlayStation, com protótipos inéditos, começa a ser enviado em novembro | — |
 | FORTE | notícia | 3008 | 12 | 100 | Logitech dá folga para funcionários jogarem, e pedidos de folga no dia de GTA VI disparam | — |
