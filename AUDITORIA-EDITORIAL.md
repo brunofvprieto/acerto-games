@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1520
-- Forte: 1506
+- Total analisado: 1522
+- Forte: 1508
 - Revisar: 12
 - Prioridade: 2
 
@@ -821,6 +821,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1853 | 5 | 100 | League of Legends Classic revela modo retrô, mas a galera já tá brigando por causa das skins | — |
 | FORTE | notícia | 3016 | 6 | 100 | O ator de Wolverine ficou com medo de si mesmo — e isso foi exatamente o que a Insomniac queria | — |
 | FORTE | especial | 4282 | 9 | 100 | Lies of P no Switch 2 mostra como um bom port deve ser feito | — |
+| FORTE | notícia | 2833 | 12 | 100 | Chefe de Like a Dragon pede desculpas às fãs, mas diz que a série seguirá feita para homens adultos | — |
 | FORTE | notícia | 3456 | 12 | 100 | Liquid Swords fecha as portas seis meses depois de Samson, e o jogo vai a leilão com o estúdio | — |
 | FORTE | notícia | 2803 | 11 | 100 | Livro oficial dos 30 anos do PlayStation, com protótipos inéditos, começa a ser enviado em novembro | — |
 | FORTE | notícia | 3008 | 12 | 100 | Logitech dá folga para funcionários jogarem, e pedidos de folga no dia de GTA VI disparam | — |
@@ -862,6 +863,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2754 | 11 | 100 | Mega Man: Dual Override será Game-Key Card no Switch 2, e a Capcom troca a caixa depois de reclamação | — |
 | FORTE | notícia | 2736 | 12 | 100 | Mega Man: Dual Override revela Tank Man, um gerente de petróleo furioso | — |
 | FORTE | notícia | 2736 | 11 | 100 | Mega Man Legends aparece em lista de sindicato de atores no Canadá, e fãs sonham com a volta da série | — |
+| FORTE | notícia | 2815 | 11 | 100 | Megabonk foi feito pelo YouTuber Dani, que criou o jogo em segredo para provar que viralizaria sem a fama | — |
 | FORTE | artigo | 13158 | 41 | 100 | As melhores sequências de abertura de todos os tempos — Parte 1 | — |
 | FORTE | notícia | 3968 | 12 | 100 | É do Brasil! Konami confirma legendas em português para Metal Gear Solid: Master Collection Vol. 2 | — |
 | FORTE | notícia | 8209 | 25 | 100 | Master Collection Vol. 2: tudo que a Konami acertou (e o que ainda dói) no resgate de MGS4 | — |
