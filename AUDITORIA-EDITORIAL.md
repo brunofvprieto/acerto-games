@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1522
-- Forte: 1508
+- Total analisado: 1524
+- Forte: 1510
 - Revisar: 12
 - Prioridade: 2
 
@@ -1085,6 +1085,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2444 | 5 | 100 | Pro Jank Footy tem data confirmada: o caos inspirado em NBA Jam chega em agosto | — |
 | FORTE | noticia | 1812 | 9 | 100 | Professor Layton and the New World of Steam finalmente ganha data de lançamento | — |
 | FORTE | notícia | 2885 | 12 | 100 | Novo Professor Layton vai levar a série ao Japão pela primeira vez, inspirado na lenda da Princesa Kaguya | — |
+| FORTE | notícia | 2873 | 10 | 100 | Promoção de fim de ano da Steam tem jogos brasileiros a partir de R$ 5,59; Dandara sai por menos de R$ 10 | — |
 | FORTE | notícia | 2803 | 12 | 100 | GTA no Brasil? Esqueça por enquanto: "Não tivemos muitas conversas sobre outro lugar", diz chefe da Rockstar | — |
 | FORTE | notícia | 2717 | 10 | 100 | PS Plus de dezembro já está liberado com Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker | — |
 | FORTE | notícia | 2735 | 14 | 100 | PS Plus Extra e Deluxe de dezembro trazem Astro Bot e a trilogia Mass Effect a partir do dia 15 | — |
@@ -1116,6 +1117,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | artigo | 7981 | 25 | 100 | O efeito GTA 6 virou um buraco negro: quatro jogos que podem se machucar em setembro e outubro | — |
 | FORTE | notícia | 2823 | 14 | 100 | Queda global da Microsoft atinge a Xbox Live às vésperas dos 25 anos do Xbox | — |
 | FORTE | notícia | 2709 | 13 | 100 | Queen's Domain vende 250 mil cópias em menos de três semanas, um feito para um RPG feito quase só por duas pessoas | — |
+| FORTE | notícia | 2748 | 12 | 100 | Queen's Domain passa de 500 mil cópias em menos de dois meses, com um estúdio de duas pessoas | — |
 | FORTE | notícia | 2823 | 14 | 100 | Ragnarök Online LATAM abre o Festival da Neve em Al De Baran, com missões até 21 de dezembro | — |
 | FORTE | notícia | 2869 | 13 | 100 | Ragnarök Zero: Americas tem beta aberto em dezembro, lança em 19 de janeiro e custa R$ 49,90 por mês | — |
 | FORTE | notícia | 2931 | 10 | 100 | Rain98 ganha demo gratuita de três horas no Steam, com legendas em português | — |
