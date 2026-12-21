@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1528
-- Forte: 1514
+- Total analisado: 1529
+- Forte: 1515
 - Revisar: 12
 - Prioridade: 2
 
@@ -1367,6 +1367,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3007 | 11 | 100 | Tomb Raider: Legacy of Atlantis mostra como refez o combate da Lara sem trair o jogo de 1996 | — |
 | FORTE | notícia | 2696 | 11 | 100 | Tomb Raider: Legacy of Atlantis terá de 14 a 16 horas, quase o mesmo tamanho do clássico de 1996 | — |
 | FORTE | notícia | 3363 | 16 | 100 | Tomb Raider: Legacy of Atlantis mostra novo Larson e aprofunda rivalidade com Lara Croft | — |
+| FORTE | notícia | 1805 | 8 | 100 | Tomb Raider: Legacy of Atlantis transforma a Mansão Croft, antes fase de treino, no elo com Catalyst | — |
 | FORTE | notícia | 2797 | 10 | 100 | Tombwater, soulslike do Velho Oeste, ganha textos em português, chefe novo e troca de classe | — |
 | FORTE | review | 4975 | 24 | 100 | Tombwater transforma o faroeste num soulslike de horror cósmico ao som de tango | — |
 | FORTE | notícia | 2764 | 9 | 100 | Torchlight: Infinite terá colaboração com Assassin's Creed em janeiro de 2027 | — |
