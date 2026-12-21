@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1527
-- Forte: 1513
+- Total analisado: 1528
+- Forte: 1514
 - Revisar: 12
 - Prioridade: 2
 
@@ -108,6 +108,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1541 | 6 | 94 | God of War: Laufey tem data marcada — e é mais cedo do que muita gente esperava | texto curto |
 | FORTE | notícia | 1569 | 7 | 94 | Modern Warfare 4 ganha pop-up na Avenida Paulista com Ghost e encontros com criadores | texto curto |
 | FORTE | noticia | 1577 | 6 | 94 | Monster Hunter World no Switch 2 é improvável: Capcom teria que refazer o jogo do zero | texto curto |
+| FORTE | notícia | 1568 | 9 | 94 | Epic tira Palworld da loja, devolve o dinheiro de quem comprou e deixa o jogo de graça na conta | texto curto |
 | FORTE | notícia | 1578 | 7 | 94 | Phantom Blade Zero mostra o chefe The Hunt em novo vídeo e revela a aparência Blood-Steel Form | texto curto |
 | FORTE | notícia | 1576 | 6 | 94 | Pokémon Pokopia: primeira parte do DLC, Bubbly Basin, chega em 5 de agosto | texto curto |
 | FORTE | noticia | 1590 | 7 | 95 | Beautiful Freaks of the Desert mistura boomer shooter, speedrun e um deserto aberto | texto curto |
