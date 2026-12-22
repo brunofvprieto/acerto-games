@@ -1,9 +1,9 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1530
-- Forte: 1516
-- Revisar: 12
+- Total analisado: 1533
+- Forte: 1517
+- Revisar: 14
 - Prioridade: 2
 
 ## Ordem de trabalho
@@ -14,8 +14,10 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | PRIORIDADE | — | 0 | 0 | 0 | antes-de-phantom-blade-zero-jogos-universo-sgame.json | sem autor, resumo curto, texto curto, poucos parágrafos |
 | PRIORIDADE | noticia | 513 | 3 | 58 | Battlefield 6 leva a guerra de volta a Wake Island em novo trailer de gameplay | texto curto, poucos parágrafos |
 | REVISAR | noticia | 697 | 3 | 62 | Phantom Blade Zero terá State of Play dedicado com quase 20 minutos de gameplay | texto curto, poucos parágrafos |
+| REVISAR | notícia | 611 | 4 | 65 | Pragmata ganha DLC de graça com roupas de Cup Noodles para Hugh e Diana | texto curto, poucos parágrafos |
 | REVISAR | noticia | 620 | 4 | 66 | Phantom Blade Zero mostra 11 minutos de gameplay e revela participação de Donnie Yen | texto curto, poucos parágrafos |
 | REVISAR | noticia | 651 | 4 | 66 | WARDOGS prepara guerra para 100 jogadores e chega ao Acesso Antecipado em setembro | texto curto, poucos parágrafos |
+| REVISAR | notícia | 710 | 4 | 68 | Lords of the Fallen passa de 3 milhões de cópias e 9 milhões de jogadores | texto curto, poucos parágrafos |
 | REVISAR | noticia | 821 | 4 | 71 | 1666: Amsterdam entra em Acesso Antecipado no PC em 25 de agosto | texto curto, poucos parágrafos |
 | REVISAR | notícia | 937 | 4 | 73 | Sanitarium volta em versão remasterizada quase 30 anos depois: Enhanced Edition chega em 2026 | texto curto, poucos parágrafos |
 | REVISAR | noticia | 973 | 4 | 74 | Resonance: A Plague Tale Legacy mostra combate brutal em novo trailer | texto curto, poucos parágrafos |
@@ -24,6 +26,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | REVISAR | notícia | 965 | 6 | 79 | Control Resonant chega a 1 milhão de cópias vendidas em três semanas | texto curto |
 | REVISAR | noticia | 976 | 5 | 79 | PC Gaming Show Tokyo Direct acontece neste domingo com mais de 35 jogos e estreias mundiais | texto curto |
 | REVISAR | Notícias | 949 | 5 | 79 | Red Dead Online abre setembro com recompensas triplas para Moonshiners | texto curto |
+| FORTE | notícia | 1002 | 5 | 80 | Alundra na Steam: Matrix diz que não fez a versão de PC e avisa a Sony | texto curto |
 | FORTE | noticia | 1019 | 5 | 80 | Arkane segue em consulta e futuro do estúdio permanece indefinido na reestruturação do Xbox | texto curto |
 | REVISAR | noticia | 994 | 5 | 80 | Playground Games e Turn 10 serão unidas em um único estúdio focado em Forza e Fable | texto curto |
 | FORTE | Notícias | 1030 | 5 | 81 | Another Eden Begins ganha demo no Switch 2, Switch e PC com progresso transferível | texto curto |
