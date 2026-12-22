@@ -98,7 +98,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | noticia | 1473 | 7 | 92 | Overwatch revela Doctrine, novo suporte vampiresco ligado a Doomfist | texto curto |
 | FORTE | notícia | 1491 | 5 | 92 | Pokémon completa 30 anos e o lançamento comemorativo do TCG virou uma bagunça ainda maior que o normal | texto curto |
 | FORTE | notícia | 1493 | 8 | 92 | The Blood of Dawnwalker chega nesta semana: RPG dos ex-The Witcher mistura humano de dia e vampiro à noite | texto curto |
-| FORTE | notícia | 1534 | 8 | 93 | A Lenda de Zelda ganha primeiro trailer; Sam Neill será o Rei Rhoam e Simon Helberg vive Beedle | texto curto |
+| FORTE | notícia | 1520 | 8 | 93 | A Lenda de Zelda ganha primeiro trailer; Sam Neill será o Rei Rhoam e Simon Helberg vive Beedle | texto curto |
 | FORTE | noticia | 1517 | 6 | 93 | God of War: Laufey ganha caixa de colecionador de €149,99, mas jogo é vendido à parte | texto curto |
 | FORTE | noticia | 1515 | 7 | 93 | Heroes of the Storm volta à vida: Xal'atath é a primeira nova heroína em seis anos | texto curto |
 | FORTE | notícia | 1509 | 5 | 93 | Persona 4 Revival volta ao Midnight Channel em novo trailer focado nas Sombras | texto curto |
