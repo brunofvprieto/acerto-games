@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1533
-- Forte: 1517
+- Total analisado: 1534
+- Forte: 1518
 - Revisar: 14
 - Prioridade: 2
 
@@ -34,6 +34,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | Notícias | 1048 | 5 | 81 | RuneScape: Dragonwilds chega aos consoles em 15 de setembro e estreia no Game Pass | texto curto |
 | FORTE | notícia | 1098 | 6 | 82 | Beyond the Dark: Nightwatch, terror cooperativo para dois no Switch 2, chega na quinta | texto curto |
 | FORTE | Notícias | 1074 | 6 | 82 | Fangtopia chega em 26 de outubro com construção relaxante, monstros simpáticos e zero pressão | texto curto |
+| FORTE | notícia | 1069 | 5 | 82 | Silksong terá segunda expansão gratuita: Steelslayer chega em 2027 com Sharpe, o Assassino de Aço | texto curto |
 | FORTE | noticia | 1062 | 5 | 82 | Marvel’s Wolverine reduz rastros de odor após críticas e Insomniac estuda opção para desligá-los | texto curto |
 | FORTE | notícia | 1127 | 5 | 83 | Diablo IV pode chegar ao Nintendo Switch 2 já em setembro, aponta vazamento | texto curto |
 | FORTE | notícia | 1110 | 7 | 83 | Metal Gear Solid 4 remove PS3 e PSP nas versões da Nintendo, e até uma piada clássica mudou | texto curto |
