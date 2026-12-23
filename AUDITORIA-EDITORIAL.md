@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1534
-- Forte: 1518
+- Total analisado: 1535
+- Forte: 1519
 - Revisar: 14
 - Prioridade: 2
 
@@ -655,6 +655,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2723 | 13 | 100 | GTA VI coloca o "Coringa da Flórida" nos créditos, e a atriz de Mandy se revela | — |
 | FORTE | notícia | 3257 | 13 | 100 | GTA VI roda melhor no PS5 Pro e sofre no Xbox Series S; Rockstar explica por que não há modo 60 FPS | — |
 | FORTE | notícia | 2942 | 10 | 100 | Comparativo da Digital Foundry põe o Xbox Series X à frente do PS5 comum em GTA VI; PS5 Pro segue como a melhor versão | — |
+| FORTE | notícia | 2121 | 8 | 100 | GTA VI tem os melhores gráficos de 2026 para a Digital Foundry; Gears of War: E-Day e Crimson Desert completam o pódio | — |
 | FORTE | notícia | 2850 | 13 | 100 | Dylan Rourke é o Jason de GTA VI: elenco oficial sai, e os protagonistas falam pela primeira vez | — |
 | FORTE | notícia | 2676 | 13 | 100 | GTA VI esconde provas de que se passa no mesmo universo de Red Dead Redemption | — |
 | FORTE | notícia | 2761 | 11 | 100 | GTA VI vai crescer, e rápido: Rockstar está montada para a "expansão lateral", diz Jason Schreier | — |
