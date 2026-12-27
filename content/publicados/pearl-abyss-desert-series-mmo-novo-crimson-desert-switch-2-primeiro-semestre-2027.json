@@ -1,0 +1,33 @@
+{
+  "category": "notícia",
+  "author": "Redação Acerto Games",
+  "date": "27 dez 2026",
+  "readTime": "2 min",
+  "publicadoEm": "2026-12-27T19:29:00-03:00",
+  "cover": [
+    "#5a1414",
+    "#0c0606"
+  ],
+  "slug": "pearl-abyss-desert-series-mmo-novo-crimson-desert-switch-2-primeiro-semestre-2027",
+  "title": "Pearl Abyss começa a planejar novo MMO da série Desert; Crimson Desert segue mirando o Switch 2 no primeiro semestre de 2027",
+  "excerpt": "Chamado internamente de Desert Series MMO, o projeto usa o mesmo motor de Crimson Desert. O CEO também explicou por que o porte para o Switch 2 ainda não saiu.",
+  "image": "/img/crimson-desert-kliff-coruja-montanhas-oficial-steam.jpg",
+  "imageAlt": "Kliff com uma coruja branca no braço diante de montanhas nevadas em Crimson Desert",
+  "imageCredit": "Crimson Desert. Divulgação/Pearl Abyss",
+  "fonte": "ThisIsGame (entrevista com Heo Jin-young, CEO da Pearl Abyss)",
+  "fonteUrl": "https://www.thisisgame.com/",
+  "imageOrigem": "Capturas oficiais da página de Crimson Desert Enhanced na Steam. Inéditas no acervo (dhash acima de 80).",
+  "observacao": "Entrevista de Heo Jin-young ao ThisIsGame, publicada em 22/12: Gamebeacon, Gamerfuzion, Yomimono, Geekiki, TechNewsReel, Alextech e TLDR (via Eurogamer). Desert Series MMO em planejamento pleno, nome interno, motor BlackSpace: Gamebeacon, Alextech, TechNewsReel e TLDR. Sem título, data ou trailer: TLDR e TechNewsReel. Heo não disse que é um MMO de Crimson Desert: Gamerfuzion (TLDR fala em 'esperado' no universo de Crimson Desert, por isso o texto não afirma). Switch 2 no 1º semestre de 2027, hardware diferente, versão de Steam com cerca de 142 GB, otimização em andamento: Yomimono e Gamerfuzion. Vendas abaixo do esperado no Japão e aposta no Switch 2 por lá: Yomimono e Gamerfuzion. Preço na Steam Brasil (R$ 279,99 com 20% de desconto, de R$ 349,99): consulta própria à API da Steam em 25/12. Fora do texto por fonte única: divisão de vendas PC/console e por região, dublagem japonesa como causa, foco em DokeV.",
+  "body": [
+    "A Pearl Abyss vai voltar ao gênero que a fez conhecida. O CEO Heo Jin-young contou, em entrevista ao site coreano ThisIsGame, que o estúdio começou o planejamento completo de um novo MMO, chamado internamente de Desert Series MMO.",
+    "O projeto roda no BlackSpace, o motor próprio usado em Crimson Desert. Ainda não tem título, data nem trailer, e Heo não disse se o jogo se passa no mundo de Crimson Desert. Mas o nome interno não deixa dúvida sobre a família: é a série de Black Desert Online, o MMO que pagou a construção do estúdio, e de Crimson Desert, que trocou o online pela campanha solo.",
+    "img: /img/crimson-desert-ruinas-geladas-oficial-steam.jpg | Ruínas geladas em Crimson Desert, que usa o motor BlackSpace. Imagem: Divulgação/Pearl Abyss",
+    "## Switch 2 continua em 2027",
+    "Na mesma entrevista, Heo manteve o primeiro semestre de 2027 como meta para a versão de Switch 2. A data é a mesma que a empresa já tinha passado aos investidores em agosto. O que veio agora é a explicação do atraso: o hardware do console é diferente do de PS5 e Xbox, e só a versão de Steam ocupa cerca de 142 GB. A otimização ainda está em andamento.",
+    "O porte também tem endereço. Segundo o CEO, Crimson Desert vendeu abaixo do esperado no Japão, e o Switch 2 é forte por lá. A versão para o console da Nintendo deve ser a principal aposta para recuperar esse mercado.",
+    "link: Crimson Desert no Switch 2: a Pearl Abyss mira o primeiro semestre de 2027 e admite que hoje o console só roda \"o básico\" | https://acertogames.com.br/noticia/crimson-desert-switch-2-primeiro-semestre-2027-dlc",
+    "Quem joga no PC encontra Crimson Desert Enhanced por R$ 279,99 na Steam, com 20% de desconto.",
+    "link: Criadora de Crimson Desert vai usar IA em todo o desenvolvimento, e DokeV fica para 2028 | https://acertogames.com.br/noticia/pearl-abyss-crimson-desert-ia-todo-desenvolvimento-dokev-2028"
+  ],
+  "imageFilename": "crimson-desert-kliff-coruja-montanhas-oficial-steam.jpg"
+}
