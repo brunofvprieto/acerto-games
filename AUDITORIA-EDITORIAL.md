@@ -53,7 +53,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 1192 | 5 | 85 | Splatoon Raiders invade a Comic-Con com chá gelado e muito estilo | texto curto |
 | FORTE | notícia | 1231 | 5 | 86 | Aliens: Fireteam Elite 2 também terá versão para Nintendo Switch 2 | texto curto |
 | FORTE | notícia | 1246 | 6 | 86 | Marvel’s Wolverine detalha combate brutal, New Game Plus e mais de 100 recursos de acessibilidade | texto curto |
-| FORTE | notícia | 1257 | 5 | 86 | Pearl Abyss começa a planejar novo MMO da série Desert; Crimson Desert segue mirando o Switch 2 no primeiro semestre de 2027 | texto curto |
+| FORTE | notícia | 1237 | 5 | 86 | Pearl Abyss começa a planejar novo MMO da série Desert; Crimson Desert segue mirando o Switch 2 no primeiro semestre de 2027 | texto curto |
 | FORTE | notícia | 1299 | 5 | 87 | 171 divulga a primeira cutscene do modo história, gravada com atores e captura de movimento e facial | texto curto |
 | FORTE | notícia | 1290 | 5 | 87 | Activision põe GTA VI e Modern Warfare 4 como os maiores do ano e aposta em carona na Rockstar | texto curto |
 | FORTE | notícia | 1286 | 9 | 87 | GTA 6 já teria US$ 630 milhões em pré-vendas digitais, e o PS5 responde por 74% | texto curto |
