@@ -1,0 +1,34 @@
+{
+  "atualizadoEm": "2026-12-27",
+  "datados": [
+    { "jogo": "Stranger Than Heaven", "data": "2027-01-15", "plataformas": "PS5, Xbox Series, PC", "fonte": "SEGA" },
+    { "jogo": "Forza Horizon 6", "versao": "versão de PS5", "data": "2027-01-26", "plataformas": "PS5", "fonte": "Playground Games" },
+    { "jogo": "Metroid Ravenous", "data": "2027-01-28", "plataformas": "Switch 2", "fonte": "Nintendo" },
+    { "jogo": "Until Dawn 2", "data": "2027-01-28", "plataformas": "PS5", "fonte": "PlayStation" },
+    { "jogo": "Metro 2039", "data": "2027-02-04", "plataformas": "PS5, Xbox Series, PC", "fonte": "Deep Silver" },
+    { "jogo": "Tomb Raider: Legacy of Atlantis", "data": "2027-02-12", "plataformas": "PS5, Xbox Series, Switch 2, PC", "fonte": "Crystal Dynamics" },
+    { "jogo": "Persona 4 Revival", "data": "2027-02-18", "plataformas": "PS5, Xbox Series, PC", "fonte": "SEGA/Atlus" },
+    { "jogo": "Fable", "data": "2027-02-23", "plataformas": "PS5, Xbox Series, PC", "fonte": "Xbox" },
+    { "jogo": "Kirby and the World Beyond", "data": "2027-03-04", "plataformas": "Switch 2", "fonte": "Nintendo" },
+    { "jogo": "Wo Long 2: Wings of Ember", "data": "2027-03-04", "plataformas": "PS5, Xbox Series, Switch 2, PC", "fonte": "Koei Tecmo" },
+    { "jogo": "The Duskbloods", "data": "2027-03-18", "plataformas": "Switch 2", "fonte": "Nintendo" },
+    { "jogo": "007 First Light", "versao": "versão de Switch 2", "data": "2027-03-18", "plataformas": "Switch 2", "fonte": "IO Interactive" },
+    { "jogo": "Spyro: A Realm Beyond", "data": "2027-04-02", "plataformas": "PS5, Xbox Series, Switch 2, PC", "fonte": "Activision" },
+    { "jogo": "Exodus", "data": "2027-04-07", "plataformas": "PS5, Xbox Series, PC", "fonte": "Archetype Entertainment" },
+    { "jogo": "Final Fantasy VII Revelation", "data": "2027-04-08", "plataformas": "PS5, Xbox Series, Switch 2, PC", "fonte": "Square Enix" },
+    { "jogo": "Mega Man: Dual Override", "data": "2027-04-23", "plataformas": "PS5, PS4, Xbox Series, Xbox One, Switch 2, Switch, PC", "fonte": "Capcom" },
+    { "jogo": "Lords of the Fallen II", "data": "2027-04-29", "plataformas": "PS5, Xbox Series, Switch 2, PC", "fonte": "CI Games" },
+    { "jogo": "God of War Laufey", "data": "2027-05-20", "plataformas": "PS5", "fonte": "PlayStation" },
+    { "jogo": "Persona 4 Revival", "versao": "versão de Switch 2", "data": "2027-05-20", "plataformas": "Switch 2", "fonte": "SEGA/Atlus" },
+    { "jogo": "Squadron 42", "data": "2027-06-30", "plataformas": "PC", "fonte": "Cloud Imperium Games" }
+  ],
+  "semDia": [
+    { "jogo": "Marvel's Iron Man", "quando": "2027", "plataformas": "PS5, Xbox Series, PC", "fonte": "EA" },
+    { "jogo": "Clockwork Revolution", "quando": "2027", "plataformas": "Xbox Series, PC", "fonte": "Xbox" },
+    { "jogo": "Armored Core: Prisoner's Vigil", "quando": "2027", "plataformas": "PS5, Xbox Series, PC", "fonte": "Bandai Namco/FromSoftware" },
+    { "jogo": "Tales of the Abyss Reprise", "quando": "2027", "plataformas": "PS5, Xbox Series, Switch 2, PC", "fonte": "Bandai Namco" },
+    { "jogo": "Pokémon Winds e Waves", "quando": "2027", "plataformas": "Switch 2", "fonte": "Nintendo" },
+    { "jogo": "Resident Evil Veronica", "quando": "2º semestre", "plataformas": "PS5, Xbox Series, Switch 2, PC", "fonte": "Capcom" },
+    { "jogo": "Kingdom Hearts IV", "quando": "fim de 2027", "plataformas": "PS5, Xbox Series, Switch 2, PC", "fonte": "Square Enix" }
+  ]
+}

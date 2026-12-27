@@ -3,6 +3,8 @@ import { getAllPosts } from "../lib/posts";
 import { Cover, CategoryTag, NewsCard, Nota } from "../components/Cards";
 import CountdownGTA from "../components/CountdownGTA";
 import CountdownZelda from "../components/CountdownZelda";
+import Lancamentos2027 from "../components/Lancamentos2027";
+import lancamentos2027 from "../content/lancamentos-2027.json";
 import HeroCarousel from "../components/HeroCarousel";
 import NewsletterBox from "../components/NewsletterBox";
 import GrupoWhatsApp from "../components/GrupoWhatsApp";
@@ -160,6 +162,7 @@ export default function Home() {
       <FaixaNews posts={posts.slice(5, 20)} />
       <NewsletterBox origem="home" variante="home" />
       <GrupoWhatsApp />
+      <Lancamentos2027 dados={lancamentos2027} />
       <SecaoGTA6 />
       <ReviewDestaque posts={posts} />
       <SecaoZelda />
