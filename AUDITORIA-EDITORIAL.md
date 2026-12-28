@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1541
-- Forte: 1525
+- Total analisado: 1542
+- Forte: 1526
 - Revisar: 14
 - Prioridade: 2
 
@@ -201,6 +201,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2741 | 14 | 100 | Acornia: Mirror Worlds mostra fazenda, funcionários e eventos de cada estação, e ganha janela: primavera de 2027 | — |
 | FORTE | notícia | 2756 | 16 | 100 | Activision se apresenta como "casa" de Banjo-Kazooie em vaga de emprego, e fãs sonham com volta | — |
 | FORTE | notícia | 2698 | 14 | 100 | Activision compra a Methodical Games para fazer o próximo Halo | — |
+| FORTE | notícia | 2483 | 8 | 100 | Activision diz que Modern Warfare 4 fez Call of Duty crescer, mas jogo fecha o ano em 5º nos EUA, atrás de Ocarina of Time | — |
 | FORTE | notícia | 2734 | 14 | 100 | Patente da Activision ensina personagens a falar como jogadores usando o chat de voz, até do Discord | — |
 | FORTE | notícia | 4089 | 13 | 100 | Acts of Blood tem data no PC: 4 de dezembro, com consoles só em 2027 | — |
 | FORTE | notícia | 2788 | 11 | 100 | AION 2 passa de 12 mil anos de jogo acumulados, mas a conta inclui o acesso antecipado | — |
