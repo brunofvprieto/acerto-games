@@ -1,0 +1,34 @@
+{
+  "category": "notícia",
+  "author": "Bruno Vazquez",
+  "date": "28 dez 2026",
+  "readTime": "4 min",
+  "publicadoEm": "2026-12-28T13:56:00-03:00",
+  "cover": [
+    "#0070d1",
+    "#00172e"
+  ],
+  "slug": "playstation-alerta-seguranca-psn-chave-de-acesso-passkey-contas-sequestradas-spawnpoiint",
+  "title": "Sony pede que jogadores ativem chave de acesso na PSN depois de casos de contas sequestradas",
+  "excerpt": "O alerta, enviado por e-mail e pelo app PlayStation em 22 de dezembro, não cita os casos. O mais conhecido é o do youtuber SpawnPoiint, que perdeu a conta mesmo com chave de acesso e verificação em duas etapas.",
+  "image": "/img/playstation-passkey-chave-de-acesso-alerta-seguranca-psn-oficial.jpg",
+  "imageAlt": "Tela do vídeo oficial do suporte PlayStation que ensina a configurar uma chave de acesso na conta da PSN",
+  "imageCredit": "Divulgação/PlayStation",
+  "imageFilename": "playstation-passkey-chave-de-acesso-alerta-seguranca-psn-oficial.jpg",
+  "imageOrigem": "Capa: miniatura oficial (1280 x 720) do vídeo 'How to set up a passkey on your account', do canal PlayStation Support no YouTube, incorporado na página oficial de suporte. Inédita no acervo.",
+  "fonte": "PlayStation",
+  "fonteUrl": "https://www.playstation.com/pt-br/support/account/set-up-passkey/",
+  "observacao": "Alerta enviado em 22/12 por e-mail e pelo app PlayStation, com recomendação de chave de acesso (passkey): PSINFO (23/12), CybersecurityNews (23/12), Nacionale (25/12), Comic Book Co (26/12) e Talk With Tech (26/12). Conselhos do alerta presentes em ao menos duas fontes: não compartilhar dados da conta, inclusive com sites de moeda virtual grátis (CybersecurityNews, Nacionale, Talk With Tech); desconfiar de QR codes e mensagens de desconhecidos (CybersecurityNews, Nacionale, Talk With Tech, Comic Book Co, PSINFO). O alerta chega também a quem já usa chave de acesso: PSINFO e Nacionale. Caso SpawnPoiint: youtuber britânico, perdeu o acesso em 17/12 mesmo com chave de acesso e verificação em duas etapas (todas as fontes); relato de chat de suporte com login parcial e número de transação antiga (Nacionale, Comic Book Co, Talk With Tech); mais de 100 jogos comprados e reembolsados (Comic Book Co, Talk With Tech; Nacionale cita cerca de 100); acesso devolvido após o caso vir a público (CybersecurityNews, Talk With Tech); atendente sugerindo que o dado pode ter vindo de outro atendente (CybersecurityNews, Nacionale via Digit, Talk With Tech). Nenhuma fonte traz declaração da Sony; o alerta não cita os casos nem fala em invasão. Passo a passo e requisitos (iOS 16 ou superior, Android 9 ou superior, PS5, PS4, site, app e Remote Play para Mac; PS3 e PS Vita exigem senha do dispositivo): página oficial de suporte da PlayStation Brasil, consulta própria em 26/12, menus em português copiados da página. Não receber recibos públicos: Comic Book Co, Nacionale e Talk With Tech. Vídeo oficial conferido por oEmbed (canal PlayStation Support). FORA DO TEXTO: assunto exato do e-mail (só Talk With Tech); conselho de revisar meios de pagamento (só Comic Book Co); conta com configuração restrita no suporte (só Talk With Tech); suspeita de vazamento interno como fato (não confirmada). Não foi confirmado se o alerta chegou a contas brasileiras.",
+  "body": [
+    "A Sony começou a enviar em 22 de dezembro um alerta de segurança aos usuários da PlayStation Network. A mensagem chegou por e-mail e pelo app PlayStation e pede que o jogador revise a segurança da conta. A principal recomendação é trocar a senha pela chave de acesso, o recurso que a Sony chama de passkey em inglês.",
+    "O alerta também pede que o usuário não compartilhe dados da conta, inclusive com sites que oferecem moeda virtual grátis, e que desconfie de QR codes e de mensagens de desconhecidos na PSN. O aviso chegou até a quem já usa chave de acesso.",
+    "## O caso que o alerta não cita",
+    "O texto da Sony não fala em invasão nem menciona casos concretos. O mais conhecido é o do youtuber britânico SpawnPoiint. Em 17 de dezembro, ele perdeu o acesso à conta mesmo com chave de acesso e verificação em duas etapas ativadas.",
+    "Pelo relato dele, ninguém quebrou a senha. Alguém entrou no chat de suporte da PlayStation com dados parciais da conta e o número de transação de uma compra antiga, e conseguiu trocar o e-mail cadastrado. Com a conta nas mãos, comprou mais de 100 jogos antes de o cartão ser bloqueado. As compras foram reembolsadas, e o acesso só voltou depois que o caso ganhou repercussão.",
+    "Segundo o youtuber, um atendente sugeriu que o número da transação pode ter saído de outro atendente. A Sony não confirmou essa hipótese, não disse quantas contas foram afetadas e não explicou como os dados foram obtidos.",
+    "## Onde a chave de acesso não alcança",
+    "Aí está o limite do alerta. A chave de acesso protege contra senha vazada e phishing, porque não existe senha para roubar. Ela não impede que o suporte troque o e-mail da conta a pedido de quem se passa pelo dono. O caso de SpawnPoiint aponta para o processo de recuperação de conta, e o alerta da Sony responde com uma orientação ao usuário.",
+    "link: Nintendo encerra o login com Google e Apple na Conta Nintendo em 26 de janeiro de 2027 | https://acertogames.com.br/noticia/nintendo-fim-login-google-apple-conta-nintendo-26-janeiro-2027-senha-passkey",
+    "A Nintendo também está levando seus usuários para a chave de acesso, e o movimento da Sony vai na mesma direção. A diferença é que a Sony faz isso no meio de casos ainda sem explicação, e não disse como as contas foram tomadas."
+  ]
+}
