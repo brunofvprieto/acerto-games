@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1540
-- Forte: 1524
+- Total analisado: 1541
+- Forte: 1525
 - Revisar: 14
 - Prioridade: 2
 
@@ -979,6 +979,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2590 | 9 | 100 | Nintendo afirma que não pretende abandonar jogos em mídia física | — |
 | FORTE | notícia | 3327 | 16 | 100 | Nintendo criou o próprio upscaler para o Switch 2, o NDSR, e ele já está em pelo menos dez jogos | — |
 | FORTE | notícia | 2783 | 11 | 100 | Seu Switch antigo como segunda tela de DS e 3DS no Switch 2? Patentes da Nintendo alimentam a teoria | — |
+| FORTE | notícia | 2575 | 9 | 100 | Nintendo vai controlar a PUX, parceira de tecnologia que sustenta seu desenvolvimento de software | — |
 | FORTE | notícia | 2782 | 11 | 100 | Regra da Nintendo impediria jogos em Game-Key Card de ganhar cartucho completo, diz varejista | — |
 | FORTE | notícia | 4857 | 14 | 100 | Nintendo fatura menos, mas lucro operacional mais que dobra: o Switch 2 entrou na fase que dá dinheiro | — |
 | FORTE | notícia | 2737 | 11 | 100 | App Nintendo Store chega à versão 3.4.0 e passa a mostrar conteúdos baixáveis na atividade de jogo | — |
