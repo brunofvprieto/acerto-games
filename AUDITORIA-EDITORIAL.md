@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1543
-- Forte: 1527
+- Total analisado: 1544
+- Forte: 1528
 - Revisar: 14
 - Prioridade: 2
 
@@ -251,6 +251,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2638 | 5 | 100 | Avatar Legends: The Fighting Game chega atrasado no Xbox — horas depois de estar pronto pra lançar | — |
 | FORTE | notícia | 2759 | 10 | 100 | Ayasa: Shadows of Silence, terror contado sem palavras, chega ao PS5 e ao Xbox | — |
 | FORTE | review | 6444 | 28 | 100 | Ayasa: Shadows of Silence encanta na arte e tropeça nos próprios bugs | — |
+| FORTE | notícia | 1993 | 8 | 100 | Babel, metroidvania brasileiro na Torre de Babel, chega pela Nuntius com opção de zerar sem matar ninguém | — |
 | FORTE | notícia | 2778 | 10 | 100 | Bandai Namco fecha a Reflector, estúdio de Unknown 9: Awakening, e prevê perda de 21 milhões de euros | — |
 | FORTE | notícia | 2675 | 13 | 100 | Novo GTA Online pode faturar mais que Fortnite, diz analista do Bank of America | — |
 | FORTE | notícia | 2868 | 10 | 100 | Battlefield 6 abre o cassino: atualização 2.1.2.0 traz mapa novo, carabina NSW4 e jogo grátis de 13 a 16 de novembro | — |
