@@ -1,0 +1,39 @@
+{
+  "slug": "gta-vi-opcao-escondida-reduzir-vinheta-reduce-vignetting-rockstar-pode-ativar-servidor",
+  "category": "notícia",
+  "title": "GTA VI tem uma opção escondida para reduzir a vinheta, e a Rockstar pode ligá-la pelo servidor",
+  "excerpt": "Um dataminer encontrou nos arquivos de uma atualização recente a configuração \"Reduce Vignetting\", que suaviza o escurecimento nas bordas da tela. A Rockstar, que chamou o efeito de escolha artística, não anunciou a mudança.",
+  "author": "Bruno Vazquez",
+  "date": "28 dez 2026",
+  "readTime": "3 min",
+  "publicadoEm": "2026-12-28T13:49:00-03:00",
+  "cover": [
+    "#3a2414",
+    "#08060a"
+  ],
+  "image": "/img/gta-vi-vinheta-reduce-vignetting-interior-vapid-buggy-volante-oficial.jpg",
+  "imageFilename": "gta-vi-vinheta-reduce-vignetting-interior-vapid-buggy-volante-oficial.jpg",
+  "imageAlt": "Volante e painel de um Vapid Buggy enlameado em GTA VI, com as bordas da imagem mais escuras",
+  "imageCredit": "Grand Theft Auto VI. Divulgação/Rockstar Games",
+  "imageOrigem": "Capa: imagem oficial da Edição Ultimate no site da Rockstar (rockstargames.com/VI), ainda não usada no acervo. É foto promocional, não captura que mostre a vinheta do jogo.",
+  "fonte": "Tex2 (dataminer), post no X de 26/12",
+  "fonteUrl": "https://x.com/TexFunz2/status/2136763217397354645",
+  "body": [
+    "GTA VI já tem nos arquivos a opção que muita gente pede desde as primeiras prévias. O dataminer Tex2 encontrou uma configuração chamada \"Reduce Vignetting\", que diminui o escurecimento nas bordas da tela. Ela entrou numa das atualizações recentes, mas está escondida do menu.",
+    "A descrição da opção é direta: ela \"suaviza os efeitos de vinheta da câmera aplicados à tela\". Segundo Tex2, que publicou a descoberta no X no sábado, 26, a Rockstar pode ativá-la pelo servidor, sem precisar de um novo patch.",
+    "## Suavizar não é desligar",
+    "O nome já diz o limite. Em respostas a outros usuários, Tex2 explicou que a configuração não funciona como um interruptor. Ela reduz a intensidade da vinheta, mas não a elimina.",
+    "Para quem reclama do efeito, isso pode ser suficiente. A queixa mais comum desde o lançamento é que a moldura escura atrapalha a visão e distrai. Uma vinheta mais leve pode resolver boa parte disso, mas não atende quem pedia um botão para desligar o efeito.",
+    "O efeito virou assunto antes mesmo do lançamento. As prévias e os vídeos de gameplay já mostravam a moldura escura, e o debate só cresceu quando o jogo chegou ao público, em 19 de novembro.",
+    "## A escolha artística da Rockstar",
+    "A Rockstar sempre defendeu o efeito. No período das análises, Michael Kane, vice-presidente de arte dinâmica do estúdio, respondeu ao Wccftech: \"O efeito de vinheta é uma escolha artística. Atualmente não oferecemos nenhuma opção para desligá-lo, mas identificamos e corrigimos recentemente um problema que o deixava mais forte do que o pretendido em certas situações.\"",
+    "O \"atualmente\" daquela resposta deixava a porta aberta. A opção agora encontrada nos arquivos não contradiz a defesa da escolha artística, já que a vinheta continua lá. Mas parece ser o primeiro sinal de que a Rockstar vai entregar ao jogador algum controle sobre a direção visual de GTA VI.",
+    "## Nenhuma palavra nas notas",
+    "GTA VI recebeu três atualizações depois do lançamento, em 23 e 30 de novembro e em 8 de dezembro. Nenhuma das notas cita a vinheta, e a Rockstar não comentou a descoberta de Tex2. Também não há data para a opção aparecer no menu.",
+    "A intensidade, porém, já vinha mudando sem aviso. A correção citada por Kane foi feita antes do lançamento, e depois disso parte dos jogadores notou a vinheta mais fraca após as atualizações. Nenhuma nota confirma a mudança, o que reforça a impressão de que a Rockstar ajusta o efeito em silêncio.",
+    "link: GTA VI recebe a terceira atualização: missões que travavam, salvamento automático e o bug de atravessar paredes | /noticia/gta-vi-terceira-atualizacao-8-dezembro-missoes-travadas-salvamento-automatico-atravessar-paredes",
+    "A ativação pelo servidor é um recurso que a Rockstar conhece bem. No GTA Online, o estúdio usa há anos ajustes remotos para ligar eventos, mudar valores e liberar conteúdo sem baixar nada. Se a opção estiver pronta, liberá-la pode ser questão de decidir o momento.",
+    "Até lá, a vinheta segue como está. A configuração existe nos arquivos, mas só a Rockstar sabe se e quando ela chega ao jogador."
+  ],
+  "observacao": "Opção Reduce Vignetting, descrição 'Softens camera vignetting effects applied to the screen', escondida no menu e com ativação possível pelo servidor, segundo Tex2 em 26/12: Insider Gaming (27/12) e TheGamer (27/12), além de Dexerto e Power Up Gaming (26/12). Opção só suaviza, sem desligar: Power Up Gaming e TheGamer. Nenhuma fonte diz em qual atualização a opção entrou. Fala de Michael Kane ao Wccftech: Timesaver (texto completo) e TheGamer (trechos), ambos citando o Wccftech; Dexerto parafraseia. Wccftech e post de Tex2 não abriram na apuração. Notas de 23/11, 30/11 e 8/12 sem menção à vinheta: GTABoom e matérias do site. Efeito criticado desde as prévias: Insider Gaming, TheGamer e Power Up Gaming. Vinheta percebida como mais fraca depois de atualizações: TheGamer e Timesaver. Rockstar sem comentário: todas as fontes. Fora do texto por fonte única: posts do Reddit com 11 mil e 5,3 mil votos; gatilhos como cansaço e óculos escuros; previsão de atualização em janeiro."
+}
