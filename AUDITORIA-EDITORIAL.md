@@ -1,8 +1,8 @@
 # Auditoria editorial — Acerto Games
 
 ## Resumo
-- Total analisado: 1537
-- Forte: 1521
+- Total analisado: 1540
+- Forte: 1524
 - Revisar: 14
 - Prioridade: 2
 
@@ -691,6 +691,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 3240 | 15 | 100 | Rockstar divulga as notas da primeira atualização de GTA VI: veja tudo o que foi corrigido | — |
 | FORTE | notícia | 2840 | 13 | 100 | Novo clipe de GTA VI recria quadro a quadro um vídeo viral de Miami, com os carros da campanha da Rockstar | — |
 | FORTE | notícia | 3232 | 11 | 100 | GTA VI e Ocarina of Time viram alvo de guerra de notas zero no Metacritic | — |
+| FORTE | notícia | 2710 | 11 | 100 | GTA VI tem uma opção escondida para reduzir a vinheta, e a Rockstar pode ligá-la pelo servidor | — |
 | FORTE | notícia | 2724 | 13 | 100 | Take-Two deixa escapar que GTA VI vai sair no PC ao derrubar milhares de ports não oficiais | — |
 | FORTE | notícia | 2716 | 11 | 100 | GTA VI perde o 99 no Metacritic e Ocarina of Time volta a ser, sozinho, o jogo mais bem avaliado da história | — |
 | FORTE | notícia | 2890 | 12 | 100 | Perfil criminal de GTA VI divide jogadores: sistema pune até legítima defesa, e o nível "Irredimível" é para sempre | — |
@@ -719,6 +720,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2729 | 10 | 100 | GTA VI some das plataformas de transmissão da China, mas os streamers tentam driblar o bloqueio | — |
 | FORTE | notícia | 4025 | 13 | 100 | GTA VI ganha ranking oficial de speedrun em 14 de dezembro, com Lucia% e proibição de itens da Ultimate Edition | — |
 | FORTE | notícia | 2810 | 16 | 100 | GTA VI agora pode ser jogado por streaming no PS Plus Premium, no PS5 e no PS Portal | — |
+| FORTE | notícia | 2852 | 10 | 100 | Take-Two registra a marca SixM para mods e servidores, e a Nexus Mods já promete uma maratona para GTA VI no PC | — |
 | FORTE | notícia | 2767 | 15 | 100 | GTA VI recebe a terceira atualização: missões que travavam, salvamento automático e o bug de atravessar paredes | — |
 | FORTE | notícia | 2727 | 12 | 100 | Terceiro clipe de GTA VI leva o comboio da Rockstar para uma ponte de Vice City, agora com escolta da polícia | — |
 | FORTE | notícia | 2932 | 13 | 100 | Álbum de GTA VI ganha edição deluxe surpresa com 23 faixas novas, e Anitta está entre elas | — |
@@ -866,6 +868,7 @@ As páginas marcadas como PRIORIDADE devem ser reescritas, consolidadas ou arqui
 | FORTE | notícia | 2633 | 5 | 100 | Matt Damon finalmente chegou ao Fortnite — mas sua estreia nos games quase aconteceu anos atrás, graças a Jason Bourne | — |
 | FORTE | notícia | 2743 | 5 | 100 | Matt Damon chegou ao Fortnite — mas quase tinha entrado nos games bem antes, como Jason Bourne | — |
 | FORTE | notícia | 2366 | 6 | 100 | Clones de Meccha Chameleon no Roblox têm mais jogadores que o jogo original no Steam — e isso diz muito sobre a plataforma | — |
+| FORTE | notícia | 2758 | 10 | 100 | Capcom promete "muitas boas notícias" de Mega Man em 2027, o ano dos 40 anos da série | — |
 | FORTE | notícia | 2882 | 10 | 100 | Mega Man: Dual Override sai em 23 de abril, a partir de R$ 169, e o Blue Bomber ganha voz nova | — |
 | FORTE | notícia | 2831 | 14 | 100 | Mega Man: Dual Override revela Boat Man, um barco de pesca tímido que quer vingança | — |
 | FORTE | notícia | 2932 | 10 | 100 | Mega Man: Dual Override revela Cleanser Man, o chefe criado por um fã | — |
